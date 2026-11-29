@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "eca25a4de8ea763c.vercel-dns-017.com"
   },
-  "country": "ID"
+  "country": "ID",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=zyrovaxcodes.runs-on.dev,edb32523b7f077f784ef"
+      ]
+    }
+  }
 }
