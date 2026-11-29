@@ -4,6 +4,8 @@
     "github": "ganddtn40"
   },
   "claimedAt": "2026-11-29T02:06:27.651Z",
-  "records": {},
+  "records": {
+    "CNAME": "eca25a4de8ea763c.vercel-dns-017.com"
+  },
   "country": "ID"
 }
