@@ -1,6 +1,42 @@
 {
   "name": "shlok",
-  "owner": { "github": "shlokgit-04" },
+  "owner": {
+    "github": "shlokgit-04"
+  },
   "claimedAt": "2026-11-15T13:05:06.000Z",
-  "records": {}
+  "records": {
+    "URL": "https://shlok.is-a.dev"
+  },
+  "subdomains": {
+    "proofloom": {
+      "CNAME": "proofloom.onrender.com"
+    },
+    "omr": {
+      "CNAME": "omrchecker-wqv7.onrender.com"
+    },
+    "revision-radar": {
+      "CNAME": "revision-radar.onrender.com"
+    },
+    "phytobridge": {
+      "CNAME": "phytobridge.onrender.com"
+    },
+    "jass-ai": {
+      "CNAME": "jass-ai.onrender.com"
+    },
+    "skinlens": {
+      "CNAME": "skinlens-awqb.onrender.com"
+    },
+    "shardgate": {
+      "CNAME": "shardgate-1.onrender.com"
+    },
+    "doubtsetu": {
+      "CNAME": "doubtsetu-xm13.onrender.com"
+    },
+    "aos": {
+      "CNAME": "aos-engine-0un8.onrender.com"
+    },
+    "samajh": {
+      "CNAME": "samajh-dl23.onrender.com"
+    }
+  }
 }
