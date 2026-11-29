@@ -17,7 +17,7 @@
     },
     "_vercel": {
       "TXT": [
-        "vc-domain-verify=build.baguetty.runs-on.dev,375db5526379070b6124"
+        "vc-domain-verify=baguetty.runs-on.dev,ace792dde00f2fe38af1"
       ]
     }
   }
