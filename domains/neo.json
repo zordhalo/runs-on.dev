@@ -4,6 +4,17 @@
     "github": "neoarchive"
   },
   "claimedAt": "2026-10-29T16:22:11.436Z",
-  "records": {},
-  "country": "IN"
+  "records": {
+    "A": [
+      "140.245.2.181"
+    ]
+  },
+  "country": "IN",
+  "subdomains": {
+    "xmpp": {
+      "A": [
+        "140.245.2.181"
+      ]
+    }
+  }
 }

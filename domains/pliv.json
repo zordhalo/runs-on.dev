@@ -1,0 +1,24 @@
+{
+  "name": "pliv",
+  "owner": {
+    "github": "piyushprojects7"
+  },
+  "claimedAt": "2026-11-19T15:12:52.186Z",
+  "records": {
+    "CNAME": "piyushprojects.pages.dev"
+  },
+  "country": "IN",
+  "subdomains": {
+    "print": {
+      "CNAME": "75cc7905b7d60eba.vercel-dns-017.com"
+    },
+    "tjjzib42jcpq": {
+      "CNAME": "gv-sdxwih75m2czrp.dv.googlehosted.com"
+    },
+    "_vercel.print": {
+      "TXT": [
+        "vc-domain-verify=print.pliv.runs-on.dev,a5c368af2f7637fb3e37"
+      ]
+    }
+  }
+}
