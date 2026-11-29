@@ -1,0 +1,18 @@
+{
+  "name": "salah",
+  "owner": {
+    "github": "salah-07-alt"
+  },
+  "claimedAt": "2026-11-04T13:47:52.295Z",
+  "records": {
+    "CNAME": "salah-portfolio-93f.pages.dev"
+  },
+  "country": "AE",
+  "subdomains": {
+    "subdomain-owner-verification": {
+      "TXT": [
+        "30cdc36d040b4643147031a57a57d253"
+      ]
+    }
+  }
+}

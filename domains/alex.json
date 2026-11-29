@@ -7,5 +7,19 @@
   "records": {
     "CNAME": "jralex07.github.io"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "school": {
+      "CNAME": "alex-prototype.netlify.app"
+    },
+    "sms": {
+      "CNAME": "lav-school-sms-2026.web.app"
+    },
+    "metamantle": {
+      "CNAME": "met-amantle.netlify.app"
+    },
+    "duqwncl76goa": {
+      "CNAME": "gv-7xpzixwwfomftu.dv.googlehosted.com"
+    }
+  }
 }

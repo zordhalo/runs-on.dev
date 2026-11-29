@@ -1,0 +1,21 @@
+{
+  "name": "haseebahmed",
+  "owner": {
+    "github": "machinecodebyte"
+  },
+  "claimedAt": "2026-10-30T17:00:16.865Z",
+  "records": {
+    "CNAME": "ac4c6bc363548370.vercel-dns-017.com"
+  },
+  "country": "IN",
+  "profile": {
+    "name": "Haseeb Ahmed",
+    "bio": "Developer",
+    "links": [
+      {
+        "label": "My Portfolio",
+        "url": "https://haseebahmed.runs-on.dev/"
+      }
+    ]
+  }
+}

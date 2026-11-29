@@ -1,0 +1,20 @@
+{
+  "name": "dranik-studio",
+  "owner": {
+    "github": "dranik831"
+  },
+  "claimedAt": "2026-11-09T18:47:02.946Z",
+  "records": {
+    "A": [
+      "77.94.115.216"
+    ]
+  },
+  "country": "DE",
+  "subdomains": {
+    "ada": {
+      "A": [
+        "77.94.115.216"
+      ]
+    }
+  }
+}

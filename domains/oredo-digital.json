@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "f7d0e63006ec6483.vercel-dns-017.com"
   },
-  "country": "PK",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=oredo-digital.runs-on.dev,b3692d794b9c4b90ad9d"
-      ]
-    }
-  }
+  "country": "PK"
 }

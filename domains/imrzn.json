@@ -1,0 +1,14 @@
+{
+  "name": "imrzn",
+  "owner": {
+    "github": "topgamerz"
+  },
+  "claimedAt": "2026-11-28T11:14:54.896Z",
+  "records": {},
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "CNAME": "b0a6fd02a026a78b.vercel-dns-017.com"
+    }
+  }
+}

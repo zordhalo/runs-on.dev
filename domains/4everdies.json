@@ -1,0 +1,18 @@
+{
+  "name": "4everdies",
+  "owner": {
+    "github": "4everdies"
+  },
+  "claimedAt": "2026-10-27T12:47:43.582Z",
+  "records": {
+    "CNAME": "24b5eaae4a0afec2.vercel-dns-017.com"
+  },
+  "country": "BR",
+  "subdomains": {
+    "_discord": {
+      "TXT": [
+        "dh=e34f85650b262dd40a62c1858c49528630087ad3"
+      ]
+    }
+  }
+}

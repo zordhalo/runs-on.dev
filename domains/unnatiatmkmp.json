@@ -1,0 +1,19 @@
+{
+  "name": "unnatiatmkmp",
+  "owner": {
+    "github": "bkbnc"
+  },
+  "claimedAt": "2026-10-27T12:00:14.081Z",
+  "records": {
+    "CNAME": "bdc2a6612e051aed.vercel-dns-017.com"
+  },
+  "country": "IN",
+  "subdomains": {
+    "unnatiatmkmp": {
+      "CNAME": "bdc2a6612e051aed.vercel-dns-017.com"
+    },
+    "da2j2b6q7wyz": {
+      "CNAME": "gv-4gpxphf5auakt2.dv.googlehosted.com"
+    }
+  }
+}

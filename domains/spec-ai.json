@@ -1,0 +1,38 @@
+{
+  "name": "spec-ai",
+  "owner": {
+    "github": "SpecAI-platform"
+  },
+  "claimedAt": "2026-11-01T13:24:23.070Z",
+  "records": {
+    "CNAME": "92a22abb8bcbf59e.vercel-dns-017.com"
+  },
+  "country": "IN",
+  "subdomains": {
+    "clerk": {
+      "CNAME": "frontend-api.clerk.services"
+    },
+    "accounts": {
+      "CNAME": "accounts.clerk.services"
+    },
+    "clkmail": {
+      "CNAME": "mail.0shmonk0ozft.clerk.services"
+    },
+    "clk._domainkey": {
+      "CNAME": "dkim1.0shmonk0ozft.clerk.services"
+    },
+    "clk2._domainkey": {
+      "CNAME": "dkim2.0shmonk0ozft.clerk.services"
+    },
+    "_acme-challenge": {
+      "TXT": [
+        "FHT1qhl2XM6lxc5n9DliEjctpyrxIR8lfziN7qz7Pz8"
+      ]
+    },
+    "_cf-custom-hostname": {
+      "TXT": [
+        "a96480a7-a8cc-4a51-a9d0-90be25c2384b"
+      ]
+    }
+  }
+}

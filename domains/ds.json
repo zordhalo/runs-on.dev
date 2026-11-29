@@ -1,0 +1,18 @@
+{
+  "name": "ds",
+  "owner": {
+    "github": "real-ds"
+  },
+  "claimedAt": "2026-10-31T09:04:42.689Z",
+  "records": {
+    "URL": "https://real-ds.vercel.app"
+  },
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "ds.runs-on.dev,e4b35f10df9571ebf762"
+      ]
+    }
+  }
+}

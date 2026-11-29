@@ -1,0 +1,15 @@
+{
+  "name": "gov",
+  "owner": {
+    "github": "CLOUDYxDAY"
+  },
+  "claimedAt": "2026-11-14T04:21:04.205Z",
+  "records": {
+    "CNAME": "www.faa.gov"
+  },
+  "country": "US",
+  "profile": {
+    "name": "Cloudy",
+    "bio": "Cloudy"
+  }
+}

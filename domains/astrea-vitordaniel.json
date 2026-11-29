@@ -1,0 +1,17 @@
+{
+  "name": "astrea-vitordaniel",
+  "owner": {
+    "github": "3200803"
+  },
+  "claimedAt": "2026-10-27T21:33:57.995Z",
+  "records": {},
+  "country": "BR",
+  "subdomains": {
+    "send": {
+      "CNAME": "send.forge.rmta.net"
+    },
+    "rsend": {
+      "CNAME": "rsend-sae1.forge.rmta.net"
+    }
+  }
+}

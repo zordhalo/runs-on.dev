@@ -5,14 +5,17 @@
   },
   "claimedAt": "2026-10-14T23:31:00.761Z",
   "records": {
-    "CNAME": "oliver-claridge-portfolio.netlify.app"
+    "URL": "https://oliver-claridge.xyz/"
   },
   "country": "GB",
-  "subdomains": {
-    "subdomain-owner-verification": {
-      "TXT": [
-        "b45fdb24b0f0a62257aa5b6e7647e020"
-      ]
-    }
+  "profile": {
+    "name": "Mysterio997",
+    "bio": "Hey! I am Oliver Claridge a software development student.",
+    "links": [
+      {
+        "label": "My Portfolio Website",
+        "url": "https://portfolio.oliver-claridge.xyz/"
+      }
+    ]
   }
 }

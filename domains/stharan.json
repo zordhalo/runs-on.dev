@@ -5,7 +5,27 @@
   },
   "claimedAt": "2026-10-02T14:15:41.107Z",
   "records": {
-    "CNAME": "8ca5870f8469fcdb.vercel-dns-017.com"
+    "TXT": [
+      "v=spf1 include:spf.improvmx.com ~all",
+      "vc-domain-verify=runs-on.dev,29cab55343c9e059e4dc"
+    ],
+    "MX": [
+      {
+        "priority": 10,
+        "value": "mx1.improvmx.com"
+      },
+      {
+        "priority": 20,
+        "value": "mx2.improvmx.com"
+      }
+    ]
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=runs-on.dev,29cab55343c9e059e4dc"
+      ]
+    }
+  }
 }

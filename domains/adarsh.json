@@ -4,6 +4,15 @@
     "github": "Adarshcode-012"
   },
   "claimedAt": "2026-09-17T14:37:59.454Z",
-  "records": {},
-  "country": "IN"
+  "records": {
+    "CNAME": "b5bdd1fc5482a633.vercel-dns-017.com"
+  },
+  "country": "IN",
+  "subdomains": {
+    "_github-pages-challenge-adarshcode-012": {
+      "TXT": [
+        "23bcaaa2b03cf963d450abb8133e11"
+      ]
+    }
+  }
 }

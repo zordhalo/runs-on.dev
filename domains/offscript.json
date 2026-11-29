@@ -1,0 +1,16 @@
+{
+  "name": "offscript",
+  "owner": {
+    "github": "arsx-s"
+  },
+  "claimedAt": "2026-11-15T16:35:20.530Z",
+  "records": {
+    "URL": "https://offscript-phi-eight.vercel.app/"
+  },
+  "subdomains": {
+    "_vercel": {
+      "TXT": ["vc-domain-verify=offscript.runs-on.dev,12224400a46010d34be1"]
+    }
+  },
+  "country": "BD"
+}

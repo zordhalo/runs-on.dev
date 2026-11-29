@@ -1,0 +1,16 @@
+{
+  "name": "mediportal",
+  "owner": {
+    "github": "ivanalonso-ar"
+  },
+  "claimedAt": "2026-10-28T10:49:42.216Z",
+  "records": {
+    "CNAME": "mediportal-staging.onrender.com"
+  },
+  "country": "AR",
+  "subdomains": {
+    "segundoportal": {
+      "CNAME": "mediportal-staging.onrender.com"
+    }
+  }
+}

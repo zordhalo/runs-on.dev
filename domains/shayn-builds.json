@@ -4,6 +4,8 @@
     "github": "shayn468"
   },
   "claimedAt": "2026-10-17T15:52:08.668Z",
-  "records": {},
+  "records": {
+    "CNAME": "shayn468.github.io"
+  },
   "country": "PK"
 }
