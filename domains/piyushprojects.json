@@ -1,0 +1,30 @@
+{
+  "name": "piyushprojects",
+  "owner": {
+    "github": "piyush-project79"
+  },
+  "claimedAt": "2026-11-15T11:50:17.077Z",
+  "records": {
+    "CNAME": "piyush-projects.netlify.app"
+  },
+  "country": "IN",
+  "subdomains": {
+    "subdomain-owner-verification": {
+      "TXT": [
+        "32280dab9518a1b78b30253fd8285f59"
+      ]
+    },
+    "habitqr": {
+      "CNAME": "habitqr.netlify.app"
+    },
+    "print": {
+      "CNAME": "printoptimiser.netlify.app"
+    },
+    "ydprx4ctz67r": {
+      "CNAME": "gv-mimfbcphw3ux6c.dv.googlehosted.com"
+    },
+    "home": {
+      "CNAME": "piyushprojects.pages.dev"
+    }
+  }
+}

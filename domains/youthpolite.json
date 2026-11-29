@@ -1,0 +1,21 @@
+{
+  "name": "youthpolite",
+  "owner": {
+    "github": "forichthe-a11y"
+  },
+  "claimedAt": "2026-11-14T03:38:39.750Z",
+  "records": {
+    "CNAME": "forichthe-a11y.github.io"
+  },
+  "country": "IN",
+  "subdomains": {
+    "youthpolite": {
+      "CNAME": "6ca556ca5498b961.vercel-dns-017.com"
+    },
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=youthpolite.runs-on.dev,87b9a2d4246fd1ce2b61"
+      ]
+    }
+  }
+}
