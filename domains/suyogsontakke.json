@@ -7,5 +7,8 @@
   "records": {
     "CNAME": "b952cd7290a43969.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "profile": {
+    "name": "Suyog Sontakke"
+  }
 }
