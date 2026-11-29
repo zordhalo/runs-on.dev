@@ -10,5 +10,12 @@
   "country": "IN",
   "profile": {
     "name": "Suyog Sontakke"
+  },
+  "subdomains": {
+    "_dmarc": {
+      "TXT": [
+        "v=DMARC1; p=reject; rua=mailto:suyogop12@gmail.com"
+      ]
+    }
   }
 }
