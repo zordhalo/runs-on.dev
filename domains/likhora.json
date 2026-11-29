@@ -9,7 +9,8 @@
       "216.24.57.1"
     ],
     "TXT": [
-      "v=spf1 include:spf.improvmx.com ~all"
+      "v=spf1 include:spf.improvmx.com include:sendmailas.com ~all",
+      "brevo-code:5444feedc2041f9dbd8c0ff0813310e8"
     ],
     "MX": [
       {
@@ -19,6 +20,10 @@
       {
         "priority": 20,
         "value": "mx2.improvmx.com"
+      },
+      {
+        "priority": 30,
+        "value": "mail.sendmailas.com"
       }
     ]
   },
@@ -26,6 +31,23 @@
   "subdomains": {
     "tools": {
       "CNAME": "likhora-tools.onrender.com"
+    },
+    "_dmarc": {
+      "TXT": [
+        "v=DMARC1; p=none; aspf=r; adkim=r; rua=mailto:rua@dmarc.brevo.com"
+      ]
+    },
+    "bounces": {
+      "CNAME": "bounces.sendmailas.com"
+    },
+    "brevo1._domainkey": {
+      "CNAME": "b1.likhora-runs-on-dev.dkim.brevo.com"
+    },
+    "brevo2._domainkey": {
+      "CNAME": "b2.likhora-runs-on-dev.dkim.brevo.com"
+    },
+    "em": {
+      "CNAME": "em-likhora-runs-on-dev.brand.brevosend.com"
     }
   }
 }
