@@ -13,6 +13,9 @@
   "subdomains": {
     "trilium": {
       "CNAME": "chrisfrc.runs-on.dev"
+    },
+    "siyuan": {
+      "CNAME": "chrisfrc.runs-on.dev"
     }
   }
 }
