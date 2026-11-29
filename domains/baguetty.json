@@ -14,6 +14,11 @@
     },
     "build": {
       "CNAME": "oh-build-planner.netlify.app"
+    },
+    "subdomain-owner-verification": {
+      "TXT": [
+        "47e6b9a254df417e5b4e52640cd76c65"
+      ]
     }
   }
 }
