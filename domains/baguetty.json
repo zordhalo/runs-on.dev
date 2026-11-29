@@ -11,6 +11,9 @@
   "subdomains": {
     "tracker": {
       "CNAME": "thachvn0296.github.io"
+    },
+    "build": {
+      "CNAME": "ohbuildplanner.vercel.app"
     }
   }
 }
