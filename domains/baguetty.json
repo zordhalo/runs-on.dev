@@ -14,6 +14,11 @@
     },
     "build": {
       "CNAME": "ohbuildplanner.vercel.app"
+    },
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=build.baguetty.runs-on.dev,386d7a50f132be0c8e25"
+      ]
     }
   }
 }
