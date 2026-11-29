@@ -14,6 +14,11 @@
     },
     "tjjzib42jcpq": {
       "CNAME": "gv-sdxwih75m2czrp.dv.googlehosted.com"
+    },
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=print.pliv.runs-on.dev,2a9461189a94e7d0ec2a"
+      ]
     }
   }
 }
