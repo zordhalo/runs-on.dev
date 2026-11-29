@@ -13,7 +13,12 @@
       "CNAME": "thachvn0296.github.io"
     },
     "build": {
-      "CNAME": "ohbuildplanner.vercel.app"
+      "CNAME": "b5661db79691cf0a.vercel-dns-017.com"
+    },
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=build.baguetty.runs-on.dev,375db5526379070b6124"
+      ]
     }
   }
 }
