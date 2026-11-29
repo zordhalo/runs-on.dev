@@ -1,0 +1,18 @@
+{
+  "name": "curalink",
+  "owner": {
+    "github": "Saayjon"
+  },
+  "claimedAt": "2026-11-28T15:42:58.868Z",
+  "records": {
+    "CNAME": "7aadd24440b1c4d5.vercel-dns-017.com"
+  },
+  "country": "CA",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=curalink.runs-on.dev,ab3d3a45e80f66026943"
+      ]
+    }
+  }
+}
