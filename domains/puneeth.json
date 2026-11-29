@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "abef3d25266e9cb8.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=puneeth.runs-on.dev,99233b3ace92948f946e"
-      ]
-    }
-  }
+  "country": "IN"
 }

@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "b952cd7290a43969.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=suyogsontakke.runs-on.dev,0d787a7c54fa0b1907ea"
-      ]
-    }
-  }
+  "country": "IN"
 }

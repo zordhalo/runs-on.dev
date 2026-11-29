@@ -10,12 +10,5 @@
   "country": "IN",
   "profile": {
     "name": "Tejveer Singh"
-  },
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=tejveer.runs-on.dev,c2045ed7e66535360b95"
-      ]
-    }
   }
 }
