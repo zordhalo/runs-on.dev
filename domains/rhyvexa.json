@@ -1,0 +1,17 @@
+{
+  "name": "rhyvexa",
+  "owner": {
+    "github": "Sagexdd"
+  },
+  "records": [
+    {
+      "type": "CNAME",
+      "value": "a7a2e1830aade032.vercel-dns-017.com."
+    },
+    {
+      "type": "TXT",
+      "name": "_vercel",
+      "value": "vc-domain-verify=rhyvexa.runs-on.dev,3c810d3a912e24235126"
+    }
+  ]
+}
