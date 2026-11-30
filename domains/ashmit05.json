@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "c0bbe2f2cb681220.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=ashmit05.runs-on.dev,d9f35392feb0b06f0b65"
-      ]
-    }
-  }
+  "country": "IN"
 }
