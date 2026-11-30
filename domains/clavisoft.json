@@ -4,6 +4,8 @@
     "github": "KevPatterson"
   },
   "claimedAt": "2026-11-30T07:09:07.548Z",
-  "records": {},
+  "records": {
+    "CNAME": "clavisoft.kevinpatterson618.workers.dev"
+  },
   "country": "US"
 }
