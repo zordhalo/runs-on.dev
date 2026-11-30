@@ -4,15 +4,8 @@
     "github": "Sagexdd"
   },
   "claimedAt": "2026-11-30T09:30:00.000Z",
-  "records": [
-    {
-      "type": "CNAME",
-      "value": "a7a2e1830aade032.vercel-dns-017.com."
-    },
-    {
-      "type": "TXT",
-      "name": "_vercel",
-      "value": "vc-domain-verify=rhyvexa.runs-on.dev,3c810d3a912e24235126"
-    }
-  ]
+  "records": {
+    "CNAME": "a7a2e1830aade032.vercel-dns-017.com",
+    "TXT": "vc-domain-verify=rhyvexa.runs-on.dev,3c810d3a912e24235126"
+  }
 }
