@@ -3,9 +3,12 @@
   "owner": {
     "github": "Sagexdd"
   },
-  "claimedAt": "2026-11-30T09:30:00.000Z",
   "records": {
-    "CNAME": "a7a2e1830aade032.vercel-dns-017.com",
-    "TXT": "vc-domain-verify=rhyvexa.runs-on.dev,3c810d3a912e24235126"
+    "CNAME": "a7a2e1830aade032.vercel-dns-017.com"
+  },
+  "subdomains": {
+    "_vercel": {
+      "TXT": "vc-domain-verify=rhyvexa.runs-on.dev,3c810d3a912e24235126"
+    }
   }
 }
