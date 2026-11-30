@@ -231,6 +231,17 @@ test('a vercel target with no challenge is distinguished from one awaiting verif
   );
 });
 
+test('an A record at Vercel is diagnosed like a vercel-dns CNAME', () => {
+  for (const ip of ['76.76.21.21', '216.150.16.1']) {
+    assert.equal(diagnoseStuck({ records: { A: [ip] } }), 'vercel-no-challenge');
+    assert.equal(
+      diagnoseStuck({ name: 'a', records: { A: [ip] }, subdomains: { _vercel: { TXT: ['vc-domain-verify=a.runs-on.dev,t'] } } }),
+      'vercel-awaiting-verification',
+    );
+  }
+  assert.match(stuckIssueBody('vercel-no-challenge', 'a', { records: { A: ['76.76.21.21'] } }), /points at `76\.76\.21\.21`/);
+});
+
 test('platform default hosts are recognised, and anything else falls back', () => {
   assert.equal(diagnoseStuck({ records: { CNAME: 'me.github.io' } }), 'platform-default-host');
   assert.equal(diagnoseStuck({ records: { CNAME: 'x.pages.dev' } }), 'platform-default-host');
