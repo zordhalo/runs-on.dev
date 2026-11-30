@@ -9,12 +9,5 @@
     "A": [
       "76.76.21.21"
     ]
-  },
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=kradtech.runs-on.dev,282ce19f5b7abbd2b72d"
-      ]
-    }
   }
 }

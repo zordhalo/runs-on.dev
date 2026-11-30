@@ -30,7 +30,7 @@
   "country": "IN",
   "subdomains": {
     "tools": {
-      "CNAME": "likhora-tools.onrender.com"
+      "CNAME": "likhora-ai-2nrb.onrender.com"
     },
     "_dmarc": {
       "TXT": [
