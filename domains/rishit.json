@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "2811e0c35dbbd723.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=rishit.runs-on.dev,9c2844e9a48003e2e347"
+      ]
+    }
+  }
 }
