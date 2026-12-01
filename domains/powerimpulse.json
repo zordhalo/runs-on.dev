@@ -4,6 +4,8 @@
     "github": "myself-mahbub"
   },
   "claimedAt": "2026-12-01T03:19:42.152Z",
-  "records": {},
+  "records": {
+    "CNAME": "18fba09fe795683f.vercel-dns-017.com"
+  },
   "country": "IN"
 }
