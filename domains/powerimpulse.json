@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "18fba09fe795683f.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "power-impulse": {
+      "TXT": [
+        "vc-domain-verify=powerimpulse.runs-on.dev,d307ffb75f339d84b7f8"
+      ]
+    }
+  }
 }
