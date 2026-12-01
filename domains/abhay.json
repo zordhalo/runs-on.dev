@@ -4,6 +4,8 @@
     "github": "abhaynix"
   },
   "claimedAt": "2026-10-17T17:52:26.911Z",
-  "records": {},
+  "records": {
+    "CNAME": "a33f2785aa287d90.vercel-dns-017.com"
+  },
   "country": "IN"
 }
