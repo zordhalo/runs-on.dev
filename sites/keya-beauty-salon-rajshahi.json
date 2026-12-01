@@ -1,0 +1,14 @@
+{
+  "name": "keya-beauty-salon-rajshahi",
+  "owner": "iampavel440ai-cell",
+  "active": "5c5b08b6",
+  "deployments": [
+    {
+      "id": "5c5b08b6",
+      "at": "2026-12-01T18:09:07.657Z",
+      "files": 1,
+      "bytes": 4527
+    }
+  ],
+  "updatedAt": "2026-12-01T18:09:07.657Z"
+}
