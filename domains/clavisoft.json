@@ -5,7 +5,8 @@
   },
   "claimedAt": "2026-11-30T07:09:07.548Z",
   "records": {
-    "CNAME": "clavisoft.kevinpatterson618.workers.dev"
+    "CNAME": "clavisoft.kevinpatterson618.workers.dev",
+    "URL": "https://clavisoft.runs-on.dev"
   },
   "country": "US"
 }
