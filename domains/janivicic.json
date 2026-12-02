@@ -4,6 +4,8 @@
     "github": "JonySVK"
   },
   "claimedAt": "2026-12-02T18:12:08.399Z",
-  "records": {},
+  "records": {
+    "CNAME": "jonysvk.github.io"
+  },
   "country": "SK"
 }
