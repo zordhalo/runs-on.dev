@@ -4,6 +4,13 @@
     "github": "BananaOfficial"
   },
   "claimedAt": "2026-12-02T17:01:50.380Z",
-  "records": {},
+  "records": {
+    "MX": [
+      {
+        "priority": 10,
+        "value": "mg.bo.runs-on.dev"
+      }
+    ]
+  },
   "country": "FR"
 }
