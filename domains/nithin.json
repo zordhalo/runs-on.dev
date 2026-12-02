@@ -4,6 +4,8 @@
     "github": "Nithin69-k"
   },
   "claimedAt": "2026-12-02T13:25:10.780Z",
-  "records": {},
+  "records": {
+    "CNAME": "nitxnstech.vercel.app"
+  },
   "country": "IN"
 }
