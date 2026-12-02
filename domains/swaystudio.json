@@ -5,9 +5,7 @@
   },
   "claimedAt": "2026-12-02T14:44:52.803Z",
   "records": {
-    "A": [
-      "216.198.79.1"
-    ]
+    "CNAME": "3c9ea7d8be2cd5b7.vercel-dns-017.com"
   },
   "country": "IN"
 }
