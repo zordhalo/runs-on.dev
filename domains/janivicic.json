@@ -15,6 +15,9 @@
           "priority": 10,
           "value": "mx1.improvmx.com"
         }
+      ],
+      "TXT": [
+        "20 mx2.improvmx.com"
       ]
     }
   }
