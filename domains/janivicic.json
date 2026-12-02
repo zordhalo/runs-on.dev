@@ -7,5 +7,15 @@
   "records": {
     "CNAME": "jonysvk.github.io"
   },
-  "country": "SK"
+  "country": "SK",
+  "subdomains": {
+    "janivicic": {
+      "MX": [
+        {
+          "priority": 10,
+          "value": "mx1.improvmx.com"
+        }
+      ]
+    }
+  }
 }
