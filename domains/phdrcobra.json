@@ -4,6 +4,10 @@
     "github": "PhDrCobra"
   },
   "claimedAt": "2026-12-02T19:51:12.820Z",
-  "records": {},
+  "records": {
+    "A": [
+      "158.180.39.240"
+    ]
+  },
   "country": "US"
 }
