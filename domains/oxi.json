@@ -4,7 +4,9 @@
     "github": "itzfallenme-bit"
   },
   "claimedAt": "2026-12-03T08:32:10.991Z",
-  "records": {},
+  "records": {
+    "CNAME": "ae98f1158b975e61.vercel-dns-017.com"
+  },
   "country": "IN",
   "subdomains": {
     "_vercel": {
