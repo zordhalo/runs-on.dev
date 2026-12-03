@@ -4,6 +4,8 @@
     "github": "naufalraism"
   },
   "claimedAt": "2026-10-23T09:04:50.186Z",
-  "records": {},
+  "records": {
+    "CNAME": "naufalraism.github.io"
+  },
   "country": "ID"
 }
