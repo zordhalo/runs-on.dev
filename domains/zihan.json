@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "zihanfakir.vercel.app"
   },
-  "country": "BD"
+  "country": "BD",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=zihan.runs-on.dev,92e2675251f8fd8c373c"
+      ]
+    }
+  }
 }
