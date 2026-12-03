@@ -4,6 +4,8 @@
     "github": "rya12348"
   },
   "claimedAt": "2026-12-03T23:06:31.190Z",
-  "records": {},
+  "records": {
+    "CNAME": "ink-harbor-2f9.pages.dev"
+  },
   "country": "US"
 }
