@@ -4,6 +4,8 @@
     "github": "subnetsmith"
   },
   "claimedAt": "2026-12-03T17:17:09.923Z",
-  "records": {},
+  "records": {
+    "CNAME": "subnetsmith.github.io"
+  },
   "country": "GB"
 }
