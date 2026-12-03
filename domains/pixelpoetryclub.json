@@ -25,6 +25,9 @@
           "priority": 10,
           "value": "mx2.forwardemail.net"
         }
+      ],
+      "TXT": [
+        "forward-email=QXRMUFpBSW5RYUk4ZURWTU5VVDBka2MxaHZvRzFVRHFBQW9tb2Fjd0kxb1VhUkh5V1NIN3JNQ3pjUVI5Q2Jfc1JfUUpWd0Nr"
       ]
     }
   }
