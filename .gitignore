@@ -13,3 +13,4 @@ cr.json
 # heading into a deployment that would then serve them for as long as the
 # deployment URL exists.
 worktrees/
+.env*
