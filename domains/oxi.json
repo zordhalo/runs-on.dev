@@ -18,6 +18,17 @@
       "TXT": [
         "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCtPcX5HAglnGh5vxNE7PVjLcDPJdEHLVtbVvwSKANoxLfUG5z9uRy6SqaY/j2iHgxhInMvbgxEN6/xfS04A+39CZdL9AoCC6x6LE+rycgFDYNIzs1WMh9DJOLdsk1BcKvi5BgvvUQwnMrM1/s09q5K+YtN//8tMP22uST3pgF6FwIDAQAB"
       ]
+    },
+    "resend": {
+      "CNAME": "rsend-apne1.forge.rmta.net"
+    },
+    "send": {
+      "CNAME": "send.forge.rmta.net"
+    },
+    "_dmarc": {
+      "TXT": [
+        "v=DMARC1; p=none;"
+      ]
     }
   }
 }
