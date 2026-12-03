@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "a33f2785aa287d90.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=abhay.runs-on.dev,768c3850fba43cb7490b"
-      ]
-    }
-  }
+  "country": "IN"
 }
