@@ -7,5 +7,10 @@
   "records": {
     "CNAME": "catalystappsail.cs.zohohost.in"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "7d756305571ad75409fd35d85d64c60b": {
+      "CNAME": "catalystappsail.cs.zohohost.in"
+    }
+  }
 }
