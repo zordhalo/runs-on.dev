@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "11da26766f52b915.vercel-dns-017.com"
   },
-  "country": "ID"
+  "country": "ID",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=jwsongs.runs-on.dev,ec2988901cbd9fd90958"
+      ]
+    }
+  }
 }
