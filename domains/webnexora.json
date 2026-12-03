@@ -5,5 +5,12 @@
   },
   "claimedAt": "2026-12-03T09:15:48.796Z",
   "records": {},
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=webnexora.runs-on.dev,19537e17ca0da56c97be"
+      ]
+    }
+  }
 }
