@@ -4,6 +4,8 @@
     "github": "germanbagutteorsomething"
   },
   "claimedAt": "2026-12-03T18:56:11.326Z",
-  "records": {},
+  "records": {
+    "CNAME": "germanbagutteorsomething.github.io"
+  },
   "country": "DE"
 }
