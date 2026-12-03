@@ -11,6 +11,9 @@
   "subdomains": {
     "7d756305571ad75409fd35d85d64c60b": {
       "CNAME": "catalystappsail.cs.zohohost.in"
+    },
+    "oci1._domainkey": {
+      "CNAME": "oci1.pixelpoetryclub.runs-on.dev.dkim.hyd1.oracleemaildelivery.com"
     }
   }
 }
