@@ -4,6 +4,8 @@
     "github": "No-name-required"
   },
   "claimedAt": "2026-12-02T19:55:11.995Z",
-  "records": {},
+  "records": {
+    "CNAME": "your-site.netlify.app"
+  },
   "country": "GB"
 }
