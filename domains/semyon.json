@@ -9,8 +9,8 @@
   },
   "country": "NL",
   "subdomains": {
-    "semyon": {
-      "CNAME": "8fede0f821bfdcc5.vercel-dns-017.com"
+    "_acme-challenge": {
+      "CNAME": "fpqukp854iv5kobk7r8p.cm.yandexcloud.net"
     }
   }
 }
