@@ -4,6 +4,8 @@
     "github": "zihanfokir"
   },
   "claimedAt": "2026-12-02T17:27:36.795Z",
-  "records": {},
+  "records": {
+    "CNAME": "zihanfakir.vercel.app"
+  },
   "country": "BD"
 }
