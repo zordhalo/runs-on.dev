@@ -4,6 +4,8 @@
     "github": "HarshPanchigar"
   },
   "claimedAt": "2026-12-04T19:44:29.318Z",
-  "records": {},
+  "records": {
+    "CNAME": "portfolio-uwvw.onrender.com"
+  },
   "country": "IN"
 }
