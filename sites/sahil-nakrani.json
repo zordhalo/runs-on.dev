@@ -1,7 +1,7 @@
 {
   "name": "sahil-nakrani",
   "owner": "sahil125-eng",
-  "active": "2b8a7f44",
+  "active": "8ceaa07e",
   "deployments": [
     {
       "id": "11a0f241",
@@ -14,7 +14,13 @@
       "at": "2026-12-04T19:57:29.407Z",
       "files": 1,
       "bytes": 4996487
+    },
+    {
+      "id": "8ceaa07e",
+      "at": "2026-12-04T21:09:48.238Z",
+      "files": 1,
+      "bytes": 102
     }
   ],
-  "updatedAt": "2026-12-04T19:57:29.407Z"
+  "updatedAt": "2026-12-04T21:09:48.238Z"
 }
