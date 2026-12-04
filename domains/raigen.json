@@ -4,7 +4,9 @@
     "github": "raigenlabs"
   },
   "claimedAt": "2026-11-25T06:05:53.626Z",
-  "records": {},
+  "records": {
+    "CNAME": "fbe46e99bf5eb24d.vercel-dns-017.com"
+  },
   "country": "IN",
   "subdomains": {
     "_vercel": {
