@@ -4,6 +4,8 @@
     "github": "benicio3D"
   },
   "claimedAt": "2026-12-04T20:34:20.613Z",
-  "records": {},
+  "records": {
+    "CNAME": "0a4b3992f70460a2.vercel-dns-017.com"
+  },
   "country": "BR"
 }
