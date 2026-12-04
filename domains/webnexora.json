@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "42beb88a3570f6a9.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=webnexora.runs-on.dev,19537e17ca0da56c97be"
-      ]
-    }
-  }
+  "country": "IN"
 }

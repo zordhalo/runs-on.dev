@@ -9,11 +9,6 @@
   },
   "country": "BD",
   "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=zihan.runs-on.dev,92e2675251f8fd8c373c"
-      ]
-    },
     "zihan": {
       "CNAME": "5529d533df82994c.vercel-dns-017.com"
     }

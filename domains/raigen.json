@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "fbe46e99bf5eb24d.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=raigen.runs-on.dev,d4a57cbe5cca62434ecb"
-      ]
-    }
-  }
+  "country": "IN"
 }

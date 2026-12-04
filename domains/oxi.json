@@ -9,11 +9,6 @@
   },
   "country": "IN",
   "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=oxi.runs-on.dev,ff3b5511ef3a69f3e9a2"
-      ]
-    },
     "resend._domainkey": {
       "TXT": [
         "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCtPcX5HAglnGh5vxNE7PVjLcDPJdEHLVtbVvwSKANoxLfUG5z9uRy6SqaY/j2iHgxhInMvbgxEN6/xfS04A+39CZdL9AoCC6x6LE+rycgFDYNIzs1WMh9DJOLdsk1BcKvi5BgvvUQwnMrM1/s09q5K+YtN//8tMP22uST3pgF6FwIDAQAB"

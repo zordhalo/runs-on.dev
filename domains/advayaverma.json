@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "59d51779e3736c0d.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=advayaverma.runs-on.dev,7e6f9c01ad35b5762048"
-      ]
-    }
-  }
+  "country": "IN"
 }
