@@ -4,6 +4,8 @@
     "github": "xp-pranav"
   },
   "claimedAt": "2026-12-04T18:25:57.194Z",
-  "records": {},
+  "records": {
+    "CNAME": "xp-pranav.dev"
+  },
   "country": "IN"
 }
