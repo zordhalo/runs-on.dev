@@ -5,7 +5,12 @@
   },
   "claimedAt": "2026-12-03T08:32:10.991Z",
   "records": {
-    "CNAME": "ae98f1158b975e61.vercel-dns-017.com"
+    "MX": [
+      {
+        "priority": 10,
+        "value": "receive-apne1.forge.rmta.net"
+      }
+    ]
   },
   "country": "IN",
   "subdomains": {
