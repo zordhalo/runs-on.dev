@@ -4,6 +4,8 @@
     "github": "m1sh7777"
   },
   "claimedAt": "2026-09-17T15:42:30.737Z",
-  "records": {},
+  "records": {
+    "CNAME": "12796169d7078d8b.vercel-dns-017.com"
+  },
   "country": "SA"
 }
