@@ -9,7 +9,7 @@
   "subdomains": {
     "_vercel": {
       "TXT": [
-        "vc-domain-verify=runs-on.dev,8d7616e7869c8db5f618"
+        "vc-domain-verify=raigen.runs-on.dev,d4a57cbe5cca62434ecb"
       ]
     }
   }
