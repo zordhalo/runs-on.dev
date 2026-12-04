@@ -5,7 +5,9 @@
   },
   "claimedAt": "2026-12-04T14:26:30.794Z",
   "records": {
-    "CNAME": "sltechcl.com"
+    "A": [
+      "181.161.246.231"
+    ]
   },
   "country": "CL"
 }
