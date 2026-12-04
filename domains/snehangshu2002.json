@@ -4,6 +4,8 @@
     "github": "snehangshu2002"
   },
   "claimedAt": "2026-12-04T17:22:47.287Z",
-  "records": {},
+  "records": {
+    "CNAME": "403e6dedb9872e9e.vercel-dns-017.com"
+  },
   "country": "IN"
 }
