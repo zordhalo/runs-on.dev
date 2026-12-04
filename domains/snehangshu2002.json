@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "403e6dedb9872e9e.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=snehangshu2002.runs-on.dev,d0e3b75c10e2c0d39dad"
+      ]
+    }
+  }
 }
