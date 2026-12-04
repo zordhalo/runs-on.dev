@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "0a4b3992f70460a2.vercel-dns-017.com"
   },
-  "country": "BR"
+  "country": "BR",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=dodideiyu.runs-on.dev,fd0b7866b12ed7dde1bb"
+      ]
+    }
+  }
 }
