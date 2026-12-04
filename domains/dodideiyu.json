@@ -9,6 +9,11 @@
   },
   "country": "BR",
   "subdomains": {
+    "_vercelw": {
+      "TXT": [
+        "vc-domain-verify=dodideiyu.runs-on.dev,fd0b7866b12ed7dde1bb"
+      ]
+    },
     "_vercel": {
       "TXT": [
         "vc-domain-verify=dodideiyu.runs-on.dev,fd0b7866b12ed7dde1bb"
