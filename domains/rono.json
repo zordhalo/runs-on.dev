@@ -4,6 +4,8 @@
     "github": "rono-007"
   },
   "claimedAt": "2026-12-04T16:56:09.159Z",
-  "records": {},
+  "records": {
+    "CNAME": "13e54fa722194448.vercel-dns-017.com"
+  },
   "country": "IN"
 }
