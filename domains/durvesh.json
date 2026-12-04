@@ -4,6 +4,8 @@
     "github": "DurvAcee"
   },
   "claimedAt": "2026-12-04T16:44:03.118Z",
-  "records": {},
+  "records": {
+    "CNAME": "0c012778e318c067.vercel-dns-017.com"
+  },
   "country": "IN"
 }
