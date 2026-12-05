@@ -4,6 +4,8 @@
     "github": "sarthak09-cell"
   },
   "claimedAt": "2026-12-05T13:15:10.223Z",
-  "records": {},
+  "records": {
+    "CNAME": "sarthak09-cell.github.io"
+  },
   "country": "IN"
 }
