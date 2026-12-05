@@ -4,6 +4,8 @@
     "github": "PranavChamoli06"
   },
   "claimedAt": "2026-12-05T12:33:48.252Z",
-  "records": {},
+  "records": {
+    "CNAME": "7ca7c3eb97550cd4.vercel-dns-017.com"
+  },
   "country": "IN"
 }
