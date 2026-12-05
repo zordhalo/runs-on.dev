@@ -4,6 +4,8 @@
     "github": "Sachin844123"
   },
   "claimedAt": "2026-12-05T17:13:33.457Z",
-  "records": {},
+  "records": {
+    "CNAME": "sachin-singh-security.vercel.app"
+  },
   "country": "IN"
 }
