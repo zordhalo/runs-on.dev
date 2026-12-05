@@ -5,5 +5,9 @@
   },
   "claimedAt": "2026-12-05T12:21:40.525Z",
   "records": {},
-  "country": "IN"
+  "country": "IN",
+  "profile": {
+    "name": "Krishnendu Adak",
+    "bio": "Developer"
+  }
 }
