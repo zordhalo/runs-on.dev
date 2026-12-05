@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "245898d3ea79f493.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=arpan.runs-on.dev,60b59f851137b3853923"
+      ]
+    }
+  }
 }
