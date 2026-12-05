@@ -4,6 +4,8 @@
     "github": "sachinmasti"
   },
   "claimedAt": "2026-12-05T08:57:23.702Z",
-  "records": {},
+  "records": {
+    "CNAME": "f795de26ec63a51e.vercel-dns-017.com"
+  },
   "country": "IN"
 }
