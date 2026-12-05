@@ -4,6 +4,8 @@
     "github": "shubhamsharma39"
   },
   "claimedAt": "2026-12-05T08:19:10.967Z",
-  "records": {},
+  "records": {
+    "CNAME": "shubhamsharma-ops.netlify.app"
+  },
   "country": "IN"
 }
