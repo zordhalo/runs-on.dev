@@ -4,6 +4,8 @@
     "github": "sainivedh26-sudo"
   },
   "claimedAt": "2026-09-17T17:48:28.519Z",
-  "records": {},
+  "records": {
+    "CNAME": "d1815a9cf76d6d43.vercel-dns-017.com"
+  },
   "country": "IN"
 }
