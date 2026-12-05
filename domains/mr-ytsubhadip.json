@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "fce8b6605e7fa461.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=mr-ytsubhadip.runs-on.dev,e846e526c237cab4263b"
+      ]
+    }
+  }
 }
