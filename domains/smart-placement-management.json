@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "3bc5a7dc62585f28.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=smart-placement-management.runs-on.dev,b15a4ddd5365fed64ebe"
-      ]
-    }
-  }
+  "country": "IN"
 }

@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "14326e1a4eebd1b3.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=hemangjain.runs-on.dev,119e78beb5e45017c67a"
-      ]
-    }
-  }
+  "country": "IN"
 }

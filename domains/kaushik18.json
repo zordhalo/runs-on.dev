@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "00be2ec1f004373c.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=kaushik18.runs-on.dev,4d6230b615bffac52b21"
-      ]
-    }
-  }
+  "country": "IN"
 }
