@@ -7,5 +7,14 @@
   "records": {
     "URL": "https://pixasi.web.app"
   },
-  "country": "AE"
+  "country": "AE",
+  "profile": {
+    "name": "Pixasi",
+    "links": [
+      {
+        "label": "My Portfolio",
+        "url": "https://pixasi.web.app"
+      }
+    ]
+  }
 }
