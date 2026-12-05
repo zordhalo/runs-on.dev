@@ -4,6 +4,8 @@
     "github": "mohamedarman"
   },
   "claimedAt": "2026-12-05T17:14:04.304Z",
-  "records": {},
+  "records": {
+    "CNAME": "mohamedarman.github.io"
+  },
   "country": "IN"
 }
