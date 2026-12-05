@@ -4,6 +4,8 @@
     "github": "StarBoy013"
   },
   "claimedAt": "2026-12-05T14:17:56.001Z",
-  "records": {},
+  "records": {
+    "CNAME": "d2962e0b22dddcf7.vercel-dns-017.com"
+  },
   "country": "IN"
 }
