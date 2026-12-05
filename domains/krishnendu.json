@@ -11,5 +11,12 @@
   "profile": {
     "name": "Krishnendu Adak",
     "bio": "Developer"
+  },
+  "subdomains": {
+    "vercel": {
+      "TXT": [
+        "vc-domain-verify=krishnendu.runs-on.dev,da7b6a55b2cd478d97b5"
+      ]
+    }
   }
 }
