@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "e22f623942dbb421.vercel-dns-017.com"
   },
-  "country": "BD"
+  "country": "BD",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=alshahriarsowan.runs-on.dev,021fb093cd12751608eb"
+      ]
+    }
+  }
 }
