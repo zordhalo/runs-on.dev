@@ -9,7 +9,7 @@
   },
   "country": "BD",
   "subdomains": {
-    "_vercel": {
+    "vc-domain-verify": {
       "TXT": [
         "vc-domain-verify=alshahriarsowan.runs-on.dev,021fb093cd12751608eb"
       ]
