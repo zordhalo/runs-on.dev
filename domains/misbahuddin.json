@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "bae7aca805c9dab0.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=misbahuddin.runs-on.dev,790117e46046bd8e12ee"
+      ]
+    }
+  }
 }
