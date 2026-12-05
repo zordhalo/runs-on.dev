@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "c200f4a09f568c1c.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=cine-together.runs-on.dev,4e6b07c5a81dc609d175"
+      ]
+    }
+  }
 }
