@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "accdb232ad3971b4.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=prathamsharma.runs-on.dev,92fee3febb91a9adecd3"
+      ]
+    }
+  }
 }
