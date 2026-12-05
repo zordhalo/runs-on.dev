@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "10e9effe22c2e253.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=rsahani.runs-on.dev,d4799c00dab7236d8870"
+      ]
+    }
+  }
 }
