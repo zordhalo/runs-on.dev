@@ -4,6 +4,8 @@
     "github": "Rahul-Sahani04"
   },
   "claimedAt": "2026-12-05T08:16:43.351Z",
-  "records": {},
+  "records": {
+    "CNAME": "rsahani.vercel.com"
+  },
   "country": "IN"
 }
