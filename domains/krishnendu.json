@@ -4,7 +4,9 @@
     "github": "QuantumSenpai"
   },
   "claimedAt": "2026-12-05T12:21:40.525Z",
-  "records": {},
+  "records": {
+    "CNAME": "71f8716580a112e0.vercel-dns-017.com"
+  },
   "country": "IN",
   "profile": {
     "name": "Krishnendu Adak",
