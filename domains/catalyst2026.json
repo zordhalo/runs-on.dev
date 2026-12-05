@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "8ffee5d54496f2c0.vercel-dns-017.com"
   },
-  "country": "NP"
+  "country": "NP",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=catalyst2026.runs-on.dev,cc233df138df87767737"
+      ]
+    }
+  }
 }
