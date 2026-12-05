@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "d2962e0b22dddcf7.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=parikshitjajwan.runs-on.dev,546240509ce9bbcfe8f9"
+      ]
+    }
+  }
 }
