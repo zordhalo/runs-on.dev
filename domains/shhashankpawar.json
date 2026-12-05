@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "9c9458a5967edea9.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=shhashankpawar.runs-on.dev,4a67679b3297b4391afd"
+      ]
+    }
+  }
 }
