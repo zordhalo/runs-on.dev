@@ -7,5 +7,18 @@
   "records": {
     "CNAME": "4fdbe821b9239179.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "resend._domainkey": {
+      "TXT": [
+        "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCdqncISxo3nANLMd0BHnOtgwcj+aLB8fcDyHcn8uzRZ0YyGlbSgqoLCv9fqD18tQz2hIsqdAKnubacqqIoc8aGr7Rl/4/nJiCV84qLSBXVzlzq7YTAlReEiAmcVh5Cuaj0IM5dW3TmXgE9XFVw4QErFmYPagGNhBnBwiB0cpsbRQIDAQAB"
+      ]
+    },
+    "rsend": {
+      "CNAME": "rsend-apne1.forge.rmta.net"
+    },
+    "send": {
+      "CNAME": "send.forge.rmta.net"
+    }
+  }
 }
