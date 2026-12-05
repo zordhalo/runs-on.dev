@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "7ca7c3eb97550cd4.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=pranavchamoli.runs-on.dev,e5765bde9078a21e9edd"
-      ]
-    }
-  }
+  "country": "IN"
 }

@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "4347c6f0e009674c.vercel-dns-017.com"
   },
-  "country": "BD",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=armankabir.runs-on.dev,b2df01ef938bffa2aef9"
-      ]
-    }
-  }
+  "country": "BD"
 }

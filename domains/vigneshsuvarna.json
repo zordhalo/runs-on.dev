@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "c3e4b0fb2b1e5b03.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=vigneshsuvarna.runs-on.dev,5450b6804419417c0407"
-      ]
-    }
-  }
+  "country": "IN"
 }

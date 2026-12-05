@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "8f2c8c4d15fa880f.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=tanmoydas.runs-on.dev,5b2da8854ffa2a48e1ee"
-      ]
-    }
-  }
+  "country": "IN"
 }
