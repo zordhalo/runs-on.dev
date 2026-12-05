@@ -4,6 +4,8 @@
     "github": "umarrrashid"
   },
   "claimedAt": "2026-12-05T16:25:30.469Z",
-  "records": {},
+  "records": {
+    "CNAME": "1d13f449c87d922a.vercel-dns-017.com"
+  },
   "country": "IN"
 }
