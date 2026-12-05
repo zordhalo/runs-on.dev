@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "1d13f449c87d922a.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=umarrrashid.runs-on.dev,246118afd5083c2b4a48"
+      ]
+    }
+  }
 }
