@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "f795de26ec63a51e.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=masti.runs-on.dev,c092cdbed00da8e8e3af"
+      ]
+    }
+  }
 }
