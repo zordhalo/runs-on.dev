@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "6a7491260430ddfc.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=mohitbhargav.runs-on.dev,1a451c2dc2407e5b20c8"
+      ]
+    }
+  }
 }
