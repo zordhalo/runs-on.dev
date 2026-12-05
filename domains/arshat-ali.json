@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "arshat-81.github.io"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_discord": {
+      "TXT": [
+        "dh=247898c69122c901433ab933bdbc28155e67577e"
+      ]
+    }
+  }
 }
