@@ -4,6 +4,8 @@
     "github": "misbahuddin8459-create"
   },
   "claimedAt": "2026-12-05T14:11:51.940Z",
-  "records": {},
+  "records": {
+    "CNAME": "styleweb-six.vercel.app"
+  },
   "country": "IN"
 }
