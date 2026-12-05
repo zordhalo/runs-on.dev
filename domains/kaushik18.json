@@ -5,5 +5,12 @@
   },
   "claimedAt": "2026-12-05T06:45:36.405Z",
   "records": {},
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=kaushik18.runs-on.dev,4d6230b615bffac52b21"
+      ]
+    }
+  }
 }
