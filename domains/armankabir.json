@@ -4,6 +4,8 @@
     "github": "Armankabirr"
   },
   "claimedAt": "2026-12-05T11:18:45.600Z",
-  "records": {},
+  "records": {
+    "CNAME": "cname.vercel-dns.com"
+  },
   "country": "BD"
 }
