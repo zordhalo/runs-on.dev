@@ -13,7 +13,7 @@
     "bio": "Developer"
   },
   "subdomains": {
-    "vercel": {
+    "_vercel": {
       "TXT": [
         "vc-domain-verify=krishnendu.runs-on.dev,da7b6a55b2cd478d97b5"
       ]
