@@ -4,6 +4,8 @@
     "github": "Mmouath"
   },
   "claimedAt": "2026-12-06T16:56:39.742Z",
-  "records": {},
+  "records": {
+    "CNAME": "cf1e097d9bd34379.vercel-dns-017.com"
+  },
   "country": "SA"
 }
