@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "3855c302ac7e087a.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=vardhan.runs-on.dev,d927fc5738085d3bc869"
+      ]
+    }
+  }
 }
