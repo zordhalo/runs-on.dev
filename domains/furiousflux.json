@@ -4,7 +4,9 @@
     "github": "bhavya0219-sudo"
   },
   "claimedAt": "2026-12-06T11:28:25.276Z",
-  "records": {},
+  "records": {
+    "CNAME": "39951dc779c6a551.vercel-dns-017.com"
+  },
   "country": "IN",
   "subdomains": {
     "furiousflux": {
