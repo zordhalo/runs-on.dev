@@ -4,6 +4,8 @@
     "github": "vbp-web"
   },
   "claimedAt": "2026-10-03T04:49:27.000Z",
-  "records": {},
+  "records": {
+    "CNAME": "b2cbd5fe4bc7ff00.vercel-dns-017.com"
+  },
   "country": "IN"
 }
