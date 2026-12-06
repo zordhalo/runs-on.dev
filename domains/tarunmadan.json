@@ -4,6 +4,8 @@
     "github": "TarunTM"
   },
   "claimedAt": "2026-12-06T12:02:12.365Z",
-  "records": {},
+  "records": {
+    "CNAME": "5af38730dfaa7bf4.vercel-dns-017.com"
+  },
   "country": "IN"
 }
