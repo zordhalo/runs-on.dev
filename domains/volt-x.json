@@ -4,6 +4,8 @@
     "github": "MeetNimbalkar"
   },
   "claimedAt": "2026-12-06T07:13:49.207Z",
-  "records": {},
+  "records": {
+    "CNAME": "meetnimbalkar.github.io"
+  },
   "country": "IN"
 }
