@@ -5,5 +5,15 @@
   },
   "claimedAt": "2026-12-06T20:19:48.362Z",
   "records": {},
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "poojaagroservices": {
+      "CNAME": "0456c137ca8c481d.vercel-dns-017.com"
+    },
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=poojaagroservices.sxhxl.runs-on.dev,9b7a8bb787b788821f88"
+      ]
+    }
+  }
 }
