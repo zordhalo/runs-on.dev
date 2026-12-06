@@ -11,7 +11,7 @@
   "subdomains": {
     "_vercel": {
       "TXT": [
-        "vc-domain-verify=blog.sai.runs-on.dev,d556e689c0b2712bebfb"
+        "vc-domain-verify=sai.runs-on.dev,fb713a5c46e0b9ca38d6"
       ]
     },
     "blog": {
