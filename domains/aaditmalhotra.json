@@ -4,6 +4,8 @@
     "github": "aadithere"
   },
   "claimedAt": "2026-10-31T17:30:21.767Z",
-  "records": {},
+  "records": {
+    "CNAME": "48fda1bc64cbde9e.vercel-dns-017.com"
+  },
   "country": "IN"
 }
