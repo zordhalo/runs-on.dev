@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "cf1e097d9bd34379.vercel-dns-017.com"
   },
-  "country": "SA"
+  "country": "SA",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=mouath.runs-on.dev,4204e4abc9c235970e28"
+      ]
+    }
+  }
 }
