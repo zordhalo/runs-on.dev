@@ -14,5 +14,14 @@
         "vc-domain-verify=umarrrashid.runs-on.dev,246118afd5083c2b4a48"
       ]
     }
+  },
+  "profile": {
+    "name": "portfolio",
+    "links": [
+      {
+        "label": "portfolio",
+        "url": "https://github.com/umarrrashid/portfolio"
+      }
+    ]
   }
 }
