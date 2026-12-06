@@ -4,6 +4,8 @@
     "github": "jyotishman-dev"
   },
   "claimedAt": "2026-12-06T14:18:35.717Z",
-  "records": {},
+  "records": {
+    "CNAME": "jyotishman1e4eba09f2af8ded.vercel-dns-017.com"
+  },
   "country": "IN"
 }
