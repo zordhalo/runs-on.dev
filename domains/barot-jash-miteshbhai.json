@@ -4,6 +4,8 @@
     "github": "jash1509"
   },
   "claimedAt": "2026-12-06T11:14:46.671Z",
-  "records": {},
+  "records": {
+    "CNAME": "barot-jash-miteshbhai.vercel.app"
+  },
   "country": "IN"
 }
