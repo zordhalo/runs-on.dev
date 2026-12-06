@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "7cfb93c0f423df60.vercel-dns-017.com"
   },
-  "country": "PH"
+  "country": "PH",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=manganarrate.runs-on.dev,0865ab7e07bc56e63731"
+      ]
+    }
+  }
 }
