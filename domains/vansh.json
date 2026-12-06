@@ -22,6 +22,9 @@
     },
     "tacit": {
       "CNAME": "tacit-3in.pages.dev"
+    },
+    "bargesense": {
+      "CNAME": "bargesense.pages.dev"
     }
   }
 }
