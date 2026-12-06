@@ -4,6 +4,8 @@
     "github": "vardhanthadala"
   },
   "claimedAt": "2026-12-06T11:43:49.086Z",
-  "records": {},
+  "records": {
+    "CNAME": "vardhanthadala.github.io"
+  },
   "country": "IN"
 }
