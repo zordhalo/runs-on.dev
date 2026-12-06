@@ -5,5 +5,23 @@
   },
   "claimedAt": "2026-12-06T03:19:42.044Z",
   "records": {},
-  "country": "IN"
+  "country": "IN",
+  "profile": {
+    "name": "Naitik-goyal-1",
+    "bio": "Software Developer | Graphic Designer | Creative Problem Solver. I build digital experiences, solve real-world problems, and turn ideas into impactful solutions through technology and design.",
+    "links": [
+      {
+        "label": "My portfolio",
+        "url": "https://naitikgoyal-portfolio.netlify.app/"
+      },
+      {
+        "label": "Github",
+        "url": "https://naitikgoyal-portfolio.netlify.app/"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/naitik-goyal-og"
+      }
+    ]
+  }
 }
