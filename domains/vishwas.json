@@ -4,6 +4,8 @@
     "github": "codingrituals"
   },
   "claimedAt": "2026-10-18T12:50:02.123Z",
-  "records": {},
+  "records": {
+    "CNAME": "jazzy-sunshine-256b3d.netlify.app"
+  },
   "country": "IN"
 }
