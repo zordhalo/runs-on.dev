@@ -10,9 +10,7 @@
   "country": "IN",
   "subdomains": {
     "toolblocks": {
-      "TXT": [
-        "a4e7b11b931a6255a7c23af8a89671b9"
-      ]
+      "CNAME": "toolblocks.netlify.app"
     }
   }
 }
