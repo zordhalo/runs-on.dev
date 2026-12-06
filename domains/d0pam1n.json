@@ -4,6 +4,10 @@
     "github": "d0pam111n"
   },
   "claimedAt": "2026-12-06T14:34:42.978Z",
-  "records": {},
+  "records": {
+    "A": [
+      "95.142.89.68"
+    ]
+  },
   "country": "TJ"
 }
