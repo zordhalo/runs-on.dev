@@ -7,12 +7,5 @@
   "records": {
     "URL": "https://voltx-delta.vercel.app/"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=volt-x.runs-on.dev,fb1362e6899bc4ace184"
-      ]
-    }
-  }
+  "country": "IN"
 }
