@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "81ff48376dccdd6e.vercel-dns-017.com"
   },
-  "country": "AE",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=razique.runs-on.dev,9192427abc92cb64add6"
-      ]
-    }
-  }
+  "country": "AE"
 }

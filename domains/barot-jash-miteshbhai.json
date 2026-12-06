@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "f6c6974a72f5a853.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=barot-jash-miteshbhai.runs-on.dev,5e4d0241415a12546774"
-      ]
-    }
-  }
+  "country": "IN"
 }

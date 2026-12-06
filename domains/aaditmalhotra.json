@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "48fda1bc64cbde9e.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=aaditmalhotra.runs-on.dev,7a8079afddc30a3953e8"
-      ]
-    }
-  }
+  "country": "IN"
 }

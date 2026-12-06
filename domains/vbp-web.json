@@ -9,11 +9,6 @@
   },
   "country": "IN",
   "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=vbp-web.runs-on.dev,cb05e3d6d7eea6c55c98"
-      ]
-    },
     "vbp-web": {
       "CNAME": "b2cbd5fe4bc7ff00.vercel-dns-017.com"
     }
