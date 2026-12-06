@@ -4,6 +4,8 @@
     "github": "mayank659"
   },
   "claimedAt": "2026-12-06T13:21:55.212Z",
-  "records": {},
+  "records": {
+    "CNAME": "1803f645885f589b.vercel-dns-017.com"
+  },
   "country": "IN"
 }
