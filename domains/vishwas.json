@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "jazzy-sunshine-256b3d.netlify.app"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "subdomain-owner-verification": {
+      "TXT": [
+        "a6a4f2408ec300e953331a58cffd6c50"
+      ]
+    }
+  }
 }
