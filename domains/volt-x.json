@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "210287e9e4b36b90.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=volt-x.runs-on.dev,10dff57da2121a055474"
+      ]
+    }
+  }
 }
