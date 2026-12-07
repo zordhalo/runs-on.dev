@@ -5,5 +5,15 @@
   },
   "claimedAt": "2026-12-07T09:43:36.459Z",
   "records": {},
-  "country": "IN"
+  "country": "IN",
+  "profile": {
+    "name": "aspire488",
+    "bio": "CSE Student building AI systems, developer tools & automation — learning by shipping.",
+    "links": [
+      {
+        "label": "https://aspire488.github.io/aspire488/",
+        "url": "https://aspire488.github.io/aspire488/"
+      }
+    ]
+  }
 }
