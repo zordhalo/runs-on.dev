@@ -4,7 +4,9 @@
     "github": "othergalaxiesstuff-stack"
   },
   "claimedAt": "2026-12-07T21:26:21.229Z",
-  "records": {},
+  "records": {
+    "CNAME": "2eeaaafaaa5c5d54.vercel-dns-017.com"
+  },
   "country": "IT",
   "subdomains": {
     "_vercel": {
