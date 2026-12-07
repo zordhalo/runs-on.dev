@@ -11,6 +11,11 @@
   "subdomains": {
     "www": {
       "CNAME": "28abf2ba66e896dd.vercel-dns-017.com"
+    },
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=www.udhaardesk.runs-on.dev,74c2f7439dc42fbc661e"
+      ]
     }
   }
 }
