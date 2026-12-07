@@ -4,6 +4,8 @@
     "github": "Vedansh-Harish-Ail"
   },
   "claimedAt": "2026-12-07T13:56:44.924Z",
-  "records": {},
+  "records": {
+    "CNAME": "vedansh-portfolio-beta.vercel.app"
+  },
   "country": "IN"
 }
