@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "dipreya.netlify.app"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "subdomain-owner-verification": {
+      "TXT": [
+        "814254fe3c2e9086cf6509fd849cb4bf"
+      ]
+    }
+  }
 }
