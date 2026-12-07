@@ -4,6 +4,8 @@
     "github": "dotakey"
   },
   "claimedAt": "2026-12-07T18:56:51.550Z",
-  "records": {},
+  "records": {
+    "CNAME": "kesalgagameridhima.netlify.app"
+  },
   "country": "IN"
 }
