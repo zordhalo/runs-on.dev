@@ -5,9 +5,7 @@
   },
   "claimedAt": "2026-12-02T12:45:03.518Z",
   "records": {
-    "TXT": [
-      "814254fe3c2e9086cf6509fd849cb4bf"
-    ]
+    "CNAME": "dipreya.netlify.app"
   },
   "country": "IN",
   "subdomains": {
