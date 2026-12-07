@@ -10,8 +10,8 @@
   "country": "GB",
   "subdomains": {
     "test": {
-      "A": [
-        "1.1.1.1"
+      "TXT": [
+        "https://velina-web.base44.app"
       ]
     }
   }
