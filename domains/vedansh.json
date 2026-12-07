@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "c13f99a164d9f731.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=vedansh.runs-on.dev,c0357df55d1bb22b6848"
-      ]
-    }
-  }
+  "country": "IN"
 }

@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "ab3fbc28f71ca529.vercel-dns-017.com"
   },
-  "country": "GB",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=parasmistry.runs-on.dev,d51bf490ad832d1409ce"
-      ]
-    }
-  }
+  "country": "GB"
 }

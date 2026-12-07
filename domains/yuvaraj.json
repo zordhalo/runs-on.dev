@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "6c0b211cbb7b609e.vercel-dns-013.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=yuvaraj.runs-on.dev,822f0372512b22e4f086"
-      ]
-    }
-  }
+  "country": "IN"
 }

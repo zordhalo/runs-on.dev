@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "93e185c54c2994f0.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=adwaith.runs-on.dev,e6988f37a6ce1720e8d0"
-      ]
-    }
-  }
+  "country": "IN"
 }

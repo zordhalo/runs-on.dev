@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "5f3b932026042cc1.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=sahil-goyal.runs-on.dev,7c919d07cf5afc3dc8bd"
-      ]
-    }
-  }
+  "country": "IN"
 }

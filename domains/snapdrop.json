@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "e2629cd4c9e3af03.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=snapdrop.runs-on.dev,e70a89b6840ab7386f50"
-      ]
-    }
-  }
+  "country": "IN"
 }

@@ -9,11 +9,6 @@
   },
   "country": "IN",
   "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=sai.runs-on.dev,fb713a5c46e0b9ca38d6"
-      ]
-    },
     "blog": {
       "CNAME": "a26f9e5d02efb15b.vercel-dns-017.com"
     }
