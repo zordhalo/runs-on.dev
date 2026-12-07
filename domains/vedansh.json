@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "vedansh-portfolio-beta.vercel.app"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=vedansh.runs-on.dev,c0357df55d1bb22b6848"
+      ]
+    }
+  }
 }
