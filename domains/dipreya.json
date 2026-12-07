@@ -4,6 +4,8 @@
     "github": "jagadishparjapath"
   },
   "claimedAt": "2026-12-02T12:45:03.518Z",
-  "records": {},
+  "records": {
+    "CNAME": "dipreya.netlify.app"
+  },
   "country": "IN"
 }
