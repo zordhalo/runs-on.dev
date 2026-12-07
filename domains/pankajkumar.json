@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "c6672858786b63d7.vercel-dns-017.com"
   },
-  "country": "PK"
+  "country": "PK",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=pankajkumar.runs-on.dev,8092f86fd9193167522c"
+      ]
+    }
+  }
 }
