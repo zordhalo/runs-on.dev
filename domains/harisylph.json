@@ -7,5 +7,13 @@
   "records": {
     "CNAME": "harisylph.com.vn"
   },
-  "country": "VN"
+  "country": "VN",
+  "profile": {
+    "links": [
+      {
+        "label": "My CMD Pack",
+        "url": "https://my-site-cies.onrender.com/"
+      }
+    ]
+  }
 }
