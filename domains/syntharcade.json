@@ -13,9 +13,6 @@
       "TXT": [
         "vc-domain-verify=syntharcade.free.nf,28cd7ec26a5bf42ba9f5"
       ]
-    },
-    "syntharcade": {
-      "CNAME": "2eeaaafaaa5c5d54.vercel-dns-017.com"
     }
   }
 }
