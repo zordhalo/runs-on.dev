@@ -4,6 +4,8 @@
     "github": "shaizanalam"
   },
   "claimedAt": "2026-12-07T16:14:41.177Z",
-  "records": {},
+  "records": {
+    "CNAME": "7caedc18aedfce00.vercel-dns-017.com"
+  },
   "country": "IN"
 }
