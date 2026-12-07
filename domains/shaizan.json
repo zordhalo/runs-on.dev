@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "7caedc18aedfce00.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=shaizan.runs-on.dev,b23c3ddcd4f4d21d219e"
-      ]
-    }
-  }
+  "country": "IN"
 }
