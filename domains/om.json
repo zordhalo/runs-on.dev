@@ -4,6 +4,8 @@
     "github": "omjoshi-2307"
   },
   "claimedAt": "2026-12-07T05:15:16.105Z",
-  "records": {},
+  "records": {
+    "CNAME": "7309180fe33e317c.vercel-dns-017.com"
+  },
   "country": "IN"
 }
