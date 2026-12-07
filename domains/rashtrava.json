@@ -4,6 +4,8 @@
     "github": "rashtrava"
   },
   "claimedAt": "2026-12-07T17:45:51.030Z",
-  "records": {},
+  "records": {
+    "CNAME": "rashtrava.pages.dev"
+  },
   "country": "IN"
 }
