@@ -4,7 +4,9 @@
     "github": "devdeepak-18"
   },
   "claimedAt": "2026-12-08T03:14:35.177Z",
-  "records": {},
+  "records": {
+    "CNAME": "devdeepak-apps.pages.dev"
+  },
   "country": "IN",
   "profile": {
     "name": "Deepak Mishra",
