@@ -5,9 +5,7 @@
   },
   "claimedAt": "2026-12-08T04:42:15.890Z",
   "records": {
-    "TXT": [
-      "vc-domain-verify=dharun.runs-on.dev,0705a2de35bb42cc9c40"
-    ]
+    "CNAME": "a784f323ecdc0acd.vercel-dns-017.com"
   },
   "country": "IN"
 }
