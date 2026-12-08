@@ -4,6 +4,8 @@
     "github": "dharunkumar-sh"
   },
   "claimedAt": "2026-12-08T04:42:15.890Z",
-  "records": {},
+  "records": {
+    "CNAME": "dharunkumar-sh.github.io"
+  },
   "country": "IN"
 }
