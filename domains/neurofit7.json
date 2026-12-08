@@ -7,15 +7,5 @@
   "records": {
     "CNAME": "ad4ea92dbf7ef906.vercel-dns-017.com"
   },
-  "country": "CO",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=cancha.neurofit7.runs-on.dev,12448fdb388276f3b786"
-      ]
-    },
-    "cancha": {
-      "CNAME": "7fe98586c48f242c.vercel-dns-017.com"
-    }
-  }
+  "country": "CO"
 }
