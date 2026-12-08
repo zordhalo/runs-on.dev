@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "felix-forge-academy.onrender.com"
   },
-  "country": "NG"
+  "country": "NG",
+  "subdomains": {
+    "google": {
+      "TXT": [
+        "google-site-verification=CV52d-FK_a0HeJiT04XqLXtTZZaNtaV8G17FPrsBBDY"
+      ]
+    }
+  }
 }
