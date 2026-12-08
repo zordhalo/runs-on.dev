@@ -4,6 +4,8 @@
     "github": "Spidy-AB17"
   },
   "claimedAt": "2026-12-08T13:05:26.709Z",
-  "records": {},
+  "records": {
+    "CNAME": "spidy-ab17.github.io"
+  },
   "country": "IN"
 }
