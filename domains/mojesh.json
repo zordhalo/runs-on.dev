@@ -4,6 +4,8 @@
     "github": "mojesh1950"
   },
   "claimedAt": "2026-12-08T07:46:30.297Z",
-  "records": {},
+  "records": {
+    "CNAME": "mojesh.com"
+  },
   "country": "IN"
 }
