@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "a9ffea9f94b9bb61.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=radar.runs-on.dev,274b98bff4060a982a58"
-      ]
-    }
-  }
+  "country": "IN"
 }
