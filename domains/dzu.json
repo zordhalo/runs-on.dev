@@ -7,10 +7,5 @@
   "records": {
     "URL": "https://nc.lleyn-coho.ts.net"
   },
-  "country": "FR",
-  "subdomains": {
-    "test": {
-      "CNAME": "example.org"
-    }
-  }
+  "country": "FR"
 }
