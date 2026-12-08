@@ -5,5 +5,14 @@
   },
   "claimedAt": "2026-12-08T03:14:35.177Z",
   "records": {},
-  "country": "IN"
+  "country": "IN",
+  "profile": {
+    "name": "Deepak Mishra",
+    "links": [
+      {
+        "label": "My Portfolio/Contact Me",
+        "url": "https://deepakmishra18.netlify.app/"
+      }
+    ]
+  }
 }
