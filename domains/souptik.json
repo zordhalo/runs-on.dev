@@ -4,6 +4,8 @@
     "github": "d-souptik24"
   },
   "claimedAt": "2026-12-08T20:10:31.434Z",
-  "records": {},
+  "records": {
+    "CNAME": "d-souptik24.github.io"
+  },
   "country": "IN"
 }
