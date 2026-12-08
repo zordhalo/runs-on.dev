@@ -4,6 +4,8 @@
     "github": "pbs002-s"
   },
   "claimedAt": "2026-12-08T08:56:47.067Z",
-  "records": {},
+  "records": {
+    "CNAME": "pritam-biswas-portfolio.netlify.app"
+  },
   "country": "BD"
 }
