@@ -7,5 +7,12 @@
   "records": {
     "URL": "https://radar-web-rho.vercel.app/"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=runs-on.dev,ea170e8e6d424cd90b4d"
+      ]
+    }
+  }
 }
