@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "95c4eb176996759a.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=harith.runs-on.dev,d134880bad8cf63e0f3d"
+      ]
+    }
+  }
 }
