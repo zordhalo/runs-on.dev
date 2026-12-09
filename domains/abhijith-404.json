@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "680696120355945e.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=abhijith-404.runs-on.dev,fa40f6831ac2b2bec0ed"
+      ]
+    }
+  }
 }
