@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "8e74f39cbe18e71c.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=vardhineeditharak.runs-on.dev,6862ab75b385e90a104d"
+      ]
+    }
+  }
 }
