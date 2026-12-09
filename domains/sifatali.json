@@ -5,5 +5,14 @@
   },
   "claimedAt": "2026-12-09T17:15:27.126Z",
   "records": {},
-  "country": "BD"
+  "country": "BD",
+  "profile": {
+    "name": "SifatAli008",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/sifat-ali/"
+      }
+    ]
+  }
 }
