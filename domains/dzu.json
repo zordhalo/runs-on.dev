@@ -7,5 +7,22 @@
   "records": {
     "URL": "https://nc.lleyn-coho.ts.net"
   },
-  "country": "FR"
+  "country": "FR",
+  "subdomains": {
+    "em1326137": {
+      "TXT": [
+        "return.smtp2go.net"
+      ]
+    },
+    "s1326137._domainkey": {
+      "TXT": [
+        "dkim.smtp2go.net"
+      ]
+    },
+    "link": {
+      "TXT": [
+        "track.smtp2go.net"
+      ]
+    }
+  }
 }
