@@ -4,6 +4,8 @@
     "github": "meowster404"
   },
   "claimedAt": "2026-12-09T11:31:40.410Z",
-  "records": {},
+  "records": {
+    "CNAME": "680696120355945e.vercel-dns-017.com"
+  },
   "country": "IN"
 }
