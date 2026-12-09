@@ -4,6 +4,8 @@
     "github": "txmu1"
   },
   "claimedAt": "2026-11-20T11:01:03.075Z",
-  "records": {},
+  "records": {
+    "CNAME": "txmu1.github.io"
+  },
   "country": "RU"
 }
