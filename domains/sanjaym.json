@@ -4,6 +4,8 @@
     "github": "sanjay434343"
   },
   "claimedAt": "2026-12-09T11:28:39.483Z",
-  "records": {},
+  "records": {
+    "CNAME": "sanjay-m.netlify.app"
+  },
   "country": "IN"
 }
