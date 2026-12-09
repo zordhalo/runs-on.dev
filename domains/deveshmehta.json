@@ -4,6 +4,8 @@
     "github": "DevMehta"
   },
   "claimedAt": "2026-12-02T16:28:30.686Z",
-  "records": {},
+  "records": {
+    "CNAME": "devmehta.github.io"
+  },
   "country": "IN"
 }
