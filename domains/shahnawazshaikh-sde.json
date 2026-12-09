@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "06455a89420fae6c.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=shahnawazshaikh-sde.runs-on.dev,e25cee0ffd2353c6e258"
+      ]
+    }
+  }
 }
