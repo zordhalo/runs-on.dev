@@ -4,6 +4,8 @@
     "github": "naciafanomezantsoa"
   },
   "claimedAt": "2026-12-09T13:14:42.567Z",
-  "records": {},
+  "records": {
+    "CNAME": "madatask.onrender.com"
+  },
   "country": "MG"
 }
