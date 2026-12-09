@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "txmu1.github.io"
   },
-  "country": "RU"
+  "country": "RU",
+  "subdomains": {
+    "_discord": {
+      "TXT": [
+        "dh=cb4d94c1311ee9daa459729195d19cf0974f6544"
+      ]
+    }
+  }
 }
