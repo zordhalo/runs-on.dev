@@ -5,5 +5,12 @@
   },
   "claimedAt": "2026-12-09T17:01:34.940Z",
   "records": {},
-  "country": "SG"
+  "country": "SG",
+  "subdomains": {
+    "verify-test": {
+      "TXT": [
+        "runs-on-test-20261209"
+      ]
+    }
+  }
 }
