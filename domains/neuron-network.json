@@ -36,6 +36,9 @@
     },
     "headscale": {
       "CNAME": "neuron-network.runs-on.dev"
+    },
+    "freqtrade": {
+      "CNAME": "neuron-network.runs-on.dev"
     }
   }
 }
