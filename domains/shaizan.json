@@ -7,5 +7,10 @@
   "records": {
     "CNAME": "7caedc18aedfce00.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "cs": {
+      "CNAME": "shaizanalam.github.io"
+    }
+  }
 }
