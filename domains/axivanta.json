@@ -4,6 +4,8 @@
     "github": "Atharv-13"
   },
   "claimedAt": "2026-12-10T16:36:59.156Z",
-  "records": {},
+  "records": {
+    "CNAME": "axivantaanalytics.netlify.app"
+  },
   "country": "IN"
 }
