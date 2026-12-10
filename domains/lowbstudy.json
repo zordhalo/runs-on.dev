@@ -4,6 +4,8 @@
     "github": "mv209son"
   },
   "claimedAt": "2026-12-10T04:57:50.969Z",
-  "records": {},
+  "records": {
+    "CNAME": "209mv.github.io"
+  },
   "country": "US"
 }
