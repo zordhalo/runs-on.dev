@@ -14,6 +14,7 @@ moment a pointed name starts answering with the profile card again.
 | Netlify | `CNAME` → `apex-loadbalancer.netlify.com` | **untested** | Same foreign-apex risk class as Vercel: if Netlify demands proof at a zone-level host, a claim file cannot place it. |
 | Cloudflare Pages | `CNAME` → `<project>.pages.dev` | **untested** | Same risk class; custom-hostname activation reads a TXT that may need to live above the claim. |
 | Railway / Render / Replit / Firebase | see [`guides.md`](guides.md) | **untested** | Guides exist; no live claim demonstrates each provider's challenge behavior. |
+| Floo | `CNAME` → `edge.getfloo.com`, plus `_acme-challenge` CNAME | **untested** | Both records sit at or below the claim (`_acme-challenge.<name>.runs-on.dev`), so no zone-level record is needed; the certificate target is generated per domain by Floo. Guide exists; no live claim demonstrates it yet. |
 
 The rule the table encodes: **a provider that verifies ownership by reading
 a record at a zone-level host cannot be satisfied by a claim file**, because
