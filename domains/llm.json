@@ -4,6 +4,10 @@
     "github": "islam885"
   },
   "claimedAt": "2026-12-10T09:35:17.736Z",
-  "records": {},
+  "records": {
+    "A": [
+      "54.86.64.212"
+    ]
+  },
   "country": "KZ"
 }
