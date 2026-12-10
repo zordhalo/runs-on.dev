@@ -14,6 +14,11 @@
     },
     "pixcel": {
       "CNAME": "c3eb46715d67cdcd.vercel-dns-017.com"
+    },
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=pixcel.shaizan.runs-on.dev,7e04da55ffe9a473ddf0"
+      ]
     }
   }
 }
