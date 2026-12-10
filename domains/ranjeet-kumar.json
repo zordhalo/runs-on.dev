@@ -9,6 +9,13 @@
   },
   "country": "IN",
   "profile": {
-    "name": "https://github.com/Ranjeet7680"
+    "name": "https://github.com/Ranjeet7680",
+    "bio": "AI/ML Engineer | Data Scientist | Full-Stack Developer | IIT Madras BS Student | Building AI Agents, Intelligent Systems & Scalable Software.",
+    "links": [
+      {
+        "label": "My portfolio",
+        "url": "https://portfolio-ranjeet-kumar.vercel.app/"
+      }
+    ]
   }
 }
