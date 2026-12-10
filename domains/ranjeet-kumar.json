@@ -17,12 +17,5 @@
         "url": "https://portfolio-ranjeet-kumar.vercel.app/"
       }
     ]
-  },
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=ranjeet-kumar.runs-on.dev,12345f5a29baf491cab8"
-      ]
-    }
   }
 }

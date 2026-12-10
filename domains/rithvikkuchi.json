@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "0687b849210dba87.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=rithvikkuchi.runs-on.dev,720faa29fdfcea6aa5b6"
-      ]
-    }
-  }
+  "country": "IN"
 }
