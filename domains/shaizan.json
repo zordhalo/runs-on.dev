@@ -11,6 +11,9 @@
   "subdomains": {
     "cs": {
       "CNAME": "shaizanalam.github.io"
+    },
+    "pixcel": {
+      "CNAME": "c3eb46715d67cdcd.vercel-dns-017.com"
     }
   }
 }
