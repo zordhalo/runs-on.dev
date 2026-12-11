@@ -11,6 +11,11 @@
   "subdomains": {
     "shivanshu": {
       "CNAME": "19ac1476c0cf102f.vercel-dns-017.com"
+    },
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=shivanshu.runs-on.dev,a97c103e0ca1cec638c0"
+      ]
     }
   }
 }
