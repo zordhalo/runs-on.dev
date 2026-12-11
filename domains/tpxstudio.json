@@ -4,6 +4,8 @@
     "github": "tpxlegend"
   },
   "claimedAt": "2026-12-11T14:51:56.407Z",
-  "records": {},
+  "records": {
+    "CNAME": "tpxstudio.dev"
+  },
   "country": "IN"
 }
