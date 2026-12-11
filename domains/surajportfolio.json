@@ -5,9 +5,7 @@
   },
   "claimedAt": "2026-12-11T09:51:25.368Z",
   "records": {
-    "TXT": [
-      "vc-domain-verify=surajportfolio.runs-on.dev,dd46389930ed5bd57ac5"
-    ]
+    "CNAME": "a0a603f8e330fa66.vercel-dns-017.com"
   },
   "country": "IN"
 }
