@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "19ac1476c0cf102f.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=shivanshuagrwl.runs-on.dev,a8b2222526fe0e965aad"
+      ]
+    }
+  }
 }
