@@ -9,9 +9,9 @@
   },
   "country": "IN",
   "subdomains": {
-    "aiworkforce": {
+    "mail": {
       "TXT": [
-        "railway-verify=aa6f4b298dc3f83326515fa35dd49ccb670646c2750f3c570562da48d111d10b"
+        "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDBzT3Uhqv0PpHxXiFeMtJOI24o92CzWoyaS3S0jiRao6MijMnArEA8uCoS9CbT8Og3NE6UEuPzm8KFODFw0nLc2JaD6VKgXOuUSpmZ6kyY6U7qczEYnt5XL7x2FCLcoTceRhmI87MfV4rjYhpm/Vgb5PfvKQoWflJbimd6FG87TwIDAQAB"
       ]
     }
   }
