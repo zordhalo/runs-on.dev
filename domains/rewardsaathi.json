@@ -5,7 +5,9 @@
   },
   "claimedAt": "2026-12-11T15:33:20.447Z",
   "records": {
-    "CNAME": "5d60ddfd87f83d24.vercel-dns-017.com"
+    "TXT": [
+      "vc-domain-verify=rewardsaathi.runs-on.dev,82f993417a654f1c49f4"
+    ]
   },
   "country": "IN"
 }
