@@ -4,6 +4,8 @@
     "github": "Anii230"
   },
   "claimedAt": "2026-12-11T09:18:38.467Z",
-  "records": {},
+  "records": {
+    "CNAME": "portfolio-astro-7q5.pages.dev"
+  },
   "country": "IN"
 }
