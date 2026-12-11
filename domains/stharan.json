@@ -7,7 +7,7 @@
   "records": {
     "TXT": [
       "v=spf1 include:spf.improvmx.com ~all",
-      "vc-domain-verify=runs-on.dev,29cab55343c9e059e4dc"
+      "55ad82c6d77a5712.vercel-dns-017.com."
     ],
     "MX": [
       {
