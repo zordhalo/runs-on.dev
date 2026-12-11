@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "113e996cc95674e9.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_discord": {
+      "TXT": [
+        "dh=db17ff827a528798b3f1bd6148104326e52b5c9d"
+      ]
+    }
+  }
 }
