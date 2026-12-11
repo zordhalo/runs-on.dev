@@ -4,6 +4,8 @@
     "github": "tayzar12"
   },
   "claimedAt": "2026-12-11T06:26:15.882Z",
-  "records": {},
+  "records": {
+    "CNAME": "bce161f65ea434ac.vercel-dns-017.com"
+  },
   "country": "SG"
 }
