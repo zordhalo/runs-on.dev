@@ -20,5 +20,12 @@
       }
     ]
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=stharan.runs-on.dev,119dd9728658363675d0"
+      ]
+    }
+  }
 }
