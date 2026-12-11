@@ -4,6 +4,8 @@
     "github": "mrrrsourav"
   },
   "claimedAt": "2026-12-11T15:33:20.447Z",
-  "records": {},
+  "records": {
+    "CNAME": "5d60ddfd87f83d24.vercel-dns-017.com"
+  },
   "country": "IN"
 }
