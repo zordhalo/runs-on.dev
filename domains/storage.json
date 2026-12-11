@@ -7,5 +7,10 @@
   "records": {
     "CNAME": "newdrive-frontend.netlify.app"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "app": {
+      "CNAME": "new-drive-y09r.onrender.com"
+    }
+  }
 }
