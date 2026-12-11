@@ -6,8 +6,7 @@
   "claimedAt": "2026-10-02T14:15:41.107Z",
   "records": {
     "TXT": [
-      "v=spf1 include:spf.improvmx.com ~all",
-      "55ad82c6d77a5712.vercel-dns-017.com."
+      "v=spf1 include:spf.improvmx.com ~all"
     ],
     "MX": [
       {
