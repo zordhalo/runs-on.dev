@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "bce161f65ea434ac.vercel-dns-017.com"
   },
-  "country": "SG",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=tayzar.runs-on.dev,47040972611befd10997"
-      ]
-    }
-  }
+  "country": "SG"
 }

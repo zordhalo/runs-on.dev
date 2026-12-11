@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "55ad82c6d77a5712.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=stharan.runs-on.dev,119dd9728658363675d0"
-      ]
-    }
-  }
+  "country": "IN"
 }

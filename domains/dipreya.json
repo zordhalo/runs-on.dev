@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "79664d04354a187e.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=dipreya.runs-on.dev,d7a35572c4135a4a631c"
-      ]
-    }
-  }
+  "country": "IN"
 }

@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "a0a603f8e330fa66.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=surajportfolio.runs-on.dev,dd46389930ed5bd57ac5"
-      ]
-    }
-  }
+  "country": "IN"
 }

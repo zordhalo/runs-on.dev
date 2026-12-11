@@ -9,11 +9,6 @@
   },
   "country": "IN",
   "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=tpxstudio.runs-on.dev,1687674fe4910525a554"
-      ]
-    },
     "weuzxx3eozqz": {
       "CNAME": "gv-rv5eiwdihecfxi.dv.googlehosted.com"
     }
