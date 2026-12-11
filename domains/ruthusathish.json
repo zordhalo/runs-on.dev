@@ -4,6 +4,8 @@
     "github": "RuthuShetty"
   },
   "claimedAt": "2026-12-10T21:54:05.118Z",
-  "records": {},
+  "records": {
+    "CNAME": "f51d92f43f355a1f.vercel-dns-017.com"
+  },
   "country": "IN"
 }
