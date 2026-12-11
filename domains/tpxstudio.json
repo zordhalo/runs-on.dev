@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "tpxstudio.vercel.app"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=tpxstudio.runs-on.dev,1687674fe4910525a554"
+      ]
+    }
+  }
 }
