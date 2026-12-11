@@ -7,5 +7,10 @@
   "records": {
     "CNAME": "19ac1476c0cf102f.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "shivanshu": {
+      "CNAME": "19ac1476c0cf102f.vercel-dns-017.com"
+    }
+  }
 }
