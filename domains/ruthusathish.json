@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "f51d92f43f355a1f.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=ruthusathish.runs-on.dev,822dabfc435f74fdd213"
+      ]
+    }
+  }
 }
