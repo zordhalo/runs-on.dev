@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "dlfmoqak.up.railway.app"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "aiworkforce": {
+      "TXT": [
+        "railway-verify=aa6f4b298dc3f83326515fa35dd49ccb670646c2750f3c570562da48d111d10b"
+      ]
+    }
+  }
 }
