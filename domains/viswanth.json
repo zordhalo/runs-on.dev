@@ -4,7 +4,9 @@
     "github": "viswanthyanaganti"
   },
   "claimedAt": "2026-12-12T14:12:29.933Z",
-  "records": {},
+  "records": {
+    "CNAME": "viswanthmac.netlify.app"
+  },
   "country": "IN",
   "subdomains": {
     "subdomain-owner-verification": {
