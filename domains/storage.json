@@ -18,6 +18,9 @@
       "TXT": [
         "1c4660ddd21ab9b216c6270afa540a2b"
       ]
+    },
+    "app": {
+      "CNAME": "newdrive-frontend.netlify.app"
     }
   }
 }
