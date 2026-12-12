@@ -11,6 +11,9 @@
   "subdomains": {
     "shivanshu": {
       "CNAME": "19ac1476c0cf102f.vercel-dns-017.com"
+    },
+    "z4ckvaf6xu2w": {
+      "CNAME": "gv-yemxydgfv27kiq.dv.googlehosted.com"
     }
   }
 }
