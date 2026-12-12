@@ -9,9 +9,9 @@
   },
   "country": "IN",
   "subdomains": {
-    "subdomain-owner-verification": {
+    "_vercel": {
       "TXT": [
-        "06921ee60b5ca81b6464cefa7b811b3d"
+        "vc-domain-verify=viswanth.runs-on.dev,a5d9567728ac088bce1f"
       ]
     }
   }
