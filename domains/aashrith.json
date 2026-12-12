@@ -5,9 +5,7 @@
   },
   "claimedAt": "2026-10-05T16:28:10.129Z",
   "records": {
-    "A": [
-      "185.27.134.143"
-    ]
+    "CNAME": "aashrith-portfolio.pages.dev"
   },
   "country": "IN",
   "subdomains": {
