@@ -1,0 +1,43 @@
+{
+  "status": "suggested",
+  "createdAt": "2026-12-07T19:42:23.164Z",
+  "title": "Add DNS records and update country in kradtech.json",
+  "summary": "Covers Add DNS records and update country in kradtech.json (#393), merged into the registry.",
+  "why": "Ships a change readers of the registry would notice. Worth documenting so users discover it and search engines can index it.",
+  "prs": [
+    {
+      "number": 393,
+      "title": "Add DNS records and update country in kradtech.json",
+      "url": "https://github.com/zordhalo/runs-on.dev/pull/393"
+    }
+  ],
+  "category": "feature",
+  "tags": [
+    "Feature",
+    "records"
+  ],
+  "outline": [
+    "What changed (one paragraph, plain language)",
+    "Why it matters for people with a name.runs-on.dev name",
+    "How it works (mention: domains/kradtech.json)",
+    "How to use it (link the relevant guide or the manage page)",
+    "What is next"
+  ],
+  "keyPoints": [
+    "Add DNS records and update country in kradtech.json"
+  ],
+  "links": [
+    {
+      "label": "PR #393: Add DNS records and update country in kradtech.json",
+      "url": "https://github.com/zordhalo/runs-on.dev/pull/393"
+    }
+  ],
+  "seo": {
+    "title": "Add DNS records and update country in kradtech.json · runs-o",
+    "metaDescription": "Covers Add DNS records and update country in kradtech.json (#393), merged into the registry."
+  },
+  "coveredPrs": [
+    393
+  ],
+  "suggestedSlugBase": "records-country-kradtech-json"
+}
