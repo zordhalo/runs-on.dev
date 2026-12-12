@@ -9,10 +9,8 @@
   },
   "country": "IT",
   "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=syntharcade.runs-on.dev,0dcdebdf94ca2edeef01"
-      ]
+    "syntharcade": {
+      "CNAME": "5f29e9164d2ccda7.vercel-dns-017.com"
     }
   }
 }
