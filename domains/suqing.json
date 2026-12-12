@@ -4,6 +4,20 @@
     "github": "ziyujin-qing"
   },
   "claimedAt": "2026-12-12T02:52:00.236Z",
-  "records": {},
+  "records": {
+    "TXT": [
+      "v=spf1 include:spf.improvmx.com ~all"
+    ],
+    "MX": [
+      {
+        "priority": 10,
+        "value": "mx1.improvmx.com"
+      },
+      {
+        "priority": 20,
+        "value": "mx2.improvmx.com"
+      }
+    ]
+  },
   "country": "IT"
 }
