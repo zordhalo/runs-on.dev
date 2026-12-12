@@ -27,5 +27,10 @@
       }
     ]
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "zb75401601": {
+      "CNAME": "zmverify.zoho.in"
+    }
+  }
 }
