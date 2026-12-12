@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "645cd24813b94440.vercel-dns-017.com"
   },
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=mdportfolio.runs-on.dev,c36f1eec78bc6ed6ce63"
+      ]
+    }
+  },
   "country": "IN"
 }
