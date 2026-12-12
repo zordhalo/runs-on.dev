@@ -4,7 +4,9 @@
     "github": "virajGopal"
   },
   "claimedAt": "2026-12-12T04:45:38.834Z",
-  "records": {},
+  "records": {
+    "CNAME": "virajgopal.onrender.com"
+  },
   "country": "IN",
   "subdomains": {
     "virajgopal": {
