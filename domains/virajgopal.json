@@ -7,10 +7,5 @@
   "records": {
     "CNAME": "virajgopal.onrender.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "virajgopal": {
-      "CNAME": "virajgopal.onrender.com"
-    }
-  }
+  "country": "IN"
 }
