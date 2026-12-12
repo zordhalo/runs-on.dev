@@ -7,10 +7,5 @@
   "records": {
     "CNAME": "5f29e9164d2ccda7.vercel-dns-017.com"
   },
-  "country": "IT",
-  "subdomains": {
-    "syntharcade": {
-      "CNAME": "5f29e9164d2ccda7.vercel-dns-017.com"
-    }
-  }
+  "country": "IT"
 }
