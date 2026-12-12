@@ -38,6 +38,7 @@ export default function Guides() {
             { href: '/docs/guides/firebase', label: 'Firebase Hosting' },
             { href: '/docs/guides/replit', label: 'Replit' },
             { href: '/docs/guides/codeberg-pages', label: 'Codeberg Pages' },
+            { href: '/docs/guides/floo', label: 'Floo' },
           ]}
         />
       </Section>
