@@ -7,10 +7,5 @@
   "records": {
     "URL": "https://syntharcade.vercel.app"
   },
-  "country": "IT",
-  "subdomains": {
-    "syntharcade": {
-      "CNAME": "2eeaaafaaa5c5d54.vercel-dns-017.com"
-    }
-  }
+  "country": "IT"
 }
