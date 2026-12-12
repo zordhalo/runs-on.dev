@@ -5,7 +5,9 @@
   },
   "claimedAt": "2026-10-05T16:28:10.129Z",
   "records": {
-    "CNAME": "aashrith.unaux.com"
+    "A": [
+      "185.27.134.143"
+    ]
   },
   "country": "IN",
   "subdomains": {
