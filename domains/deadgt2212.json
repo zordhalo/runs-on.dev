@@ -12,18 +12,21 @@
       "185.199.111.153"
     ],
     "TXT": [
-      "v=spf1 include:spf.improvmx.com ~all",
-      "v=spf1 include:spf.improvmx.com ~all",
-      "zoho-verification=zb75401601.zmverify.zoho.in"
+      "zoho-verification=zb75401601.zmverify.zoho.in",
+      "v=spf1 include:zoho.in ~all"
     ],
     "MX": [
       {
         "priority": 10,
-        "value": "mx1.improvmx.com"
+        "value": "mx.zoho.in"
       },
       {
         "priority": 20,
-        "value": "mx2.improvmx.com"
+        "value": "mx2.zoho.in"
+      },
+      {
+        "priority": 50,
+        "value": "mx3.zoho.in"
       }
     ]
   },
