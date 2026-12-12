@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "7c8c7d5ebb76a33d.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=amanagarwal.runs-on.dev,757186ad195eb04e2a0b"
+      ]
+    }
+  }
 }
