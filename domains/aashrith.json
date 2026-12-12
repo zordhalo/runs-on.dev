@@ -7,5 +7,10 @@
   "records": {
     "CNAME": "aashrith.unaux.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "dd0d66c8de78acbfe0bd786abe6634d3": {
+      "CNAME": "ns1.byet.org"
+    }
+  }
 }
