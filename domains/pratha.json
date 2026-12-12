@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "203f21cb22573d8d.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=pratha.runs-on.dev,b87b1b530d007f8a8dc6"
-      ]
-    }
-  }
+  "country": "IN"
 }
