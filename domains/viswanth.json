@@ -5,9 +5,7 @@
   },
   "claimedAt": "2026-12-12T14:12:29.933Z",
   "records": {
-    "TXT": [
-      "vc-domain-verify=viswanth.runs-on.dev,a5d9567728ac088bce1f"
-    ]
+    "CNAME": "dc8786e69bda765e.vercel-dns-017.com"
   },
   "country": "IN",
   "subdomains": {
