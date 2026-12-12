@@ -13,6 +13,11 @@
   "subdomains": {
     "api": {
       "CNAME": "new-drive-y09r.onrender.com"
+    },
+    "subdomain-owner-verification": {
+      "TXT": [
+        "1c4660ddd21ab9b216c6270afa540a2b"
+      ]
     }
   }
 }
