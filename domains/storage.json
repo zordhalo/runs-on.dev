@@ -5,7 +5,9 @@
   },
   "claimedAt": "2026-09-17T20:36:11.331Z",
   "records": {
-    "CNAME": "newdrive-frontend.netlify.app"
+    "TXT": [
+      "cbdab25976529988892361f9763e5399"
+    ]
   },
   "country": "IN",
   "subdomains": {
