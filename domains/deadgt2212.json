@@ -31,6 +31,11 @@
   "subdomains": {
     "zb75401601": {
       "CNAME": "zmverify.zoho.in"
+    },
+    "zmail._domainkey": {
+      "TXT": [
+        "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC06oBSs4hZ8acA7CA5TX5ryOBIYXRknBB06hWwRPgorBo1ehS6UC7L+48pp9iyEK9UnMqbrWEyTSj/tkFs0aQhvcoeOWWGSf6D7cVuQQIZloj+urds1YPPSW03iFWFZ2NWZKAMcyIC5ciwlHtiAe5MKkL8I0+SO8iBnV9Q1NOAiwIDAQAB"
+      ]
     }
   }
 }
