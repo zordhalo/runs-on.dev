@@ -4,7 +4,9 @@
     "github": "prathaaa8806"
   },
   "claimedAt": "2026-12-12T05:06:45.555Z",
-  "records": {},
+  "records": {
+    "CNAME": "203f21cb22573d8d.vercel-dns-017.com"
+  },
   "country": "IN",
   "subdomains": {
     "_vercel": {
