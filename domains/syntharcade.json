@@ -5,7 +5,9 @@
   },
   "claimedAt": "2026-12-07T21:26:21.229Z",
   "records": {
-    "URL": "https://syntharcade.vercel.app"
+    "TXT": [
+      "vc-domain-verify=syntharcade.runs-on.dev,0dcdebdf94ca2edeef01"
+    ]
   },
   "country": "IT"
 }
