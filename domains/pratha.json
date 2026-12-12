@@ -5,5 +5,12 @@
   },
   "claimedAt": "2026-12-12T05:06:45.555Z",
   "records": {},
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=pratha.runs-on.dev,d85c62c3f69754e4efcd"
+      ]
+    }
+  }
 }
