@@ -5,5 +5,10 @@
   },
   "claimedAt": "2026-12-12T04:45:38.834Z",
   "records": {},
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "virajgopal": {
+      "CNAME": "virajgopal.onrender.com"
+    }
+  }
 }
