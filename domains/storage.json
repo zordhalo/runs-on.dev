@@ -11,7 +11,7 @@
   },
   "country": "IN",
   "subdomains": {
-    "app": {
+    "api": {
       "CNAME": "new-drive-y09r.onrender.com"
     }
   }
