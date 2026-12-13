@@ -4,6 +4,8 @@
     "github": "Kingslaye-varun"
   },
   "claimedAt": "2026-12-13T04:26:57.434Z",
-  "records": {},
+  "records": {
+    "CNAME": "2e110ef6d9139fc6.vercel-dns-017.com"
+  },
   "country": "IN"
 }
