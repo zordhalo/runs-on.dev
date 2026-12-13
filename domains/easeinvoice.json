@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "21f6120e92896f3e.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=easeinvoice.runs-on.dev,5e0e9774699286d0cd53"
-      ]
-    }
-  }
+  "country": "IN"
 }

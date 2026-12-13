@@ -9,12 +9,5 @@
       "216.24.57.1"
     ]
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=kshitij.runs-on.dev,5d622b6743d6986f03f2"
-      ]
-    }
-  }
+  "country": "IN"
 }

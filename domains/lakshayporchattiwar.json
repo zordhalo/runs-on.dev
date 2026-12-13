@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "e208198b90ab4f50.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=lakshayporchattiwar.runs-on.dev,5ae349580ab679e463f2"
-      ]
-    }
-  }
+  "country": "IN"
 }
