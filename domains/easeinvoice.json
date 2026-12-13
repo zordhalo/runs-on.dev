@@ -4,6 +4,8 @@
     "github": "Fraded-Panda-25"
   },
   "claimedAt": "2026-12-13T06:35:58.080Z",
-  "records": {},
+  "records": {
+    "CNAME": "21f6120e92896f3e.vercel-dns-017.com"
+  },
   "country": "IN"
 }
