@@ -7,5 +7,12 @@
   "records": {
     "URL": "https://marutey-mani-portfolio.vercel.app/"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=marutey-mani.runs-on.dev,50f2aae106f617ba8e87"
+      ]
+    }
+  }
 }
