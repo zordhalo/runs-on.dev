@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "c8b6ce0aa9f1b2ae.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=portfolio.gaddamrakshithreddy.runs-on.dev,2317b993389b497d6f20"
+      ]
+    }
+  }
 }
