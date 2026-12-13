@@ -7,5 +7,10 @@
   "records": {
     "URL": "https://vertice-data-api.vercel.app/"
   },
-  "country": "BR"
+  "country": "BR",
+  "subdomains": {
+    "vertice-data-api": {
+      "CNAME": "40ae0f1c5d058439.vercel-dns-017.com"
+    }
+  }
 }
