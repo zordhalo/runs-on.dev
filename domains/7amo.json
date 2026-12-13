@@ -11,11 +11,14 @@
   "subdomains": {
     "_vercel": {
       "TXT": [
-        "vc-domain-verify=brand.7amo.runs-on.dev,4f35989eafb37b54ec98"
+        "vc-domain-verify=test.7amo.runs-on.dev,e0364da9f2da366652d1"
       ]
     },
     "brand": {
       "CNAME": "33d2700adc346d60.vercel-dns-017.com"
+    },
+    "test": {
+      "CNAME": "810b6951436b3c27.vercel-dns-017.com"
     }
   }
 }
