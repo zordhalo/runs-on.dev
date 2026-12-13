@@ -13,6 +13,9 @@
       "TXT": [
         "vc-domain-verify=brand.7amo.runs-on.dev,4f35989eafb37b54ec98"
       ]
+    },
+    "brand": {
+      "CNAME": "33d2700adc346d60.vercel-dns-017.com"
     }
   }
 }
