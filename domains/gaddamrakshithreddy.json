@@ -9,11 +9,6 @@
   },
   "country": "IN",
   "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=portfolio.gaddamrakshithreddy.runs-on.dev,eeb2fed144b1e5015c38"
-      ]
-    },
     "portfolio": {
       "CNAME": "c8b6ce0aa9f1b2ae.vercel-dns-017.com"
     }
