@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "8847631cd3ce6a81.vercel-dns-017.com"
   },
-  "country": "EG"
+  "country": "EG",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=brand.7amo.runs-on.dev,4f35989eafb37b54ec98"
+      ]
+    }
+  }
 }
