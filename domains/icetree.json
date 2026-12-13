@@ -4,6 +4,8 @@
     "github": "raiasha02-sys"
   },
   "claimedAt": "2026-12-13T02:06:45.499Z",
-  "records": {},
+  "records": {
+    "CNAME": "raiasha02-sys.github.io"
+  },
   "country": "IN"
 }
