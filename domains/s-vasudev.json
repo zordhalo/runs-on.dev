@@ -4,5 +4,7 @@
     "github": "vasudev196006"
   },
   "claimedAt": "2026-09-04T13:04:59.634Z",
-  "records": {}
+  "records": {
+    "CNAME": "portfolio-vasudev.pages.dev"
+  }
 }
