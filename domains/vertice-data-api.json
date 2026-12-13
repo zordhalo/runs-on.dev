@@ -5,13 +5,10 @@
   },
   "claimedAt": "2026-12-13T22:54:50.605Z",
   "records": {
-    "URL": "https://vertice-data-api.vercel.app/"
+    "CNAME": "40ae0f1c5d058439.vercel-dns-017.com"
   },
   "country": "BR",
   "subdomains": {
-    "vertice-data-api": {
-      "CNAME": "40ae0f1c5d058439.vercel-dns-017.com"
-    },
     "_vercel": {
       "TXT": [
         "vc-domain-verify=vertice-data-api.runs-on.dev,61ab7015cf8f3ee1e00c"
