@@ -11,6 +11,11 @@
   "subdomains": {
     "vertice-data-api": {
       "CNAME": "40ae0f1c5d058439.vercel-dns-017.com"
+    },
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=vertice-data-api.runs-on.dev,61ab7015cf8f3ee1e00c"
+      ]
     }
   }
 }
