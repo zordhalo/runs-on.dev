@@ -22,6 +22,9 @@
     },
     "jacnotify": {
       "CNAME": "jacnotify.pages.dev"
+    },
+    "admin": {
+      "CNAME": "jacnotify-admin.pages.dev"
     }
   }
 }
