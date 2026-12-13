@@ -4,6 +4,15 @@
     "github": "Anubhx"
   },
   "claimedAt": "2026-12-13T19:41:49.449Z",
-  "records": {},
+  "records": {
+    "CNAME": "8441c9d0b0a9227f.vercel-dns-017.com"
+  },
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=anubhx.runs-on.dev,0095aaaab7bcb996e703"
+      ]
+    }
+  },
   "country": "IN"
 }
