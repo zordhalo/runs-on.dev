@@ -4,6 +4,8 @@
     "github": "Rivexc"
   },
   "claimedAt": "2026-12-13T06:31:04.429Z",
-  "records": {},
+  "records": {
+    "CNAME": "rivexc.github.io"
+  },
   "country": "NP"
 }
