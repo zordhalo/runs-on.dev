@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "a581613107db1cbb.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=ronitmurpani.runs-on.dev,ce7d8b4624464f393ece"
-      ]
-    }
-  }
+  "country": "IN"
 }

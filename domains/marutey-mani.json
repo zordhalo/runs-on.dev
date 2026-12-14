@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "6f2797660b545fa9.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=marutey-mani.runs-on.dev,50f2aae106f617ba8e87"
-      ]
-    }
-  }
+  "country": "IN"
 }

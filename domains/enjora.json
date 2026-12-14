@@ -9,11 +9,6 @@
   },
   "country": "IN",
   "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=enjora.runs-on.dev,b58da4c508ef50e552f2"
-      ]
-    },
     "enjora": {
       "CNAME": "59db1f716ddb19c7.vercel-dns-017.com"
     }

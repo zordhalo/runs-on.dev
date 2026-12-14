@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "d07099c624ca7def.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=akashh.runs-on.dev,5232cf7a84174e234655"
-      ]
-    }
-  }
+  "country": "IN"
 }
