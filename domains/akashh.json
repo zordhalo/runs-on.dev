@@ -4,6 +4,8 @@
     "github": "ChaitraAkashGuthula"
   },
   "claimedAt": "2026-12-14T05:49:45.315Z",
-  "records": {},
+  "records": {
+    "CNAME": "d07099c624ca7def.vercel-dns-017.com"
+  },
   "country": "IN"
 }
