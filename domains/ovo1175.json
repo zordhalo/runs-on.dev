@@ -4,6 +4,8 @@
     "github": "ovo-next"
   },
   "claimedAt": "2026-12-14T11:49:52.984Z",
-  "records": {},
+  "records": {
+    "CNAME": "ovo1145-site.pages.dev"
+  },
   "country": "JP"
 }
