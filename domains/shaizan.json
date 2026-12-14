@@ -19,6 +19,9 @@
       "TXT": [
         "vc-domain-verify=pixcel.shaizan.runs-on.dev,7e04da55ffe9a473ddf0"
       ]
+    },
+    "glory-la-sartoria": {
+      "CNAME": "0127bb312da95457.vercel-dns-017.com"
     }
   }
 }
