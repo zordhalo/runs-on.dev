@@ -11,6 +11,11 @@
   "subdomains": {
     "livro-lorde": {
       "CNAME": "ab26c1e20007a6d5.vercel-dns-017.com"
+    },
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=livro-lorde.runs-on.dev,66d56ee68316130eac19"
+      ]
     }
   }
 }
