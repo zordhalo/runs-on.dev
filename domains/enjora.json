@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "enjora.vercel.app"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=enjora.runs-on.dev,b58da4c508ef50e552f2"
+      ]
+    }
+  }
 }
