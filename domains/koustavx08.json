@@ -10,6 +10,11 @@
   "subdomains": {
     "koustavx08": {
       "CNAME": "78706058012fab5b.vercel-dns-017.com"
+    },
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=runs-on.dev,df1355f489ab32917744"
+      ]
     }
   }
 }
