@@ -4,6 +4,8 @@
     "github": "ashishbhatt1907-lab"
   },
   "claimedAt": "2026-12-14T12:01:25.807Z",
-  "records": {},
+  "records": {
+    "CNAME": "enjora.vercel.app"
+  },
   "country": "IN"
 }
