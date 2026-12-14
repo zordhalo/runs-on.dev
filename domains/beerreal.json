@@ -1,0 +1,17 @@
+{
+  "name": "beerreal",
+  "owner": {
+    "github": "Falko-Himmel"
+  },
+  "claimedAt": "2026-12-14T13:32:42Z",
+  "records": {
+    "CNAME": "d47f6ff393d3cc62.vercel-dns-017.com"
+  },
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=beerreal.runs-on.dev,68cdd22162ec34355e4d"
+      ]
+    }
+  }
+}
