@@ -9,10 +9,8 @@
   },
   "country": "BR",
   "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=vertice-data-api.runs-on.dev,61ab7015cf8f3ee1e00c"
-      ]
+    "livro-lorde": {
+      "CNAME": "ab26c1e20007a6d5.vercel-dns-017.com"
     }
   }
 }
