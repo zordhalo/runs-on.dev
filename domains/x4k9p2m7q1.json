@@ -4,6 +4,20 @@
     "github": "360zw-bot"
   },
   "claimedAt": "2026-12-14T01:46:43.243Z",
-  "records": {},
+  "records": {
+    "TXT": [
+      "forward-email=h1q8z6ktq1@ae3650.xyz"
+    ],
+    "MX": [
+      {
+        "priority": 10,
+        "value": "mx1.forwardemail.net"
+      },
+      {
+        "priority": 20,
+        "value": "mx2.forwardemail.net"
+      }
+    ]
+  },
   "country": "JP"
 }
