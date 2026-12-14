@@ -12,12 +12,9 @@
     "name": "KrishNayak421"
   },
   "subdomains": {
-    "cubelab": {
-      "CNAME": "7d82b42c3031ff86.vercel-dns-017.com"
-    },
     "_vercel": {
       "TXT": [
-        "vc-domain-verify=krypton.runs-on.dev,ff27907fb61a131af92d"
+        "vc-domain-verify=cubelab.krypton.runs-on.dev,883d2c820bfdd029cd6f"
       ]
     }
   }
