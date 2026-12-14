@@ -4,7 +4,9 @@
     "github": "KrishNayak421"
   },
   "claimedAt": "2026-09-17T10:20:44.459Z",
-  "records": {},
+  "records": {
+    "CNAME": "cubelab.krypton.runs-on.dev"
+  },
   "country": "IN",
   "profile": {
     "name": "KrishNayak421"
