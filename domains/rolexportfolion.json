@@ -5,7 +5,9 @@
   },
   "claimedAt": "2026-12-15T16:50:41.833Z",
   "records": {
-    "CNAME": "rolexportfolio1.netlify.app"
+    "TXT": [
+      "1c2cf2bc41913da75c3d16634ff28ef5subdomain-owner-verification"
+    ]
   },
   "country": "IN"
 }
