@@ -7,5 +7,8 @@
   "records": {
     "CNAME": "vettype.gitlab.io"
   },
-  "country": "US"
+  "country": "US",
+  "profile": {
+    "name": "CoolToads"
+  }
 }
