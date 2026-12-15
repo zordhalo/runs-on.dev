@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "40393008bd551dd1.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=atharvkathe.runs-on.dev,779240510b5664acbb09"
-      ]
-    }
-  }
+  "country": "IN"
 }
