@@ -10,5 +10,12 @@
   "country": "IN",
   "profile": {
     "name": "Dheeraj Rai"
+  },
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=dheeraj-rai.runs-on.dev,fa91a1577b6b05fd1699"
+      ]
+    }
   }
 }
