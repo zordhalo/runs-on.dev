@@ -4,6 +4,8 @@
     "github": "KavyaArora007"
   },
   "claimedAt": "2026-12-15T09:23:47.805Z",
-  "records": {},
+  "records": {
+    "CNAME": "kavyas-manager.onrender.com"
+  },
   "country": "IN"
 }
