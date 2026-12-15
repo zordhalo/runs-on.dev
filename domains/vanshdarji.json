@@ -5,9 +5,7 @@
   },
   "claimedAt": "2026-12-07T17:51:17.323Z",
   "records": {
-    "TXT": [
-      "3fde51943c1fd5d4d4474547e251afd7"
-    ]
+    "CNAME": "vanshdarji-portfolio.netlify.app"
   },
   "country": "IN"
 }
