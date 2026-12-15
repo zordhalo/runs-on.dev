@@ -10,5 +10,12 @@
   "country": "US",
   "profile": {
     "name": "CoolToads"
+  },
+  "subdomains": {
+    "_gitlab-pages-verification-code": {
+      "TXT": [
+        "gitlab-pages-verification-code=e9c7367da2682e3e86bc2e204ff91f9b"
+      ]
+    }
   }
 }
