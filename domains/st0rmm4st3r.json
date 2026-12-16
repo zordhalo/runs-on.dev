@@ -4,6 +4,8 @@
     "github": "St0rmM4st3r"
   },
   "claimedAt": "2026-12-16T13:35:42.528Z",
-  "records": {},
+  "records": {
+    "CNAME": "2af62374f4d62e57.vercel-dns-017.com"
+  },
   "country": "RO"
 }
