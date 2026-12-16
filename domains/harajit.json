@@ -9,5 +9,23 @@
       "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDqmaCoNXQktxK5M0L+hXksYO36NcFg8jm1BSMZNAZfo/X9RCDm0MEvUbl3C/JfqMadFREA8a3GLZ6l00dz8BKjtC3GC1Znt70DMf/ePea8SZk73I+6xe4hTApPNiTb46NdF3vvWIVlo4tSTDdBVrrlrr+3h9Hx+Qbka2FM0YzrGQIDAQAB"
     ]
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "resend._domainkey": {
+      "TXT": [
+        "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDqmaCoNXQktxK5M0L+hXksYO36NcFg8jm1BSMZNAZfo/X9RCDm0MEvUbl3C/JfqMadFREA8a3GLZ6l00dz8BKjtC3GC1Znt70DMf/ePea8SZk73I+6xe4hTApPNiTb46NdF3vvWIVlo4tSTDdBVrrlrr+3h9Hx+Qbka2FM0YzrGQIDAQAB"
+      ]
+    },
+    "rsend": {
+      "CNAME": "rsend-apne1.forge.rmta.net"
+    },
+    "send": {
+      "CNAME": "send.forge.rmta.net"
+    },
+    "_dmarc": {
+      "TXT": [
+        "v=DMARC1; p=none;"
+      ]
+    }
+  }
 }
