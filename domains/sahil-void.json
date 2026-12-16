@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "2fed34f56cb6ab36.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=sahil-void.runs-on.dev,1a329ae1f27cd8e08649"
-      ]
-    }
-  }
+  "country": "IN"
 }

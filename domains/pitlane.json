@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "ccf9a4c5a3ea5ed6.vercel-dns-017.com"
   },
-  "country": "PK",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=pitlane.runs-on.dev,807a8f7ba55f65d237df"
-      ]
-    }
-  }
+  "country": "PK"
 }
