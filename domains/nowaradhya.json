@@ -7,5 +7,15 @@
   "records": {
     "CNAME": "dcda656ee2f43217.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=nowaradhya.runs-on.dev,f8cc4740849e0fe5b514"
+      ]
+    },
+    "nowaradhya": {
+      "CNAME": "dcda656ee2f43217.vercel-dns-017.com"
+    }
+  }
 }
