@@ -11,6 +11,9 @@
       "TXT": [
         "vc-domain-verify=yashas.runs-on.dev,2166a6410113ff449206"
       ]
+    },
+    "yashas": {
+      "CNAME": "14250f8756ac9f79.vercel-dns-017.com"
     }
   }
 }
