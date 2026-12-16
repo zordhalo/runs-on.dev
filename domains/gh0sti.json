@@ -4,6 +4,8 @@
     "github": "Sharingan001"
   },
   "claimedAt": "2026-12-15T16:53:36.240Z",
-  "records": {},
+  "records": {
+    "CNAME": "gh0sti-portfolio.netlify.app"
+  },
   "country": "IN"
 }
