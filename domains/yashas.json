@@ -5,5 +5,12 @@
   },
   "claimedAt": "2026-12-16T04:43:27.968Z",
   "records": {},
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=yashas.runs-on.dev,2166a6410113ff449206"
+      ]
+    }
+  }
 }
