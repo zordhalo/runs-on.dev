@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "da9d2b2a57b60567.vercel-dns-017.com"
   },
-  "country": "BD",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=irfansadik.runs-on.dev,a724661ad9352cedfab0"
-      ]
-    }
-  }
+  "country": "BD"
 }

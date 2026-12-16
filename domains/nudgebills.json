@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "443b583e6621dfdb.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=nudgebills.runs-on.dev,7349384db9c37d3ed33c"
-      ]
-    }
-  }
+  "country": "IN"
 }
