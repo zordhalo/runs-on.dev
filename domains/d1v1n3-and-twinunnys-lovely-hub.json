@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "charming-kelpie-d9e18b.netlify.app"
   },
-  "country": "US"
+  "country": "US",
+  "subdomains": {
+    "subdomain-owner-verification": {
+      "TXT": [
+        "146d76f83c236569d89e7c6e355ce2ff"
+      ]
+    }
+  }
 }
