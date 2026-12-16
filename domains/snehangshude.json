@@ -4,7 +4,9 @@
     "github": "SNEHANGSHU2510"
   },
   "claimedAt": "2026-12-16T17:50:35.844Z",
-  "records": {},
+  "records": {
+    "CNAME": "snehangshude.netlify.app"
+  },
   "country": "IN",
   "subdomains": {
     "subdomain-owner-verification": {
