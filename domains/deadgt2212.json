@@ -18,15 +18,7 @@
     "MX": [
       {
         "priority": 10,
-        "value": "mx.zoho.in"
-      },
-      {
-        "priority": 20,
-        "value": "mx2.zoho.in"
-      },
-      {
-        "priority": 50,
-        "value": "mx3.zoho.in"
+        "value": "inbound-smtp.us-east-1.amazonaws.com"
       }
     ]
   },
