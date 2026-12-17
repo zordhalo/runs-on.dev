@@ -4,7 +4,9 @@
     "github": "yu-anka"
   },
   "claimedAt": "2026-12-17T12:52:04.830Z",
-  "records": {},
+  "records": {
+    "CNAME": "hanoi.anka.fembi.fembi"
+  },
   "country": "VN",
   "subdomains": {
     "_discord": {
