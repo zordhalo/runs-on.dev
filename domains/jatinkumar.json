@@ -4,7 +4,9 @@
     "github": "ijatinydv"
   },
   "claimedAt": "2026-12-17T15:15:50.914Z",
-  "records": {},
+  "records": {
+    "CNAME": "3c12deb1a97b31d4.vercel-dns-017.com"
+  },
   "country": "IN",
   "subdomains": {
     "_vercel": {
