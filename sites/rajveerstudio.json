@@ -1,0 +1,14 @@
+{
+  "name": "rajveerstudio",
+  "owner": "kritanskillx",
+  "active": "aaf62f61",
+  "deployments": [
+    {
+      "id": "aaf62f61",
+      "at": "2026-12-17T14:42:10.430Z",
+      "files": 21,
+      "bytes": 1332508
+    }
+  ],
+  "updatedAt": "2026-12-17T14:42:10.430Z"
+}
