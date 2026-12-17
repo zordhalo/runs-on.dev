@@ -5,5 +5,12 @@
   },
   "claimedAt": "2026-12-17T15:15:50.914Z",
   "records": {},
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=jatinkumar.runs-on.dev,ce2271d03c601bc80c61"
+      ]
+    }
+  }
 }
