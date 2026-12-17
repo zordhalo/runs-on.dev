@@ -4,7 +4,9 @@
     "github": "yashasl"
   },
   "claimedAt": "2026-12-16T04:43:27.968Z",
-  "records": {},
+  "records": {
+    "CNAME": "14250f8756ac9f79.vercel-dns-017.com"
+  },
   "country": "IN",
   "subdomains": {
     "_vercel": {
