@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "e1def8dabb2742c3.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=genius-idiot.runs-on.dev,779b58ecba07d46f69b4"
-      ]
-    }
-  }
+  "country": "IN"
 }
