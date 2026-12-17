@@ -1,0 +1,9 @@
+{
+    "name": "sukhjot",
+    "owner": { "github": "singhsukhjot8194-commits" },
+    "claimedAt": "the moment you claim it",
+    "records": {
+        "CNAME": "72d123cf34eb0563.vercel-dns-017.com.",
+        "TXT": "vc-domain-verify=sukhjot.runs-on.dev,25f68089a5c2a88e67cb"
+    }
+}
