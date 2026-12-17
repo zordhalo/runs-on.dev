@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "dca8130b993bd5c6.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=juzer-abu.runs-on.dev,5052abe3f494c43abd5d"
+      ]
+    }
+  }
 }
