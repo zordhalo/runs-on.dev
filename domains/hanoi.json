@@ -14,5 +14,15 @@
         "dh=1d31880b264a451c484fee45fb3f92c734de9acc"
       ]
     }
+  },
+  "profile": {
+    "name": "hanoi",
+    "bio": "There is nothing at all.",
+    "links": [
+      {
+        "label": "????????",
+        "url": "https://yu-anka.vercel.app"
+      }
+    ]
   }
 }
