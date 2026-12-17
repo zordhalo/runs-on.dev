@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "sondaryyaaaa.github.io"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=sondaryyaaaa.runs-on.dev,0324d4b864b30feab41c"
+      ]
+    }
+  }
 }
