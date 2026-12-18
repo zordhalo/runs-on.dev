@@ -39,6 +39,11 @@
       "TXT": [
         "v=DMARC1; p=none;"
       ]
+    },
+    "gh": {
+      "TXT": [
+        "Adfvyh"
+      ]
     }
   }
 }
