@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "d86debb498eb24de.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=sondaryyaaaa.runs-on.dev,0324d4b864b30feab41c"
-      ]
-    }
-  }
+  "country": "IN"
 }

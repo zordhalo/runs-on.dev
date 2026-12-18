@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "3c12deb1a97b31d4.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=jatinkumar.runs-on.dev,ce2271d03c601bc80c61"
-      ]
-    }
-  }
+  "country": "IN"
 }

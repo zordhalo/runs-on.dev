@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "8a5026dc3be3afad.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=sayff.runs-on.dev,b362f4eaebdc3f9c76d0"
-      ]
-    }
-  }
+  "country": "IN"
 }
