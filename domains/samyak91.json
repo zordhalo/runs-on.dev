@@ -12,5 +12,12 @@
       "vc-domain-verify=runs-on.dev,dbbbc1896bdd13eabf7b"
     ]
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=runs-on.dev,dbbbc1896bdd13eabf7b"
+      ]
+    }
+  }
 }
