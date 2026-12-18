@@ -18,9 +18,6 @@
       "TXT": [
         "vc-domain-verify=hanoi.runs-on.dev,c266e04f672950a78935"
       ]
-    },
-    "hanoi": {
-      "CNAME": "5d058298595c601c.vercel-dns-017.com"
     }
   },
   "profile": {
