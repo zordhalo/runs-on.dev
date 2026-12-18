@@ -18,6 +18,16 @@
       "TXT": [
         "vc-domain-verify=runs-on.dev,dbbbc1896bdd13eabf7b"
       ]
+    },
+    "freellmapi": {
+      "A": [
+        "130.210.83.59"
+      ]
+    },
+    "omni": {
+      "A": [
+        "130.210.83.59"
+      ]
     }
   }
 }
