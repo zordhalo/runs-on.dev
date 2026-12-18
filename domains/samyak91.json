@@ -4,6 +4,13 @@
     "github": "samyak6261"
   },
   "claimedAt": "2026-12-18T08:39:06.203Z",
-  "records": {},
+  "records": {
+    "A": [
+      "130.210.83.59"
+    ],
+    "TXT": [
+      "v=spf1 -all"
+    ]
+  },
   "country": "IN"
 }
