@@ -16,7 +16,7 @@
   "subdomains": {
     "_vercel": {
       "TXT": [
-        "vc-domain-verify=runs-on.dev,dbbbc1896bdd13eabf7b"
+        "vc-domain-verify=runs-on.dev,1b4babcf012d5df07c5f"
       ]
     }
   }
