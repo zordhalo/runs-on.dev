@@ -23,6 +23,22 @@
     },
     "nitiveda": {
       "CNAME": "nitiveda.netlify.app"
+    },
+    "resend._domainkey": {
+      "TXT": [
+        "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDJyFOuKwOyV6tfunqD5gHuxut0zPf4ig5U5YRw/AC8H4R7hHHN7ratFEXVel/6jmLlqwuQ3hgXH06IcU/4sZ+gwgGOH1j5dB06kpVrz0l6uemsGnMQikSj6nHp7LSWGf5PQsEevpqyVbDXPCXo4nbL4zClli9JO6OuGfbEqCKm9QIDAQAB"
+      ]
+    },
+    "rsend": {
+      "CNAME": "rsend-apne1.forge.rmta.net"
+    },
+    "send": {
+      "CNAME": "send.forge.rmta.net"
+    },
+    "_dmarc": {
+      "TXT": [
+        "v=DMARC1; p=none;"
+      ]
     }
   }
 }
