@@ -4,6 +4,8 @@
     "github": "vyshnvv"
   },
   "claimedAt": "2026-12-18T09:39:00.846Z",
-  "records": {},
+  "records": {
+    "CNAME": "vyshnvv.github.io"
+  },
   "country": "IN"
 }
