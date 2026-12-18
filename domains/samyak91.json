@@ -9,7 +9,7 @@
       "130.210.83.59"
     ],
     "TXT": [
-      "vc-domain-verify=runs-on.dev,dbbbc1896bdd13eabf7b"
+      "v=spf1 -all"
     ]
   },
   "country": "IN",
