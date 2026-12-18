@@ -9,13 +9,13 @@
   },
   "country": "IN",
   "subdomains": {
-    "shubham-portfolio": {
-      "CNAME": "ba81f775dda2705f.vercel-dns-017.com"
-    },
     "_vercel": {
       "TXT": [
-        "vc-domain-verify=shubham-portfolio.runs-on.dev,48339fa7810f608962e4"
+        "vc-domain-verify=shubham-portfolio.runs-on.dev,c4e02985b3d5dfc7e5ed"
       ]
+    },
+    "shubham-portfolio": {
+      "CNAME": "ba81f775dda2705f.vercel-dns-017.com"
     }
   }
 }
