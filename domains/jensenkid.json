@@ -4,6 +4,8 @@
     "github": "jensdev999"
   },
   "claimedAt": "2026-12-18T04:06:43.620Z",
-  "records": {},
+  "records": {
+    "CNAME": "jensenkid.pages.dev"
+  },
   "country": "ID"
 }
