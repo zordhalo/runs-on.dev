@@ -4,9 +4,9 @@ Every guide below ends in a record that has to reach `domains/<name>.json`.
 Two ways to get it there: paste it into [runs-on.dev/manage](https://runs-on.dev/manage),
 which commits it for you, or open a pull request as the steps describe. The
 form handles `subdomains` too, so the Bluesky, Discord, and Vercel
-verification records can be set there as well.
+verification records and Floo's certificate record can be set there as well.
 
-One record type or another gets a name pointed at nine hosting providers,
+One record type or another gets a name pointed at ten hosting providers,
 a redirect, email forwarding, a Bluesky handle, and Discord verification.
 Every JSON block below is a drop-in value for the `records` (or
 `subdomains`) key in `domains/<name>.json`, verified against
@@ -165,6 +165,44 @@ rejects the trailing dot, so leave it off. The DNS record created is
 equivalent either way. The current Pages server treats the CNAME itself as
 authorization, so there's no separate `.domains` file to add to the Pages
 repo. Full walkthrough: [`/docs/guides/codeberg-pages`](https://runs-on.dev/docs/guides/codeberg-pages).
+
+## Floo
+
+```json
+{
+  "records": { "CNAME": "edge.getfloo.com" },
+  "subdomains": { "_acme-challenge": { "CNAME": "acme-target.example.com" } }
+}
+```
+
+Floo needs two CNAMEs: the traffic record above, which is the same
+`edge.getfloo.com` target for every app, and a certificate record at
+`_acme-challenge`, one label below your name, whose target Floo generates
+per domain. Replace `acme-target.example.com` with the exact value Floo
+prints for your domain; it is a stand-in, not a real target. Keep the
+`_acme-challenge` record in place after activation, since Floo reuses it
+to renew the certificate.
+
+Declare the domain in your app's `floo.app.toml` first, naming the service
+that should answer on it:
+
+```toml
+[domains."you.runs-on.dev"]
+service = "web"
+```
+
+Custom domains serve the prod environment, so release the app to prod,
+then read the records Floo expects:
+
+```bash
+floo domains show you.runs-on.dev --app my-app
+```
+
+Publish both records as above (paste them into
+[runs-on.dev/manage](https://runs-on.dev/manage) or open a pull request),
+then `floo domains watch you.runs-on.dev --app my-app` reports activation
+once both resolve and Floo has issued the certificate. Full walkthrough:
+[`/docs/guides/floo`](https://runs-on.dev/docs/guides/floo).
 
 ## Email forwarding
 
