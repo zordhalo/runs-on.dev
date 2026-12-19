@@ -4,7 +4,9 @@
     "github": "thinhphoenix"
   },
   "claimedAt": "2026-12-19T13:10:01.412Z",
-  "records": {},
+  "records": {
+    "CNAME": "xcbuild-docs.pages.dev"
+  },
   "country": "VN",
   "profile": {
     "name": "thinhphoenix",
