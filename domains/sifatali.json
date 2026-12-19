@@ -1,3 +1,4 @@
+
 {
   "name": "sifatali",
   "owner": {
@@ -7,8 +8,12 @@
   "records": {},
   "country": "BD",
   "profile": {
-    "name": "SifatAli008",
+    "name": "Sifat Ali",
     "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/SifatAli008"
+      },
       {
         "label": "LinkedIn",
         "url": "https://www.linkedin.com/in/sifat-ali/"
