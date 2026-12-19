@@ -1,0 +1,43 @@
+{
+  "status": "suggested",
+  "createdAt": "2026-12-07T19:42:23.163Z",
+  "title": "Add rhyvexa.runs-on.dev",
+  "summary": "Covers Add rhyvexa.runs-on.dev (#486), merged into the registry.",
+  "why": "Ships a change readers of the registry would notice. Worth documenting so users discover it and search engines can index it.",
+  "prs": [
+    {
+      "number": 486,
+      "title": "Add rhyvexa.runs-on.dev",
+      "url": "https://github.com/zordhalo/runs-on.dev/pull/486"
+    }
+  ],
+  "category": "feature",
+  "tags": [
+    "Feature",
+    "rhyvexa"
+  ],
+  "outline": [
+    "What changed (one paragraph, plain language)",
+    "Why it matters for people with a name.runs-on.dev name",
+    "How it works (mention: domains/rhyvexa.json)",
+    "How to use it (link the relevant guide or the manage page)",
+    "What is next"
+  ],
+  "keyPoints": [
+    "Add rhyvexa.runs-on.dev"
+  ],
+  "links": [
+    {
+      "label": "PR #486: Add rhyvexa.runs-on.dev",
+      "url": "https://github.com/zordhalo/runs-on.dev/pull/486"
+    }
+  ],
+  "seo": {
+    "title": "Add rhyvexa.runs-on.dev · runs-on.dev",
+    "metaDescription": "Covers Add rhyvexa.runs-on.dev (#486), merged into the registry."
+  },
+  "coveredPrs": [
+    486
+  ],
+  "suggestedSlugBase": "rhyvexa-runs"
+}
