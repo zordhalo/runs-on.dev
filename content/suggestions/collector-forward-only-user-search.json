@@ -1,0 +1,43 @@
+{
+  "status": "suggested",
+  "createdAt": "2026-11-30T19:19:57.964Z",
+  "title": "Fix(collector): forward only user and search AI bots",
+  "summary": "Covers fix(collector): forward only user and search AI bots (#471), merged into the registry.",
+  "why": "Ships a change readers of the registry would notice. Worth documenting so users discover it and search engines can index it.",
+  "prs": [
+    {
+      "number": 471,
+      "title": "fix(collector): forward only user and search AI bots",
+      "url": "https://github.com/zordhalo/runs-on.dev/pull/471"
+    }
+  ],
+  "category": "fix",
+  "tags": [
+    "Bug fix",
+    "collector"
+  ],
+  "outline": [
+    "What changed (one paragraph, plain language)",
+    "Why it matters for people with a name.runs-on.dev name",
+    "How it works (mention: proxy.js)",
+    "How to use it (link the relevant guide or the manage page)",
+    "What is next"
+  ],
+  "keyPoints": [
+    "fix(collector): forward only user and search AI bots"
+  ],
+  "links": [
+    {
+      "label": "PR #471: fix(collector): forward only user and search AI bots",
+      "url": "https://github.com/zordhalo/runs-on.dev/pull/471"
+    }
+  ],
+  "seo": {
+    "title": "Fix(collector): forward only user and search AI bots · runs-",
+    "metaDescription": "Covers fix(collector): forward only user and search AI bots (#471), merged into the registry."
+  },
+  "coveredPrs": [
+    471
+  ],
+  "suggestedSlugBase": "collector-forward-only-user-search"
+}
