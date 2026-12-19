@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "b76a7cb630726ef2.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=nipunnamburi.runs-on.dev,66fec890088c02ca8174"
+      ]
+    }
+  }
 }
