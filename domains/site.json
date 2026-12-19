@@ -5,5 +5,23 @@
   },
   "claimedAt": "2026-11-04T18:23:50.322Z",
   "records": {},
-  "country": "PK"
+  "country": "PK",
+  "subdomains": {
+    "resend._domainkey": {
+      "TXT": [
+        "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCsV5JAbB2NjHqWpqpyQkFuWyt8UzcscmMrT2HbOoaRXDyycUDvg6bs/hp5eZG/QykgYolTFfQjH4Ziu/xTkVMCZ/5jCfYosBoOt024/nkhUdE91a+b0zdIfpKtdgAfykCH2lJEetxxJJQfYUMN6UZ0nv0X0Pu6XkG8HY7Ly74+7wIDAQAB"
+      ]
+    },
+    "rsend": {
+      "CNAME": "rsend-apne1.forge.rmta.net"
+    },
+    "send": {
+      "CNAME": "send.forge.rmta.net"
+    },
+    "_dmarc": {
+      "TXT": [
+        "v=DMARC1; p=none;"
+      ]
+    }
+  }
 }
