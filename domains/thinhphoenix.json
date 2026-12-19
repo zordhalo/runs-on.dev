@@ -5,5 +5,9 @@
   },
   "claimedAt": "2026-12-19T13:10:01.412Z",
   "records": {},
-  "country": "VN"
+  "country": "VN",
+  "profile": {
+    "name": "thinhphoenix",
+    "bio": "dev"
+  }
 }
