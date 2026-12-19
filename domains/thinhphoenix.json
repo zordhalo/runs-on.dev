@@ -9,5 +9,10 @@
   "profile": {
     "name": "thinhphoenix",
     "bio": "just simple a dev."
+  },
+  "subdomains": {
+    "xcbuild": {
+      "CNAME": "xcbuild-docs.pages.dev"
+    }
   }
 }
