@@ -51,5 +51,14 @@
         "v=DMARC1; p=none;"
       ]
     }
+    "records": {
+  "MX": [
+    {
+      "priority": 60,
+      "value": "receive-apne1.forge.rmta.net"
+    }
+  ]
+    }
+    
   }
 }
