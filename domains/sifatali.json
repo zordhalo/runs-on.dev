@@ -1,18 +1,143 @@
+
 {
   "name": "sifatali",
   "owner": {
     "github": "SifatAli008"
   },
   "claimedAt": "2026-12-09T17:15:27.126Z",
-  "records": {},
   "country": "BD",
+  "records": {},
   "profile": {
-    "name": "SifatAli008",
+    "name": "Sifat Ali",
+    "username": "SifatAli008",
+    "location": "Dhaka, Bangladesh",
+    "headline": "AI Engineer | Full-Stack Developer | Researcher | Technology Community Leader",
     "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/SifatAli008"
+      },
       {
         "label": "LinkedIn",
         "url": "https://www.linkedin.com/in/sifat-ali/"
       }
+    ],
+    "about": "Software engineer, AI researcher, and technology enthusiast from Bangladesh. Focused on building practical AI-powered applications, intelligent automation systems, scalable full-stack solutions, and research-driven products. Interested in efficient LLM inference, RAG systems, machine learning, Human-Computer Interaction, and human-centered AI.",
+    "roles": [
+      {
+        "title": "Community Coordinator",
+        "organization": "UIU Developers Hub",
+        "description": "Coordinating developer community initiatives, technical events, content, and mentoring in React.js, Python, and AI."
+      },
+      {
+        "title": "Frontend Web Development Instructor",
+        "organization": "Shohoz Skill EduTech",
+        "description": "Teaching frontend development, React.js, CMS technologies, and practical web development."
+      },
+      {
+        "title": "Assistant Managing Director",
+        "organization": "Shohoz Skill EduTech",
+        "description": "Contributing to organizational operations, educational initiatives, and technical leadership."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Science in Computer Science and Engineering",
+        "institution": "United International University",
+        "status": "Final Year"
+      }
+    ],
+    "expertise": [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Large Language Models",
+      "Retrieval-Augmented Generation",
+      "AI Agents and Automation",
+      "LLM Optimization and Quantization",
+      "Full-Stack Development",
+      "Human-Computer Interaction",
+      "Human-Centered AI",
+      "Research and Product Development"
+    ],
+    "technologies": [
+      "Python",
+      "TypeScript",
+      "JavaScript",
+      "React.js",
+      "Next.js",
+      "Node.js",
+      "Go",
+      "PyTorch",
+      "Firebase",
+      "PostgreSQL",
+      "Tailwind CSS",
+      "Docker",
+      "n8n"
+    ],
+    "research_interests": [
+      "Efficient LLM Inference",
+      "LLM Quantization",
+      "Edge AI",
+      "Clinical RAG Systems",
+      "Human-AI Interaction",
+      "Healthcare Informatics",
+      "Family-Centered Healthcare Technology",
+      "AI-Assisted Decision Making"
+    ],
+    "achievements": [
+      {
+        "title": "1st Runner-Up",
+        "event": "National InnovateX Hackathon 2025",
+        "organizer": "BUBT"
+      },
+      {
+        "title": "Hackathon Prize Winner",
+        "event": "NextZen 24-Hour Inter-University National Hackathon"
+      },
+      {
+        "title": "Participant",
+        "event": "IIUC Tech Fest 2025"
+      },
+      {
+        "title": "Community Organizer",
+        "event": "UIU HackDay 2026"
+      }
+    ],
+    "projects": [
+      {
+        "name": "AI-Powered Global Research Event Discovery",
+        "category": "AI Research Platform",
+        "description": "An AI-agent platform for discovering, verifying, categorizing, and tracking global research conferences, workshops, publications, and academic deadlines."
+      },
+      {
+        "name": "AI-Assisted Family Medication Tracking",
+        "category": "HCI and Healthcare Research",
+        "description": "Researching cognitive forcing, verification mechanisms, and human-AI interaction in family-centered medication management."
+      },
+      {
+        "name": "Clinical RAG and Edge AI",
+        "category": "AI Research",
+        "description": "Exploring privacy-preserving, memory-efficient clinical retrieval-augmented generation systems."
+      }
+    ],
+    "professional_highlights": {
+      "experience": "5+ years across software development, AI automation, freelancing, and technology projects",
+      "leadership": "Led and coordinated teams of 20+ developers",
+      "client_engagements": "50+",
+      "hackathon_recognition": "Multiple national hackathon recognitions",
+      "primary_focus": [
+        "Production-ready AI applications",
+        "Scalable software engineering",
+        "Applied AI research",
+        "Technology entrepreneurship",
+        "Developer community leadership"
+      ]
+    },
+    "career_goals": [
+      "Advance as an AI and Full-Stack Engineer",
+      "Contribute original, measurable AI research",
+      "Build globally scalable AI products",
+      "Develop privacy-preserving and resource-efficient AI systems"
     ]
   }
 }
