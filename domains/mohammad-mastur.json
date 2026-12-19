@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "9a8519bad481eb2b.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=mohammad-mastur.runs-on.dev,ee02e716e3e132a17a57"
-      ]
-    }
-  }
+  "country": "IN"
 }
