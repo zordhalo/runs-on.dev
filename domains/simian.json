@@ -11,5 +11,12 @@
     "name": "dnishh",
     "bio": "asjd asjdkhasdjhsadhaskdhasd"
   },
-  "country": "ID"
+  "country": "ID",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=simian.runs-on.dev,b66a6cd2dc397bdb6717"
+      ]
+    }
+  }
 }
