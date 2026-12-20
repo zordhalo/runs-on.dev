@@ -33,6 +33,9 @@
     },
     "ente-accounts": {
       "CNAME": "eu1.netbird.services"
+    },
+    "ente-albums": {
+      "CNAME": "eu1.netbird.services"
     }
   }
 }
