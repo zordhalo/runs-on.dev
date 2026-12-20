@@ -4,6 +4,8 @@
     "github": "ishaanbshinde"
   },
   "claimedAt": "2026-12-20T14:09:15.110Z",
-  "records": {},
+  "records": {
+    "CNAME": "ioya-smp-mods.netlify.app"
+  },
   "country": "IN"
 }
