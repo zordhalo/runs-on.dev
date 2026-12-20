@@ -17,6 +17,9 @@
       "TXT": [
         "vc-domain-verify=simian.runs-on.dev,b66a6cd2dc397bdb6717"
       ]
+    },
+    "simian": {
+      "CNAME": "f919d1cf70392997.vercel-dns-017.com"
     }
   }
 }
