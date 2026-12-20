@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "dcc82f9eaab1af54.vercel-dns-017.com"
   },
-  "country": "VN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=bozo.runs-on.dev,cd456e2da472407e7d0e"
-      ]
-    }
-  }
+  "country": "VN"
 }
