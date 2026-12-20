@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "0116a0a89777ee57.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=ovrenti.runs-on.dev,1f904d28773828dc11a9"
+      ]
+    }
+  }
 }
