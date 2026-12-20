@@ -30,6 +30,9 @@
     },
     "ente-minio": {
       "CNAME": "eu1.netbird.services"
+    },
+    "ente-accounts": {
+      "CNAME": "eu1.netbird.services"
     }
   }
 }
