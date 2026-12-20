@@ -15,6 +15,9 @@
     },
     "link": {
       "CNAME": "track.smtp2go.net"
+    },
+    "validation": {
+      "CNAME": "eu1.netbird.services"
     }
   }
 }
