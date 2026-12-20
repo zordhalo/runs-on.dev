@@ -5,5 +5,12 @@
   },
   "claimedAt": "2026-12-20T21:12:25.098Z",
   "records": {},
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "margin": {
+      "A": [
+        "10.0.0.124"
+      ]
+    }
+  }
 }
