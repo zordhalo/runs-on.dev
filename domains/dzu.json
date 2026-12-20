@@ -27,6 +27,9 @@
     },
     "auth": {
       "CNAME": "eu1.netbird.services"
+    },
+    "ente-minio": {
+      "CNAME": "eu1.netbird.services"
     }
   }
 }
