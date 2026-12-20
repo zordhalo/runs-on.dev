@@ -18,6 +18,15 @@
     },
     "validation": {
       "CNAME": "eu1.netbird.services"
+    },
+    "ente": {
+      "CNAME": "eu1.netbird.services"
+    },
+    "ente-api": {
+      "CNAME": "eu1.netbird.services"
+    },
+    "auth": {
+      "CNAME": "eu1.netbird.services"
     }
   }
 }
