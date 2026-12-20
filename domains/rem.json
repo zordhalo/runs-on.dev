@@ -22,5 +22,12 @@
       }
     ]
   },
-  "country": "BY"
+  "country": "BY",
+  "subdomains": {
+    "anime": {
+      "A": [
+        "13.143.134.53"
+      ]
+    }
+  }
 }
