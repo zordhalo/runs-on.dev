@@ -4,6 +4,34 @@
     "github": "nomadframeslens-web"
   },
   "claimedAt": "2026-12-21T03:06:36.145Z",
-  "records": {},
-  "country": "DK"
+  "records": {
+    "MX": [
+      {
+        "priority": 10,
+        "value": "receive-euw1.forge.rmta.net"
+      }
+    ]
+  },
+  "country": "DK",
+  "subdomains": {
+    "resend._domainkey": {
+      "TXT": [
+        "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDHugi/92aLeqNlVf6kFsm1ndYLdDOsWeGSaz0FHpnVoclLY2b9dcWBNoSj7OsKAQrc4EaT1N8tCitZF49Ul+ie6UblHl8LqjFL7bFpXyEfY4R4AIuqxpa0YxOajB/0N/N2HSh7u3a6ZjO74Jp4v9K4GHw60ia7bvYis9GtBXx4AQIDAQAB"
+      ]
+    },
+    "_dmarc": {
+      "TXT": [
+        "v=DMARC1; p=none;"
+      ]
+    },
+    "send": {
+      "CNAME": "send.forge.rmta.net"
+    },
+    "rsend": {
+      "CNAME": "rsend-euw1.forge.rmta.net"
+    },
+    "links": {
+      "CNAME": "links2.resend-dns.com"
+    }
+  }
 }
