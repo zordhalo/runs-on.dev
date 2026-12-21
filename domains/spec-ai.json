@@ -39,6 +39,9 @@
     },
     "auth": {
       "CNAME": "auth-service-co98.onrender.com"
+    },
+    "status": {
+      "CNAME": "statuspage.betteruptime.com"
     }
   }
 }
