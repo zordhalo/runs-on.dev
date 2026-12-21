@@ -22,7 +22,7 @@
         "v=DMARC1; p=quarantine; pct=100;"
       ]
     },
-    "_vercel.burble": {
+    "_vercel": {
       "TXT": [
         "vc-domain-verify=burble.runs-on.dev,f9b4f63f764164046c24"
       ]
