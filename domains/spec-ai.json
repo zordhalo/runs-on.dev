@@ -40,10 +40,8 @@
     "auth": {
       "CNAME": "auth-service-co98.onrender.com"
     },
-    "status": {
-      "TXT": [
-        "statuspage.betteruptime.com"
-      ]
+    "ingestion": {
+      "CNAME": "ingestion-rusy.onrender.com"
     }
   }
 }
