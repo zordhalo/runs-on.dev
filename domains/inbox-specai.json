@@ -22,6 +22,14 @@
       "TXT": [
         "v=DMARC1; p=none;"
       ]
+    },
+    "inbox-specai": {
+      "MX": [
+        {
+          "priority": 10,
+          "value": "receive-apne1.forge.rmta.net"
+        }
+      ]
     }
   }
 }
