@@ -11,7 +11,7 @@
   "subdomains": {
     "_vercel": {
       "TXT": [
-        "vc-domain-verify=vinayak-sutrave.runs-on.dev,bcbb8aa0db874f9f8524"
+        "vc-domain-verify=vinayak-sutrave.runs-on.dev,7a14800a06b5bfedbaa9"
       ]
     }
   }
