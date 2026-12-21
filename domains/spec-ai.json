@@ -46,11 +46,6 @@
       "TXT": [
         "v=DMARC1; p=none;"
       ]
-    },
-    "resend._domainkey": {
-      "TXT": [
-        "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDOGugi1wDtPO/ZWVpWuKBcYXl2plwYHolRkjJxmU9HBcewPpfQFVSPB/U9CTWJn389o5v3DjonLvx6NeooWBl8CIY+NbPuGs+5znHRhtMhy02VIgh+I9sDzuSe7f/fBCMqMlEAM4wsWA2qzx7ejGoC0wfr5n9hodGBXK4/coQzXwIDAQAB"
-      ]
     }
   }
 }
