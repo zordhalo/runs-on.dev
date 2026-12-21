@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "f3bd727a085f47a3.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=dhruv-panchal.runs-on.dev,2c592db78612e5430f30"
-      ]
-    }
-  }
+  "country": "IN"
 }

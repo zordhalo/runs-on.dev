@@ -11,11 +11,6 @@
   "subdomains": {
     "pransu-mishra": {
       "CNAME": "3a42f78090690f33.vercel-dns-017.com"
-    },
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=pransu-mishra.runs-on.dev,e132fef74ac6bae8075c"
-      ]
     }
   }
 }
