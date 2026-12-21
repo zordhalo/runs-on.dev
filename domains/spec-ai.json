@@ -33,15 +33,6 @@
       "TXT": [
         "a96480a7-a8cc-4a51-a9d0-90be25c2384b"
       ]
-    },
-    "core": {
-      "CNAME": "core-service-cvjk.onrender.com"
-    },
-    "auth": {
-      "CNAME": "auth-service-co98.onrender.com"
-    },
-    "ingestion": {
-      "CNAME": "ingestion-rusy.onrender.com"
     }
   }
 }
