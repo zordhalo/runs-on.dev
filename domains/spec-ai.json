@@ -32,6 +32,9 @@
     },
     "core": {
       "CNAME": "core-service-cvjk.onrender.com"
+    },
+    "status": {
+      "CNAME": "statuspage.betteruptime.com"
     }
   }
 }
