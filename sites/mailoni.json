@@ -1,14 +1,8 @@
 {
   "name": "mailoni",
   "owner": "nomadframeslens-web",
-  "active": "d5cb4dfd",
+  "active": "5b1a0ab6",
   "deployments": [
-    {
-      "id": "0d80f2da",
-      "at": "2026-12-21T16:21:39.469Z",
-      "files": 2,
-      "bytes": 74503
-    },
     {
       "id": "679227ea",
       "at": "2026-12-21T16:24:10.702Z",
@@ -32,7 +26,13 @@
       "at": "2026-12-21T16:51:28.878Z",
       "files": 2,
       "bytes": 91108
+    },
+    {
+      "id": "5b1a0ab6",
+      "at": "2026-12-21T16:54:01.128Z",
+      "files": 2,
+      "bytes": 91108
     }
   ],
-  "updatedAt": "2026-12-21T16:51:28.878Z"
+  "updatedAt": "2026-12-21T16:54:01.128Z"
 }
