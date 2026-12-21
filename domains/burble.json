@@ -4,7 +4,9 @@
     "github": "muhammad-sadeed"
   },
   "claimedAt": "2026-12-21T17:39:36.518Z",
-  "records": {},
+  "records": {
+    "CNAME": "c7201b3dc0ad8ff5.vercel-dns-017.com"
+  },
   "subdomains": {
     "resend._domainkey": {
       "TXT": [
