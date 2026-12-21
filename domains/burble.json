@@ -19,7 +19,7 @@
     "send": {
       "CNAME": "send.forge.rmta.net"
     },
-    "_dmarc.burble": {
+    "_dmarc": {
       "TXT": [
         "v=DMARC1; p=quarantine; pct=100;"
       ]
