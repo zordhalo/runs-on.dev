@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "696c51eb5d8ed5f2.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=vinayak-sutrave.runs-on.dev,7a14800a06b5bfedbaa9"
-      ]
-    }
-  }
+  "country": "IN"
 }

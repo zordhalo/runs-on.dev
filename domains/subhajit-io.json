@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "cc4b196add56d2f1.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=subhajit-io.runs-on.dev,69365dc982c17ff71a27"
-      ]
-    }
-  }
+  "country": "IN"
 }
