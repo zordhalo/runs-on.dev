@@ -1,14 +1,20 @@
 {
   "name": "mailoni",
   "owner": "nomadframeslens-web",
-  "active": "7f08df4d",
+  "active": "a2457075",
   "deployments": [
     {
       "id": "7f08df4d",
       "at": "2026-12-21T03:32:35.302Z",
       "files": 1,
       "bytes": 10077
+    },
+    {
+      "id": "a2457075",
+      "at": "2026-12-21T03:35:19.981Z",
+      "files": 1,
+      "bytes": 12803
     }
   ],
-  "updatedAt": "2026-12-21T03:32:35.302Z"
+  "updatedAt": "2026-12-21T03:35:19.981Z"
 }
