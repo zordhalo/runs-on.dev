@@ -33,6 +33,9 @@
       "TXT": [
         "a96480a7-a8cc-4a51-a9d0-90be25c2384b"
       ]
+    },
+    "ingestion": {
+      "CNAME": "ingestion-rusy.onrender.com"
     }
   }
 }
