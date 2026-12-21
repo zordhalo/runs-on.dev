@@ -4,6 +4,8 @@
     "github": "private-user-2002"
   },
   "claimedAt": "2026-12-04T15:47:15.691Z",
-  "records": {},
+  "records": {
+    "CNAME": "f3bd727a085f47a3.vercel-dns-017.com"
+  },
   "country": "IN"
 }
