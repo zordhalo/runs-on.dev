@@ -5,15 +5,7 @@
   },
   "claimedAt": "2026-12-16T16:33:03.196Z",
   "records": {
-    "TXT": [
-      "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDqmaCoNXQktxK5M0L+hXksYO36NcFg8jm1BSMZNAZfo/X9RCDm0MEvUbl3C/JfqMadFREA8a3GLZ6l00dz8BKjtC3GC1Znt70DMf/ePea8SZk73I+6xe4hTApPNiTb46NdF3vvWIVlo4tSTDdBVrrlrr+3h9Hx+Qbka2FM0YzrGQIDAQAB"
-    ],
-    "MX": [
-      {
-        "priority": 10,
-        "value": "receive-apne1.forge.rmta.net"
-      }
-    ]
+    "CNAME": "harajit05.github.io"
   },
   "country": "IN",
   "subdomains": {
