@@ -41,6 +41,11 @@
           "value": "receive-apne1.forge.rmta.net"
         }
       ]
+    },
+    "_dmarc": {
+      "TXT": [
+        "v=DMARC1; p=none;"
+      ]
     }
   }
 }
