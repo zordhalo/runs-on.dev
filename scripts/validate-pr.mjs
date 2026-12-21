@@ -1,3 +1,4 @@
+import { readdir, readFile } from 'node:fs/promises';
 import {
   validateChangeset,
   parseRecordFile,
@@ -47,19 +48,17 @@ async function getUser(login) {
   return { created_at: u.created_at, public_repos: u.public_repos };
 }
 
+// Counted from the domains/ directory of this job's checkout, which is the base
+// branch (see validate.yml), not over the contents API: that API lists at most
+// 1,000 entries of a directory, so every record past the first 1,000 names was
+// left out and their owners read as owning nothing. Reading each file over the
+// API would also cost one request per record.
 const countOwned = (login) =>
   countOwnedNames(login, {
-    listDomainEntries: async () => {
-      const res = await api(`/repos/${REPO}/contents/domains?ref=${BASE_SHA}`);
-      if (!res.ok) throw new Error(`GET domains/ -> ${res.status}`);
-      return res.json();
-    },
-    readRecord: async (filePath) => {
-      const res = await api(`/repos/${REPO}/contents/${filePath}?ref=${BASE_SHA}`);
-      if (!res.ok) throw new Error(`GET ${filePath} -> ${res.status}`);
-      const body = await res.json();
-      return parseRecordFile(filePath, Buffer.from(body.content, 'base64').toString('utf8'));
-    },
+    listDomainEntries: async () =>
+      (await readdir('domains', { withFileTypes: true }))
+        .map((e) => ({ name: e.name, type: e.isFile() ? 'file' : 'dir' })),
+    readRecord: async (filePath) => parseRecordFile(filePath, await readFile(filePath, 'utf8')),
   });
 
 const prRes = await api(`/repos/${REPO}/pulls/${PR}`);
