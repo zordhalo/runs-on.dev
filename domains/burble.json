@@ -8,7 +8,7 @@
   "subdomains": {
     "resend._domainkey": {
       "TXT": [
-        "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCsV5JAbB2NjHqWpqpyQkFuWyt8UzcscmMrT2HbOoaRXDyycUDvg6bs/hp5eZG/QykgYolTFfQjH4Ziu/xTkVMCZ/5jCfYosBoOt024/nkhUdE91a+b0zdIfpKtdgAfykCH2lJEetxxJJQfYUMN6UZ0nv0X0Pu6XkG8HY7Ly74+7wIDAQAB"
+        "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC2Wg0rcPZhL3h3+1dd4yC2F/LuUtCYT2EgLObRgX3a+i0sc5M5VZTde4weaeuMgz0UhKd94oWFdLPLmjnxyNldu/OERRP2dFisZ/8/CEMKr9AXY2Ot9pGHsdaGKZQ25thoq1Dw3uZJSO1/Z05KTm6zkD4zQ/zgmBvjLhJAZ4tstwIDAQAB"
       ]
     },
     "rsend": {
