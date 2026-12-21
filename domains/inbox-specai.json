@@ -5,5 +5,31 @@
   },
   "claimedAt": "2026-12-21T19:42:07.806Z",
   "records": {},
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "resend._domainkey": {
+      "TXT": [
+        "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDZeXyukyW4EilUg+mCMlyN4IQrK1rRwYXg3p+oyBopA/xzpOoIO1tMZtdTMSVcXI9vXBXQLQ/OwVmyC1kdqFbejBseK3ljD+QbL6Le/BJ//l/3pGb9MWUFyrbtIMnb9ZCP/pBnwGmEdQhMH3BRi4MZ5dUmtJ4cXAjTES+T3Xz2YQIDAQAB"
+      ]
+    },
+    "rsend": {
+      "CNAME": "rsend-apne1.forge.rmta.net"
+    },
+    "send": {
+      "CNAME": "send.forge.rmta.net"
+    },
+    "_dmarc": {
+      "TXT": [
+        "v=DMARC1; p=none;"
+      ]
+    },
+    "inbox-specai": {
+      "MX": [
+        {
+          "priority": 10,
+          "value": "receive-apne1.forge.rmta.net"
+        }
+      ]
+    }
+  }
 }
