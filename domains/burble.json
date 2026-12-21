@@ -21,6 +21,14 @@
       "TXT": [
         "v=DMARC1; p=quarantine; pct=100;"
       ]
+    },
+    "_vercel.burble": {
+      "TXT": [
+        "vc-domain-verify=burble.runs-on.dev,f9b4f63f764164046c24"
+      ]
+    },
+    "burble": {
+      "CNAME": "c7201b3dc0ad8ff5.vercel-dns-017.com"
     }
   },
   "country": "PK"
