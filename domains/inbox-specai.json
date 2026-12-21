@@ -4,7 +4,14 @@
     "github": "altaccPran"
   },
   "claimedAt": "2026-12-21T19:42:07.806Z",
-  "records": {},
+  "records": {
+    "MX": [
+      {
+        "priority": 10,
+        "value": "receive-apne1.forge.rmta.net"
+      }
+    ]
+  },
   "country": "IN",
   "subdomains": {
     "resend._domainkey": {
