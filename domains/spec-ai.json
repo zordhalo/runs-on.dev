@@ -36,6 +36,9 @@
     },
     "ingestion": {
       "CNAME": "ingestion-rusy.onrender.com"
+    },
+    "auth": {
+      "CNAME": "auth-service-co98.onrender.com"
     }
   }
 }
