@@ -4,7 +4,9 @@
     "github": "projectlogos7"
   },
   "claimedAt": "2026-12-22T11:09:41.642Z",
-  "records": {},
+  "records": {
+    "CNAME": "3fa58cd10045e70d.vercel-dns-017.com"
+  },
   "country": "IN",
   "subdomains": {
     "_vercel": {
