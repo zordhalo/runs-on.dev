@@ -4,6 +4,8 @@
     "github": "lu0047"
   },
   "claimedAt": "2026-12-22T12:07:59.518Z",
-  "records": {},
+  "records": {
+    "CNAME": "bdb3378b1acbf3af.vercel-dns-017.com"
+  },
   "country": "HK"
 }
