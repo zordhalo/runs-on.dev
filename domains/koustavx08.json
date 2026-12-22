@@ -15,6 +15,11 @@
       "TXT": [
         "vc-domain-verify=runs-on.dev,df1355f489ab32917744"
       ]
+    },
+    "_discord": {
+      "TXT": [
+        "dh=1346b409dcba67eebb06dda2ec7fd07545001e54"
+      ]
     }
   }
 }
