@@ -10,12 +10,5 @@
   "country": "IN",
   "profile": {
     "name": "bnbidipta"
-  },
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=bnbidipta.runs-on.dev,0742d715febbacc5b585"
-      ]
-    }
   }
 }

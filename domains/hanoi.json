@@ -13,11 +13,6 @@
       "TXT": [
         "dh=1d31880b264a451c484fee45fb3f92c734de9acc"
       ]
-    },
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=hanoi.runs-on.dev,c266e04f672950a78935"
-      ]
     }
   },
   "profile": {
