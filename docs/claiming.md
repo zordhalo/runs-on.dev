@@ -95,7 +95,10 @@ pull request never runs `putOwnerIndex`, so the index would undercount and
 hand the account a second name; `scripts/sync-owners.mjs` therefore
 rebuilds `owners/` from `domains/` after every merge that touches a record
 (`.github/workflows/sync-owners.yml`), and CI counts owned names by
-scanning `domains/` directly rather than trusting the index.
+scanning `domains/` directly rather than trusting the index. It reads the
+files from the validate job's checkout of the base branch, not through the
+GitHub API, whose directory listing stops at 1,000 entries (see
+[Reading the whole registry](architecture.md#reading-the-whole-registry)).
 
 This closes the same land-grab door the eligibility rules open partway:
 even a 30-day-old account with a real repo could otherwise sweep a long
@@ -108,6 +111,9 @@ GitHub's Contents API refuses to create a file that already exists.
 The only exception to this limit is the short list of maintainer project names
 in [POLICY.md](../POLICY.md#maintainer-project-names). It is checked by
 `withinNameLimit` in `lib/claim.js`, on both the site and the pull-request path.
+Every name an exempt account holds beyond its personal one must be on that
+list, including names the maintainer committed directly to `main`, which skip
+validation. `overlap` was added after the fact for that reason (#551).
 
 ## Reserved names
 
