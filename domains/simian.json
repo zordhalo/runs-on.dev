@@ -35,6 +35,11 @@
       "TXT": [
         "v=DMARC1; p=none;"
       ]
+    },
+    "_strix-verification": {
+      "TXT": [
+        "strix-verify-f2bbc34a-0a0d-4a03-8d7a-1ebfcd1cf40e"
+      ]
     }
   }
 }
