@@ -15,8 +15,11 @@
 
 If the name fails `validateName` (bad characters, wrong length, punycode),
 `proxy.js` returns 404 before any GitHub request happens. If the name is
-valid but has no record, `getRecord` returns `null` and the page calls
-`notFound()`.
+valid but has no record, `getRecord` returns `null` and the page renders a
+claim page instead: the name is available, a claim button, and up to three
+"did you mean" suggestions for claimed names within two edits
+(`lib/similar-names.js`, read off disk; see
+[Reading the whole registry](#reading-the-whole-registry)).
 
 `/sites/*` is also a real Next.js route, so `proxy.js` explicitly 404s any
 direct external request to it. The rewrite target must only be reachable
@@ -112,6 +115,44 @@ is what stops a stale editor tab clobbering an edit made somewhere else.
 Same field, inverted guarantee, and getting it backwards in either direction
 is silent data loss rather than a visible error.
 
+## Reading the whole registry
+
+Reading one record goes through the GitHub contents API (`getRecord`), so it
+is never more than a few seconds stale. Anything that needs **every** name
+must not list `domains/` through that API: the contents API returns at most
+1,000 entries for a directory, with no paging, and says nothing when it
+truncates. With more than 1,000 claims, a listing like that quietly covers
+only the names sorting first (up to about `florinlab` at 3,352 claims).
+
+Read the directory off disk instead:
+
+| Reader | Used by | Freshness |
+|---|---|---|
+| `readRegistry()` (`lib/registry-files.js`) | home page claim map, `/stats`, banner and card serials | last deploy |
+| `claimedNames()` (`lib/similar-names.js`) | claim page suggestions | last deploy |
+| `countOwnedNames()` (`lib/pr.js`), via `scripts/validate-pr.mjs` | one-name check on pull requests | base branch tip (the validate job checks it out) |
+
+A dynamically rendered page that reads `domains/` at run time must list it in
+`outputFileTracingIncludes` in `next.config.mjs`, or the files never reach the
+function and the read comes up empty in production.
+
+"Last deploy" is a real limit: `deploy.yml` ignores pushes that only touch
+`domains/**`, so the deployed copy is refreshed by the daily 04:00 UTC deploy
+or by any code push. That is fine for counts, maps and suggestions. Where a
+same-minute answer matters (whether a name is taken, who owns it), read the
+single record through the API, or use the owners index, which `sync-owners`
+rebuilds after every merge. If a future feature needs a complete *and* fresh
+name list, the Git Trees API (`/git/trees/main:domains`) returns up to about
+100,000 entries in one call and flags truncation.
+
+History: until December 2026 two places listed `domains/` through the
+contents API. The pull-request one-name check (fixed in #547) undercounted
+any account whose earlier name sorted past the cutoff, and the claim page
+suggestions (fixed in #552) never suggested those names. The web claim flow
+was never affected, since it counts from the owners index. A replay of the
+full `domains/` history found no contributor had ever held two names at
+once, so the gap was never used.
+
 ## Why `CARD_TOKEN` is separate from `REGISTRY_TOKEN`
 
 `REGISTRY_TOKEN` has `contents:write` on this repo and is what `/api/claim`
@@ -130,6 +171,22 @@ renders (`app/sites/[name]/page.jsx` and, indirectly, every
 `<name>.runs-on.dev` request). It falls back to `REGISTRY_TOKEN` if unset,
 but setting it means the two workloads draw from different rate-limit
 budgets, so enumerating hostnames can't starve the claim flow.
+
+## Search engine indexing for runs-on.dev itself
+
+`public/` serves two IndexNow key files at the site root. Each key
+authorises URL pushes that name it in `keyLocation`, and keeping both is
+harmless:
+
+- `76bf0a05ac9af75b9a30530deb0f4944.txt` (#352), the original key, served so
+  Bing accepts URL pushes that name it.
+- `f4bc57ce102c4a3ad71ff6f04652c897.txt` (#550), for the AEO Toolkit's daily
+  auto-submit (project "Runs On"). Without it, the toolkit ran every day and
+  submitted nothing, because IndexNow rejects a push whose key file 404s.
+
+A key file must contain exactly its own key, with nothing else. Renaming or
+deleting either one silently stops the submissions that use it, so check the
+AEO Toolkit indexing page before removing one.
 
 ## Static site hosting: deploy tokens and the Blob store
 
