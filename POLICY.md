@@ -42,6 +42,8 @@ name, so it can't be used to take any other name. Current entries:
   an open-source desktop workbench for running coding agents in parallel.
 - `gdg` (@zordhalo): [Bean Bash](https://github.com/GDG-on-Campus-Seneca-Polytechnic/info/tree/main/sessions/2026-fall/2026-09-23-info-session/bean-bash),
   the audience trivia game for GDG on Campus @ Seneca Polytechnic's events.
+- `overlap` (@zordhalo): [Overlap](https://github.com/zordhalo/overlap),
+  an open-source meeting-time finder for people spread across time zones.
 
 ## Who is responsible
 
