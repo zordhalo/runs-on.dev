@@ -9,12 +9,5 @@
       "76.76.21.21"
     ]
   },
-  "country": "DE",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=student-problem-map.runs-on.dev,b06d1034052db655f437"
-      ]
-    }
-  }
+  "country": "DE"
 }

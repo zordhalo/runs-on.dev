@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "bdb3378b1acbf3af.vercel-dns-017.com"
   },
-  "country": "HK",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=biliroaming-lu0047.runs-on.dev,a991e3bb9f28b233f716"
-      ]
-    }
-  }
+  "country": "HK"
 }
