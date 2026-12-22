@@ -1,0 +1,21 @@
+{
+  "name": "udhaardesk",
+  "owner": {
+    "github": "sourava-coder"
+  },
+  "claimedAt": "2026-11-24T13:33:26.950Z",
+  "records": {
+    "CNAME": "28abf2ba66e896dd.vercel-dns-017.com"
+  },
+  "country": "IN",
+  "subdomains": {
+    "www": {
+      "CNAME": "28abf2ba66e896dd.vercel-dns-017.com"
+    },
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=www.udhaardesk.runs-on.dev,74c2f7439dc42fbc661e"
+      ]
+    }
+  }
+}

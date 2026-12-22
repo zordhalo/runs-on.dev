@@ -1,0 +1,27 @@
+{
+  "name": "jepong-devxyz",
+  "owner": {
+    "github": "JepongDevxyz"
+  },
+  "claimedAt": "2026-12-13T14:53:18.337Z",
+  "records": {
+    "A": [
+      "76.76.21.21"
+    ],
+    "TXT": [
+      "forward-email=https://temp-mail.businessdevgithubjepong.workers.dev/open_api/inbound/forward-email",
+      "v=spf1 a mx include:spf.forwardemail.net ~all"
+    ],
+    "MX": [
+      {
+        "priority": 10,
+        "value": "mx1.forwardemail.net"
+      },
+      {
+        "priority": 20,
+        "value": "mx2.forwardemail.net"
+      }
+    ]
+  },
+  "country": "PH"
+}

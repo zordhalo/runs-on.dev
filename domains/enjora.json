@@ -1,0 +1,16 @@
+{
+  "name": "enjora",
+  "owner": {
+    "github": "ashishbhatt1907-lab"
+  },
+  "claimedAt": "2026-12-14T12:01:25.807Z",
+  "records": {
+    "CNAME": "enjora.vercel.app"
+  },
+  "country": "IN",
+  "subdomains": {
+    "enjora": {
+      "CNAME": "59db1f716ddb19c7.vercel-dns-017.com"
+    }
+  }
+}

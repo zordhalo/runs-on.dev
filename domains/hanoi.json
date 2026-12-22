@@ -1,0 +1,33 @@
+{
+  "name": "hanoi",
+  "owner": {
+    "github": "yu-anka"
+  },
+  "claimedAt": "2026-12-17T12:52:04.830Z",
+  "records": {
+    "CNAME": "5d058298595c601c.vercel-dns-017.com"
+  },
+  "country": "VN",
+  "subdomains": {
+    "_discord": {
+      "TXT": [
+        "dh=1d31880b264a451c484fee45fb3f92c734de9acc"
+      ]
+    },
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=hanoi.runs-on.dev,c266e04f672950a78935"
+      ]
+    }
+  },
+  "profile": {
+    "name": "hanoi",
+    "bio": "There is nothing at all.",
+    "links": [
+      {
+        "label": "????????",
+        "url": "https://yu-anka.vercel.app"
+      }
+    ]
+  }
+}

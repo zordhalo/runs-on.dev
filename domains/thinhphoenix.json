@@ -1,0 +1,20 @@
+{
+  "name": "thinhphoenix",
+  "owner": {
+    "github": "thinhphoenix"
+  },
+  "claimedAt": "2026-12-19T13:10:01.412Z",
+  "records": {
+    "CNAME": "xcbuild-docs.pages.dev"
+  },
+  "country": "VN",
+  "profile": {
+    "name": "thinhphoenix",
+    "bio": "just simple a dev."
+  },
+  "subdomains": {
+    "xcbuild": {
+      "CNAME": "xcbuild-docs.pages.dev"
+    }
+  }
+}

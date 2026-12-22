@@ -1,0 +1,16 @@
+{
+  "name": "nowaradhya",
+  "owner": {
+    "github": "nowaradhya"
+  },
+  "claimedAt": "2026-12-16T13:00:15.637Z",
+  "records": {
+    "CNAME": "dcda656ee2f43217.vercel-dns-017.com"
+  },
+  "country": "IN",
+  "subdomains": {
+    "nowaradhya": {
+      "CNAME": "dcda656ee2f43217.vercel-dns-017.com"
+    }
+  }
+}

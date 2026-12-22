@@ -1,0 +1,18 @@
+{
+  "name": "7indev",
+  "owner": {
+    "github": "SyedHasan-SHAZ"
+  },
+  "claimedAt": "2026-10-31T19:46:34.671Z",
+  "records": {
+    "CNAME": "a1cba6ca7c4801fe.vercel-dns-017.com"
+  },
+  "country": "PK",
+  "subdomains": {
+    "7indev": {
+      "TXT": [
+        "google-site-verification=khE94B87iXR7CJpcaZYobRbsvXsU7fvYWDBnrSg96oA"
+      ]
+    }
+  }
+}

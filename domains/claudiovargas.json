@@ -5,6 +5,10 @@
   },
   "claimedAt": "2026-09-25T22:18:36.682Z",
   "records": {
+    "A": [
+      "162.159.143.30",
+      "172.66.3.26"
+    ],
     "TXT": [
       "zoho-verification=zb79582425.zmverify.zoho.com",
       "v=spf1 include:zohomail.com ~all"
@@ -28,7 +32,27 @@
   "subdomains": {
     "_dmarc": {
       "TXT": [
-        "v=DMARC1; p=none"
+        "v=DMARC1; p=none; rua=mailto:contacto@claudiovargas.runs-on.dev"
+      ]
+    },
+    "zmail._domainkey": {
+      "TXT": [
+        "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQChUUFwhtH3kG6AmwDooz/mSbl6pcUILd/FUJzy/QAYjgfc/xwTmh68iWDlx76u5dDeJab59V8QDeuEY5wJOAkSG3NSSMEmo4ieNcKpv2p9J1bR4WSwaLHMeU/KVu9nB/I/45IVH6ZabDfMCwrIKMA7QlMaZDotESBZLpgLfKK5qwIDAQAB"
+      ]
+    },
+    "_openai-site-verification": {
+      "TXT": [
+        "openai-site-verification=Bi30aMkfWmQ2WrBiMTRtr-cZ3WLCU2ULVM5LVie9J20"
+      ]
+    },
+    "_cf-custom-hostname": {
+      "TXT": [
+        "254406e5-585d-42ef-a6be-a6cfc904ea16"
+      ]
+    },
+    "zmail._domainkey": {
+      "TXT": [
+        "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQChUUFwhtH3kG6AmwDooz/mSbl6pcUILd/FUJzy/QAYjgfc/xwTmh68iWDlx76u5dDeJab59V8QDeuEY5wJOAkSG3NSSMEmo4ieNcKpv2p9J1bR4WSwaLHMeU/KVu9nB/I/45IVH6ZabDfMCwrIKMA7QlMaZDotESBZLpgLfKK5qwIDAQAB"
       ]
     }
   }

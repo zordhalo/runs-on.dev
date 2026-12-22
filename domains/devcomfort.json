@@ -1,0 +1,16 @@
+{
+  "name": "devcomfort",
+  "owner": {
+    "github": "devcomfort"
+  },
+  "claimedAt": "2026-10-29T13:39:04.003Z",
+  "records": {},
+  "country": "KR",
+  "subdomains": {
+    "contabo": {
+      "A": [
+        "109.123.230.159"
+      ]
+    }
+  }
+}

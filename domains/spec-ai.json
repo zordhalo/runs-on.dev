@@ -1,0 +1,40 @@
+{
+  "name": "spec-ai",
+  "owner": {
+    "github": "SpecAI-platform"
+  },
+  "claimedAt": "2026-11-01T13:24:23.070Z",
+  "records": {
+    "CNAME": "92a22abb8bcbf59e.vercel-dns-017.com"
+  },
+  "country": "IN",
+  "subdomains": {
+    "clerk": {
+      "CNAME": "frontend-api.clerk.services"
+    },
+    "accounts": {
+      "CNAME": "accounts.clerk.services"
+    },
+    "clkmail": {
+      "CNAME": "mail.0shmonk0ozft.clerk.services"
+    },
+    "clk._domainkey": {
+      "CNAME": "dkim1.0shmonk0ozft.clerk.services"
+    },
+    "clk2._domainkey": {
+      "CNAME": "dkim2.0shmonk0ozft.clerk.services"
+    },
+    "ingestion": {
+      "CNAME": "ingestion-rusy.onrender.com"
+    },
+    "auth": {
+      "CNAME": "auth-service-co98.onrender.com"
+    },
+    "core": {
+      "CNAME": "core-service-cvjk.onrender.com"
+    },
+    "status": {
+      "CNAME": "statuspage.betteruptime.com"
+    }
+  }
+}

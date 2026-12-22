@@ -1,0 +1,21 @@
+{
+  "name": "syncing-spark",
+  "owner": {
+    "github": "syncingspark-dev"
+  },
+  "claimedAt": "2026-10-27T13:23:45.954Z",
+  "records": {
+    "CNAME": "542354378d4a457b.vercel-dns-017.com"
+  },
+  "country": "IN",
+  "subdomains": {
+    "zero-to-ship": {
+      "CNAME": "542354378d4a457b.vercel-dns-017.com"
+    },
+    "_vercel.zero-to-ship": {
+      "TXT": [
+        "vc-domain-verify=zero-to-ship.syncing-spark.runs-on.dev,34302ed3533d5ec1339f"
+      ]
+    }
+  }
+}

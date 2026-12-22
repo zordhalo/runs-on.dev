@@ -1,0 +1,29 @@
+{
+  "name": "oxi",
+  "owner": {
+    "github": "itzfallenme-bit"
+  },
+  "claimedAt": "2026-12-03T08:32:10.991Z",
+  "records": {
+    "CNAME": "ae98f1158b975e61.vercel-dns-017.com"
+  },
+  "country": "IN",
+  "subdomains": {
+    "resend._domainkey": {
+      "TXT": [
+        "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCtPcX5HAglnGh5vxNE7PVjLcDPJdEHLVtbVvwSKANoxLfUG5z9uRy6SqaY/j2iHgxhInMvbgxEN6/xfS04A+39CZdL9AoCC6x6LE+rycgFDYNIzs1WMh9DJOLdsk1BcKvi5BgvvUQwnMrM1/s09q5K+YtN//8tMP22uST3pgF6FwIDAQAB"
+      ]
+    },
+    "rsend": {
+      "CNAME": "rsend-apne1.forge.rmta.net"
+    },
+    "send": {
+      "CNAME": "send.forge.rmta.net"
+    },
+    "_dmarc": {
+      "TXT": [
+        "v=DMARC1; p=none;"
+      ]
+    }
+  }
+}

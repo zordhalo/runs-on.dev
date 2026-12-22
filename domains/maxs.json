@@ -1,0 +1,25 @@
+{
+  "name": "maxs",
+  "owner": {
+    "github": "MatheusMaxs"
+  },
+  "claimedAt": "2026-10-17T22:53:23.353Z",
+  "records": {},
+  "country": "BR",
+  "profile": {
+    "links": [
+      {
+        "label": "my portifolio",
+        "url": "https://maxs.framer.website/"
+      },
+      {
+        "label": "my github",
+        "url": "https://github.com/MatheusMaxs?"
+      },
+      {
+        "label": "my linkedin",
+        "url": "https://www.linkedin.com/in/matheusmaxs/"
+      }
+    ]
+  }
+}

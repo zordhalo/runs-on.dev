@@ -1,0 +1,23 @@
+{
+  "name": "samo",
+  "owner": {
+    "github": "AmoghPathak25"
+  },
+  "claimedAt": "2026-10-22T18:05:36.798Z",
+  "records": {
+    "CNAME": "custom-domains.chatgpt.site"
+  },
+  "country": "IN",
+  "subdomains": {
+    "_openai-site-verification": {
+      "TXT": [
+        "openai-site-verification=h3S4diuszt_oU59r_VYdUlSibLxN-wttQN1R7GRhcOw"
+      ]
+    },
+    "_cf-custom-hostname": {
+      "TXT": [
+        "8851736f-2196-449a-916c-23b0099fc611"
+      ]
+    }
+  }
+}

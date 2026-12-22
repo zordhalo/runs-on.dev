@@ -1,0 +1,24 @@
+{
+  "name": "aarav",
+  "owner": {
+    "github": "agra-aarav15"
+  },
+  "claimedAt": "2026-10-22T09:31:13.939Z",
+  "records": {
+    "CNAME": "agra-aarav15.github.io"
+  },
+  "country": "IN",
+  "subdomains": {
+    "_github": {
+      "A": [
+        "185.199.108.153",
+        "185.199.109.153",
+        "185.199.110.153",
+        "185.199.111.153"
+      ]
+    },
+    "agra-aarav15": {
+      "CNAME": "agra-aarav15.github.io"
+    }
+  }
+}

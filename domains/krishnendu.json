@@ -1,0 +1,22 @@
+{
+  "name": "krishnendu",
+  "owner": {
+    "github": "QuantumSenpai"
+  },
+  "claimedAt": "2026-12-05T12:21:40.525Z",
+  "records": {
+    "URL": "https://getkisu.vercel.app"
+  },
+  "country": "IN",
+  "profile": {
+    "name": "Krishnendu Adak",
+    "bio": "Developer"
+  },
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=krishnendu.runs-on.dev,da7b6a55b2cd478d97b5"
+      ]
+    }
+  }
+}

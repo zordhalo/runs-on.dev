@@ -1,0 +1,16 @@
+{
+  "name": "itzrishab",
+  "owner": {
+    "github": "itzrishab10"
+  },
+  "claimedAt": "2026-10-22T07:52:28.992Z",
+  "records": {
+    "URL": "https://itzrishab.netlify.app/"
+  },
+  "country": "IN",
+  "subdomains": {
+    "itzrishab": {
+      "CNAME": "itzrishab.netlify.app"
+    }
+  }
+}

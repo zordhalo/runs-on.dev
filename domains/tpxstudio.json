@@ -1,0 +1,16 @@
+{
+  "name": "tpxstudio",
+  "owner": {
+    "github": "tpxlegend"
+  },
+  "claimedAt": "2026-12-11T14:51:56.407Z",
+  "records": {
+    "CNAME": "ab5bb62aca1080ba.vercel-dns-017.com"
+  },
+  "country": "IN",
+  "subdomains": {
+    "weuzxx3eozqz": {
+      "CNAME": "gv-rv5eiwdihecfxi.dv.googlehosted.com"
+    }
+  }
+}

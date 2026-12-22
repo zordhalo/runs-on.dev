@@ -1,0 +1,16 @@
+{
+  "name": "vyzz",
+  "owner": {
+    "github": "vyshnvv"
+  },
+  "claimedAt": "2026-12-18T09:39:00.846Z",
+  "records": {
+    "CNAME": "vyshnvv.github.io"
+  },
+  "country": "IN",
+  "subdomains": {
+    "octo": {
+      "CNAME": "vyshnvv.github.io"
+    }
+  }
+}

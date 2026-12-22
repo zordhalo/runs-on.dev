@@ -1,0 +1,23 @@
+{
+  "name": "anubis",
+  "owner": {
+    "github": "Anubisx7"
+  },
+  "claimedAt": "2026-11-09T11:53:30.819Z",
+  "records": {
+    "A": [
+      "162.210.102.233"
+    ],
+    "TXT": [
+      "v=spf1 include:spf.freehostia.com mx -all",
+      "o=~"
+    ],
+    "MX": [
+      {
+        "priority": 10,
+        "value": "mbox.freehostia.com"
+      }
+    ]
+  },
+  "country": "EG"
+}

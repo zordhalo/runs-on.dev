@@ -271,6 +271,19 @@ test('a name that merely prefixes another cannot borrow its challenge', () => {
   assert.deepEqual(planZoneVerificationRecords([claim]), []);
 });
 
+test('a challenge for a host under the claim mirrors; a lookalike does not (#455)', () => {
+  const claim = { name: 'sai', subdomains: { _vercel: { TXT: [
+    'vc-domain-verify=blog.sai.runs-on.dev,OK',
+    'vc-domain-verify=a.b.sai.runs-on.dev,OK2',
+    'vc-domain-verify=blog.evilsai.runs-on.dev,NO',
+    'vc-domain-verify=sai.runs-on.dev.evil.com,NO',
+  ] } } };
+  assert.deepEqual(planZoneVerificationRecords([claim]).map((r) => r.value), [
+    'vc-domain-verify=blog.sai.runs-on.dev,OK',
+    'vc-domain-verify=a.b.sai.runs-on.dev,OK2',
+  ]);
+});
+
 test('every real _vercel claim still mirrors', () => {
   const claims = ['hussain', 'shovith', 'laurentmaxhuni', 'feel-your-phone'].map((name) => ({
     name,

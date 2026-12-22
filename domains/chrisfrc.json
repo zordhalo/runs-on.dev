@@ -1,0 +1,21 @@
+{
+  "name": "chrisfrc",
+  "owner": {
+    "github": "Chris-Fr-C"
+  },
+  "claimedAt": "2026-10-18T11:30:21.680Z",
+  "records": {
+    "A": [
+      "144.2.126.247"
+    ]
+  },
+  "country": "CH",
+  "subdomains": {
+    "trilium": {
+      "CNAME": "chrisfrc.runs-on.dev"
+    },
+    "siyuan": {
+      "CNAME": "chrisfrc.runs-on.dev"
+    }
+  }
+}

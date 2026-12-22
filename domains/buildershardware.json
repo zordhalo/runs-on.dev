@@ -1,0 +1,18 @@
+{
+  "name": "buildershardware",
+  "owner": {
+    "github": "Fuzzy6381"
+  },
+  "claimedAt": "2026-10-31T07:40:54.259Z",
+  "records": {
+    "CNAME": "fuzzy6381.github.io"
+  },
+  "country": "ZA",
+  "subdomains": {
+    "_github-pages-challenge-fuzzy6381": {
+      "TXT": [
+        "8b5f94c8106cba84466c8efb517566"
+      ]
+    }
+  }
+}

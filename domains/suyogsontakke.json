@@ -1,0 +1,21 @@
+{
+  "name": "suyogsontakke",
+  "owner": {
+    "github": "suyogsontakke"
+  },
+  "claimedAt": "2026-11-29T14:19:37.171Z",
+  "records": {
+    "CNAME": "b952cd7290a43969.vercel-dns-017.com"
+  },
+  "country": "IN",
+  "profile": {
+    "name": "Suyog Sontakke"
+  },
+  "subdomains": {
+    "_dmarc": {
+      "TXT": [
+        "v=DMARC1; p=reject; rua=mailto:suyogop12@gmail.com"
+      ]
+    }
+  }
+}

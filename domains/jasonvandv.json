@@ -1,0 +1,18 @@
+{
+  "name": "jasonvandv",
+  "owner": {
+    "github": "panos140"
+  },
+  "claimedAt": "2026-10-22T17:17:01.440Z",
+  "records": {
+    "CNAME": "panos140.github.io"
+  },
+  "country": "GR",
+  "subdomains": {
+    "_discord": {
+      "TXT": [
+        "dh=e2541346fd4adf88ce5f5519b41e64cc0fd8b636"
+      ]
+    }
+  }
+}

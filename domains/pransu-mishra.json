@@ -1,0 +1,16 @@
+{
+  "name": "pransu-mishra",
+  "owner": {
+    "github": "becoming0pransu-enterprenuer"
+  },
+  "claimedAt": "2026-12-21T14:17:01.677Z",
+  "records": {
+    "CNAME": "3a42f78090690f33.vercel-dns-017.com"
+  },
+  "country": "IN",
+  "subdomains": {
+    "pransu-mishra": {
+      "CNAME": "3a42f78090690f33.vercel-dns-017.com"
+    }
+  }
+}

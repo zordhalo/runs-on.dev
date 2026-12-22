@@ -5,7 +5,9 @@
   },
   "claimedAt": "2026-09-17T08:27:28.539Z",
   "records": {
-    "CNAME": "synapse.serveftp.com"
+    "A": [
+      "196.89.206.18"
+    ]
   },
   "country": "MA",
   "profile": {

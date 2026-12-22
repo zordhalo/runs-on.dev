@@ -5,7 +5,27 @@
   },
   "claimedAt": "2026-09-17T20:36:11.331Z",
   "records": {
-    "URL": "https://roshann.tech"
+    "TXT": [
+      "cbdab25976529988892361f9763e5399"
+    ]
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "api": {
+      "CNAME": "new-drive-y09r.onrender.com"
+    },
+    "subdomain-owner-verification": {
+      "TXT": [
+        "1c4660ddd21ab9b216c6270afa540a2b"
+      ]
+    },
+    "app": {
+      "CNAME": "5bf765758593b4f9.vercel-dns-017.com"
+    },
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=app.storage.runs-on.dev,87e79c84310320dca148"
+      ]
+    }
+  }
 }

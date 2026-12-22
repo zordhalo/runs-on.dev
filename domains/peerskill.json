@@ -1,0 +1,16 @@
+{
+  "name": "peerskill",
+  "owner": {
+    "github": "Arnav811-web"
+  },
+  "claimedAt": "2026-10-23T11:55:18.676Z",
+  "records": {
+    "A": [
+      "185.158.133.1"
+    ],
+    "TXT": [
+      "lovable_verify=52079fad73864bf8832f41f1af8f15e2454377311fedf791bdbdeb02de2384cc"
+    ]
+  },
+  "country": "IN"
+}

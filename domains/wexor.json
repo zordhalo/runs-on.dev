@@ -4,7 +4,14 @@
     "github": "devdunk"
   },
   "claimedAt": "2026-09-11T17:20:02.960Z",
-  "records": {},
+  "records": {
+    "A": [
+      "216.150.16.1"
+    ],
+    "TXT": [
+      "v=spf1 -all"
+    ]
+  },
   "profile": {
     "name": "wexor."
   }

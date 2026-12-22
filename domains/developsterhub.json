@@ -1,0 +1,24 @@
+{
+  "name": "developsterhub",
+  "owner": {
+    "github": "Henil-shah-25"
+  },
+  "claimedAt": "2026-10-26T08:03:09.585Z",
+  "records": {
+    "CNAME": "developster-hub.onrender.com"
+  },
+  "country": "IN",
+  "profile": {
+    "name": "Henil-shah-25"
+  },
+  "subdomains": {
+    "crm": {
+      "CNAME": "a4b4b582e2d653dc.vercel-dns-017.com"
+    },
+    "_vercel.crm": {
+      "TXT": [
+        "vc-domain-verify=crm.developsterhub.runs-on.dev,2b51565b7ddaffa62a73"
+      ]
+    }
+  }
+}

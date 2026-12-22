@@ -1,0 +1,21 @@
+{
+  "name": "vertice-data-api",
+  "owner": {
+    "github": "mito-pro"
+  },
+  "claimedAt": "2026-12-13T22:54:50.605Z",
+  "records": {
+    "CNAME": "vortex-dns.runs-on.dev"
+  },
+  "country": "BR",
+  "subdomains": {
+    "vortex-dns": {
+      "CNAME": "e9f4cf1de55ad5f0.vercel-dns-017.com"
+    },
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=vortex-dns.runs-on.dev,8e875eead0487200d549"
+      ]
+    }
+  }
+}

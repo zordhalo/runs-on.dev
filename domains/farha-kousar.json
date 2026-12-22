@@ -1,0 +1,27 @@
+{
+  "name": "farha-kousar",
+  "owner": {
+    "github": "FarhaKousar1601"
+  },
+  "claimedAt": "2026-10-26T14:24:20.311Z",
+  "records": {
+    "CNAME": "farhakousar1601.github.io"
+  },
+  "country": "IN",
+  "subdomains": {
+    "_github-pages-challenge-farhakousar1601": {
+      "TXT": [
+        "549309667ee6fffbf19e24ff378799"
+      ]
+    }
+  },
+  "profile": {
+    "name": "Farha Kousar",
+    "links": [
+      {
+        "label": "https://farha-kousar.vercel.app/",
+        "url": "https://github.com/FarhaKousar1601"
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "afaqacademy",
+  "owner": {
+    "github": "HlaMohd"
+  },
+  "claimedAt": "2026-11-10T17:56:11.643Z",
+  "records": {},
+  "country": "PS",
+  "subdomains": {
+    "_amelu": {
+      "TXT": [
+        "amelu-verify=7d560090544813675deee423d2e5c61d"
+      ]
+    }
+  }
+}

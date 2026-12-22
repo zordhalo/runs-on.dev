@@ -4,6 +4,21 @@
     "github": "thachvn0296"
   },
   "claimedAt": "2026-10-14T04:42:49.736Z",
-  "records": {},
-  "country": "GB"
+  "records": {
+    "CNAME": "thachvn0296.github.io"
+  },
+  "country": "GB",
+  "subdomains": {
+    "tracker": {
+      "CNAME": "thachvn0296.github.io"
+    },
+    "build": {
+      "CNAME": "oh-build-planner.netlify.app"
+    },
+    "subdomain-owner-verification": {
+      "TXT": [
+        "47e6b9a254df417e5b4e52640cd76c65"
+      ]
+    }
+  }
 }

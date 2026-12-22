@@ -1,0 +1,63 @@
+{
+  "name": "alex",
+  "owner": {
+    "github": "JRalex07"
+  },
+  "claimedAt": "2026-10-18T03:03:19.262Z",
+  "records": {
+    "A": [
+      "185.199.108.153",
+      "185.199.109.153",
+      "185.199.110.153",
+      "185.199.111.153"
+    ],
+    "MX": [
+      {
+        "priority": 60,
+        "value": "receive-apne1.forge.rmta.net"
+      }
+    ]
+  },
+  "country": "IN",
+  "subdomains": {
+    "school": {
+      "CNAME": "alex-prototype.netlify.app"
+    },
+    "sms": {
+      "CNAME": "lav-school-sms-2026.web.app"
+    },
+    "metamantle": {
+      "CNAME": "met-amantle.netlify.app"
+    },
+    "duqwncl76goa": {
+      "CNAME": "gv-7xpzixwwfomftu.dv.googlehosted.com"
+    },
+    "demo": {
+      "CNAME": "jralex07.github.io"
+    },
+    "resend._domainkey": {
+      "TXT": [
+        "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDJyFOuKwOyV6tfunqD5gHuxut0zPf4ig5U5YRw/AC8H4R7hHHN7ratFEXVel/6jmLlqwuQ3hgXH06IcU/4sZ+gwgGOH1j5dB06kpVrz0l6uemsGnMQikSj6nHp7LSWGf5PQsEevpqyVbDXPCXo4nbL4zClli9JO6OuGfbEqCKm9QIDAQAB"
+      ]
+    },
+    "rsend": {
+      "CNAME": "rsend-apne1.forge.rmta.net"
+    },
+    "send": {
+      "CNAME": "send.forge.rmta.net"
+    },
+    "_dmarc": {
+      "TXT": [
+        "v=DMARC1; p=none;"
+      ]
+    },
+    "mail": {
+      "MX": [
+        {
+          "priority": 10,
+          "value": "receive-apne1.forge.rmta.net"
+        }
+      ]
+    }
+  }
+}

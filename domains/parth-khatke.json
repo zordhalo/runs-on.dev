@@ -1,13 +1,20 @@
 {
   "name": "parth-khatke",
-  "owner": { "github": "parthkhatke" },
+  "owner": {
+    "github": "parthkhatke"
+  },
   "claimedAt": "2026-09-20T08:23:42.000Z",
-  "records": {},
+  "records": {
+    "CNAME": "75b249f6aa157a28.vercel-dns-017.com"
+  },
   "profile": {
-  "name": "Parth Khatke",
-  "bio": "Full Stack Developer",
-  "links": [
-    { "label": "GitHub", "url": "https://github.com/parthkhatke" }
-  ]
-}
+    "name": "Parth Khatke",
+    "bio": "Full Stack Developer",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/parthkhatke"
+      }
+    ]
+  }
 }

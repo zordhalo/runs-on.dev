@@ -1,0 +1,27 @@
+{
+  "name": "shaizan",
+  "owner": {
+    "github": "shaizanalam"
+  },
+  "claimedAt": "2026-12-07T16:14:41.177Z",
+  "records": {
+    "CNAME": "7caedc18aedfce00.vercel-dns-017.com"
+  },
+  "country": "IN",
+  "subdomains": {
+    "cs": {
+      "CNAME": "shaizanalam.github.io"
+    },
+    "pixcel": {
+      "CNAME": "c3eb46715d67cdcd.vercel-dns-017.com"
+    },
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=pixcel.shaizan.runs-on.dev,7e04da55ffe9a473ddf0"
+      ]
+    },
+    "glory-la-sartoria": {
+      "CNAME": "0127bb312da95457.vercel-dns-017.com"
+    }
+  }
+}

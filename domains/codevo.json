@@ -1,0 +1,19 @@
+{
+  "name": "codevo",
+  "owner": {
+    "github": "prudhvikakkunuri"
+  },
+  "claimedAt": "2026-11-07T13:35:26.831Z",
+  "records": {},
+  "country": "IN",
+  "profile": {
+    "name": "Prudhvi"
+  },
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=codevo.runs-on.dev,0ea4e016f277ebe3864a"
+      ]
+    }
+  }
+}

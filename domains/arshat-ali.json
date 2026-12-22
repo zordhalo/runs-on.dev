@@ -1,0 +1,18 @@
+{
+  "name": "arshat-ali",
+  "owner": {
+    "github": "arshat-81"
+  },
+  "claimedAt": "2026-10-25T17:37:41.568Z",
+  "records": {
+    "CNAME": "arshat-81.github.io"
+  },
+  "country": "IN",
+  "subdomains": {
+    "_discord": {
+      "TXT": [
+        "dh=247898c69122c901433ab933bdbc28155e67577e"
+      ]
+    }
+  }
+}

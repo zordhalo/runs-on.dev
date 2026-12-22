@@ -1,0 +1,23 @@
+{
+  "name": "idi-mirror-demo",
+  "owner": {
+    "github": "HiteshAgrawal-Dev"
+  },
+  "claimedAt": "2026-10-18T19:12:57.338Z",
+  "records": {
+    "CNAME": "custom-domains.chatgpt.site"
+  },
+  "country": "IN",
+  "subdomains": {
+    "_openai-site-verification": {
+      "TXT": [
+        "openai-site-verification=WftKozzlNgCzh_2R-QKns7oqNYYuuDfrCiO1b5USM7c"
+      ]
+    },
+    "_cf-custom-hostname": {
+      "TXT": [
+        "43aa08d7-b48a-48b2-9872-28ecb4db2300"
+      ]
+    }
+  }
+}

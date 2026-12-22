@@ -1,0 +1,25 @@
+{
+  "name": "grimmdev",
+  "owner": {
+    "github": "grimmdev"
+  },
+  "claimedAt": "2026-11-13T18:39:06.396Z",
+  "records": {
+    "URL": "https://grimmdev.fyi"
+  },
+  "country": "US",
+  "profile": {
+    "name": "Sean Loper",
+    "bio": "Full Stack Software Engineer",
+    "links": [
+      {
+        "label": "Github",
+        "url": "https://github.com/grimmdev"
+      },
+      {
+        "label": "Linkedin",
+        "url": "https://www.linkedin.com/in/seanloper/"
+      }
+    ]
+  }
+}

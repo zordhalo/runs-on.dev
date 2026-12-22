@@ -1,0 +1,18 @@
+{
+  "name": "chemora",
+  "owner": {
+    "github": "Goutamrao18"
+  },
+  "claimedAt": "2026-10-21T08:15:33.770Z",
+  "records": {
+    "CNAME": "5fdf9518dfd727be.vercel-dns-017.com"
+  },
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "google-site-verification=qRVnJLx8RG_UmQg2iSXcCKSD5FZ1riD-arT3kvb9XPw"
+      ]
+    }
+  }
+}

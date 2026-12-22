@@ -1,0 +1,16 @@
+{
+  "name": "monotranscoder",
+  "owner": {
+    "github": "prashantearn8-sys"
+  },
+  "claimedAt": "2026-10-19T16:39:27.145Z",
+  "records": {
+    "CNAME": "monotranscoder.netlify.app"
+  },
+  "country": "IN",
+  "subdomains": {
+    "kx4bxd53jy42": {
+      "CNAME": "gv-4idzlft6r7fb7d.dv.googlehosted.com"
+    }
+  }
+}

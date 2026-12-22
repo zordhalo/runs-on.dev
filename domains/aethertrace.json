@@ -1,0 +1,16 @@
+{
+  "name": "aethertrace",
+  "owner": {
+    "github": "ZLouada"
+  },
+  "claimedAt": "2026-10-22T23:15:25.097Z",
+  "records": {
+    "A": [
+      "76.76.21.21"
+    ],
+    "TXT": [
+      "_vercel"
+    ]
+  },
+  "country": "MA"
+}

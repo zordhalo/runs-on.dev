@@ -1,0 +1,16 @@
+{
+  "name": "pansilu",
+  "owner": {
+    "github": "pansiluchethiya"
+  },
+  "claimedAt": "2026-12-16T09:53:59.338Z",
+  "records": {},
+  "country": "LK",
+  "subdomains": {
+    "bitflix": {
+      "A": [
+        "129.225.83.183"
+      ]
+    }
+  }
+}

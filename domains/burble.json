@@ -1,0 +1,37 @@
+{
+  "name": "burble",
+  "owner": {
+    "github": "muhammad-sadeed"
+  },
+  "claimedAt": "2026-12-21T17:39:36.518Z",
+  "records": {
+    "CNAME": "c7201b3dc0ad8ff5.vercel-dns-017.com"
+  },
+  "subdomains": {
+    "resend._domainkey": {
+      "TXT": [
+        "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC2Wg0rcPZhL3h3+1dd4yC2F/LuUtCYT2EgLObRgX3a+i0sc5M5VZTde4weaeuMgz0UhKd94oWFdLPLmjnxyNldu/OERRP2dFisZ/8/CEMKr9AXY2Ot9pGHsdaGKZQ25thoq1Dw3uZJSO1/Z05KTm6zkD4zQ/zgmBvjLhJAZ4tstwIDAQAB"
+      ]
+    },
+    "rsend": {
+      "CNAME": "rsend-apne1.forge.rmta.net"
+    },
+    "send": {
+      "CNAME": "send.forge.rmta.net"
+    },
+    "_dmarc": {
+      "TXT": [
+        "v=DMARC1; p=quarantine; pct=100;"
+      ]
+    },
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=burble.runs-on.dev,f9b4f63f764164046c24"
+      ]
+    },
+    "burble": {
+      "CNAME": "c7201b3dc0ad8ff5.vercel-dns-017.com"
+    }
+  },
+  "country": "PK"
+}

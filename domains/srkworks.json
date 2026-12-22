@@ -5,14 +5,7 @@
   },
   "claimedAt": "2026-10-15T16:43:51.485Z",
   "records": {
-    "CNAME": "b1da257b56e9b56b.vercel-dns-017.com"
+    "URL": "https://srkworks.dev-sharikhan.workers.dev/"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=srkworks.runs-on.dev,af592337863fd444260b"
-      ]
-    }
-  }
+  "country": "IN"
 }

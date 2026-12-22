@@ -1,0 +1,40 @@
+{
+  "name": "simian",
+  "owner": {
+    "github": "timetorepo"
+  },
+  "claimedAt": "2026-12-20T12:37:47.922Z",
+  "records": {
+    "CNAME": "f919d1cf70392997.vercel-dns-017.com"
+  },
+  "profile": {
+    "name": "dnishh",
+    "bio": "asjd asjdkhasdjhsadhaskdhasd"
+  },
+  "country": "ID",
+  "subdomains": {
+    "simian": {
+      "CNAME": "f919d1cf70392997.vercel-dns-017.com"
+    },
+    "clerk": {
+      "CNAME": "frontend-api.clerk.services"
+    },
+    "accounts": {
+      "CNAME": "accounts.clerk.services"
+    },
+    "clkmail": {
+      "CNAME": "mail.brlttbr0v6s5.clerk.services"
+    },
+    "clk._domainkey": {
+      "CNAME": "dkim1.brlttbr0v6s5.clerk.services"
+    },
+    "clk2._domainkey": {
+      "CNAME": "dkim2.brlttbr0v6s5.clerk.services"
+    },
+    "_dmarc": {
+      "TXT": [
+        "v=DMARC1; p=none;"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "hackdevelopwithai",
+  "owner": {
+    "github": "rikkigound7-maker"
+  },
+  "claimedAt": "2026-11-15T14:35:51.651Z",
+  "records": {
+    "CNAME": "a953ba6e9558f223.vercel-dns-017.com"
+  },
+  "profile": {
+    "name": "Hack & Develop with Ai",
+    "bio": "AI"
+  },
+  "country": "IN",
+  "subdomains": {
+    "api": {
+      "A": [
+        "48.102.170.209"
+      ]
+    }
+  }
+}

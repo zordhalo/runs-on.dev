@@ -1,0 +1,20 @@
+{
+  "name": "hack",
+  "owner": {
+    "github": "moroccanalien"
+  },
+  "claimedAt": "2026-11-26T19:17:19.516Z",
+  "records": {
+    "TXT": [
+      "_github-pages-challenge-moroccanalien.hack aca9db8445917ee15d44fe7e31f18b"
+    ]
+  },
+  "country": "MA",
+  "subdomains": {
+    "_github-pages-challenge-moroccanalien": {
+      "TXT": [
+        "aca9db8445917ee15d44fe7e31f18b"
+      ]
+    }
+  }
+}

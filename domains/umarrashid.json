@@ -1,0 +1,27 @@
+{
+  "name": "umarrashid",
+  "owner": {
+    "github": "umarrrashid"
+  },
+  "claimedAt": "2026-12-05T16:25:30.469Z",
+  "records": {
+    "CNAME": "1d13f449c87d922a.vercel-dns-017.com"
+  },
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=umarrrashid.runs-on.dev,246118afd5083c2b4a48"
+      ]
+    }
+  },
+  "profile": {
+    "name": "portfolio",
+    "links": [
+      {
+        "label": "portfolio",
+        "url": "https://github.com/umarrrashid/portfolio"
+      }
+    ]
+  }
+}

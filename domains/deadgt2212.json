@@ -1,0 +1,37 @@
+{
+  "name": "deadgt2212",
+  "owner": {
+    "github": "deadlykk2010"
+  },
+  "claimedAt": "2026-12-12T06:03:54.896Z",
+  "records": {
+    "A": [
+      "185.199.108.153",
+      "185.199.109.153",
+      "185.199.110.153",
+      "185.199.111.153"
+    ],
+    "TXT": [
+      "zoho-verification=zb75401601.zmverify.zoho.in",
+      "v=spf1 include:zoho.in ~all"
+    ],
+    "MX": [
+      {
+        "priority": 10,
+        "value": "inbound-smtp.us-east-1.amazonaws.com"
+      }
+    ]
+  },
+  "country": "IN",
+  "subdomains": {
+    "fi1._domainkey": {
+      "CNAME": "fi1.6dbja472gupl.dkim.flatinbox.net"
+    },
+    "fi2._domainkey": {
+      "CNAME": "fi2.6dbja472gupl.dkim.flatinbox.net"
+    },
+    "bounce": {
+      "CNAME": "mail-from.flatinbox.net"
+    }
+  }
+}

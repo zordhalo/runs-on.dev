@@ -1,0 +1,19 @@
+{
+  "name": "shivanshu",
+  "owner": {
+    "github": "shivanshuagrwl"
+  },
+  "claimedAt": "2026-12-11T20:34:43.861Z",
+  "records": {
+    "CNAME": "19ac1476c0cf102f.vercel-dns-017.com"
+  },
+  "country": "IN",
+  "subdomains": {
+    "shivanshu": {
+      "CNAME": "19ac1476c0cf102f.vercel-dns-017.com"
+    },
+    "z4ckvaf6xu2w": {
+      "CNAME": "gv-yemxydgfv27kiq.dv.googlehosted.com"
+    }
+  }
+}

@@ -5,12 +5,12 @@
   },
   "claimedAt": "2026-09-06T13:50:35.638Z",
   "records": {
-    "CNAME": "55f79915724ce695.vercel-dns-017.com"
+    "URL": "https://rehaan-ahmad.vercel.app"
   },
   "subdomains": {
     "_vercel": {
       "TXT": [
-        "vc-domain-verify=rehaan-ahmad.runs-on.dev,f8fd4dd8fed965602f8"
+        "vc-domain-verify=rehaan-ahmad.runs-on.dev,f8fd48dd8fed965602f8"
       ]
     }
   }

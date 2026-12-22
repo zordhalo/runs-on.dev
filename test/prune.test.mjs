@@ -109,3 +109,12 @@ test('a claim holding two challenge values frees both', () => {
   assert.equal(plan.freed, 2);
   assert.equal('subdomains' in plan.prune[0].next, false);
 });
+
+test('a child host challenge is never pruned on the parent name probe (#455)', () => {
+  const claim = { name: 'sai', subdomains: { _vercel: { TXT: [
+    'vc-domain-verify=sai.runs-on.dev,own',
+    'vc-domain-verify=blog.sai.runs-on.dev,child',
+  ] } } };
+  assert.deepEqual(zoneChallengeValues(claim), ['vc-domain-verify=sai.runs-on.dev,own']);
+  assert.deepEqual(withoutZoneChallenge(claim).subdomains._vercel.TXT, ['vc-domain-verify=blog.sai.runs-on.dev,child']);
+});

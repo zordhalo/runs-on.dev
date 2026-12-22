@@ -1,0 +1,23 @@
+{
+  "name": "brexit-demo",
+  "owner": {
+    "github": "kotrov-96-create"
+  },
+  "claimedAt": "2026-11-08T17:07:34.736Z",
+  "records": {
+    "CNAME": "kotrov-96-create.github.io"
+  },
+  "country": "NL",
+  "subdomains": {
+    "_openai-site-verification": {
+      "TXT": [
+        "openai-site-verification=CmgxM1ETX91GpQwW6OidW22BVS8OSDEHHngIFsMDzBY"
+      ]
+    },
+    "_cf-custom-hostname": {
+      "TXT": [
+        "a42eb3a3-fa7f-4b89-a635-566a7d8120de"
+      ]
+    }
+  }
+}

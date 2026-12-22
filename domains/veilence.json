@@ -1,0 +1,16 @@
+{
+  "name": "veilence",
+  "owner": {
+    "github": "Fasses"
+  },
+  "claimedAt": "2026-12-21T21:10:45.290Z",
+  "records": {},
+  "country": "DE",
+  "subdomains": {
+    "_discord": {
+      "TXT": [
+        "dh=8e9b9c2e0ba637c124b84f85c47ca9bd969db365"
+      ]
+    }
+  }
+}

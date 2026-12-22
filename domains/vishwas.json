@@ -1,0 +1,18 @@
+{
+  "name": "vishwas",
+  "owner": {
+    "github": "codingrituals"
+  },
+  "claimedAt": "2026-10-18T12:50:02.123Z",
+  "records": {
+    "CNAME": "jazzy-sunshine-256b3d.netlify.app"
+  },
+  "country": "IN",
+  "subdomains": {
+    "subdomain-owner-verification": {
+      "TXT": [
+        "a6a4f2408ec300e953331a58cffd6c50"
+      ]
+    }
+  }
+}

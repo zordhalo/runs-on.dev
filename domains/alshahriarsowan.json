@@ -1,0 +1,18 @@
+{
+  "name": "alshahriarsowan",
+  "owner": {
+    "github": "Alshahriar-07"
+  },
+  "claimedAt": "2026-12-05T10:00:01.994Z",
+  "records": {
+    "CNAME": "e22f623942dbb421.vercel-dns-017.com"
+  },
+  "country": "BD",
+  "subdomains": {
+    "vc-domain-verify": {
+      "TXT": [
+        "vc-domain-verify=alshahriarsowan.runs-on.dev,021fb093cd12751608eb"
+      ]
+    }
+  }
+}

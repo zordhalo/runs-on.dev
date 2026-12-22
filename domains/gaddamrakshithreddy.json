@@ -1,0 +1,21 @@
+{
+  "name": "gaddamrakshithreddy",
+  "owner": {
+    "github": "Rakshith-Reddy-G"
+  },
+  "claimedAt": "2026-12-13T11:45:32.311Z",
+  "records": {
+    "CNAME": "c8b6ce0aa9f1b2ae.vercel-dns-017.com"
+  },
+  "country": "IN",
+  "subdomains": {
+    "portfolio": {
+      "CNAME": "c8b6ce0aa9f1b2ae.vercel-dns-017.com"
+    },
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=portfolio.gaddamrakshithreddy.runs-on.dev,eeb2fed144b1e5015c38"
+      ]
+    }
+  }
+}

@@ -5,7 +5,14 @@
   },
   "claimedAt": "2026-10-02T17:37:25.387Z",
   "records": {
-    "CNAME": "28492aa5d629c17c.vercel-dns-017.com"
+    "CNAME": "cname.vercel-dns.com"
   },
-  "country": "AT"
+  "country": "AT",
+  "subdomains": {
+    "_freebuff": {
+      "TXT": [
+        "freebuff-verify=c738eb74968e7f50922516c2ec6c4ab0d81fcd80caa1d11d"
+      ]
+    }
+  }
 }

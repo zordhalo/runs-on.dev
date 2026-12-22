@@ -1,0 +1,21 @@
+{
+  "name": "zonjik",
+  "owner": {
+    "github": "lkot333"
+  },
+  "claimedAt": "2026-10-18T14:21:34.090Z",
+  "records": {
+    "A": [
+      "185.27.134.223"
+    ]
+  },
+  "country": "FR",
+  "subdomains": {
+    "5e3256b0747cbd07399c60a733031e18": {
+      "CNAME": "ns1.byet.org"
+    },
+    "www": {
+      "CNAME": "zonjik-runs-on.dev"
+    }
+  }
+}

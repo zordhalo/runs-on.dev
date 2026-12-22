@@ -1,0 +1,16 @@
+{
+  "name": "aniverse",
+  "owner": {
+    "github": "thedevguyfr"
+  },
+  "claimedAt": "2026-11-15T06:49:44.742Z",
+  "records": {
+    "CNAME": "aniverse-5wg1.onrender.com"
+  },
+  "country": "US",
+  "subdomains": {
+    "aniverse": {
+      "CNAME": "aniverse-5wg1.onrender.com"
+    }
+  }
+}

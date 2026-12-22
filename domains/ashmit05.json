@@ -4,6 +4,8 @@
     "github": "ashmitg05"
   },
   "claimedAt": "2026-09-23T08:48:28.598Z",
-  "records": {},
+  "records": {
+    "CNAME": "c0bbe2f2cb681220.vercel-dns-017.com"
+  },
   "country": "IN"
 }

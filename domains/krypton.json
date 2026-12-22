@@ -4,9 +4,21 @@
     "github": "KrishNayak421"
   },
   "claimedAt": "2026-09-17T10:20:44.459Z",
-  "records": {},
+  "records": {
+    "CNAME": "7d82b42c3031ff86.vercel-dns-017.com"
+  },
   "country": "IN",
   "profile": {
     "name": "KrishNayak421"
+  },
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=cubelab.krypton.runs-on.dev,883d2c820bfdd029cd6f"
+      ]
+    },
+    "cubelab": {
+      "CNAME": "7d82b42c3031ff86.vercel-dns-017.com"
+    }
   }
 }

@@ -1,0 +1,21 @@
+{
+  "name": "lazeybits",
+  "owner": {
+    "github": "sahil3028"
+  },
+  "claimedAt": "2026-12-20T21:12:25.098Z",
+  "records": {},
+  "country": "IN",
+  "subdomains": {
+    "margin": {
+      "A": [
+        "150.230.143.101"
+      ]
+    },
+    "s3margin": {
+      "A": [
+        "150.230.143.101"
+      ]
+    }
+  }
+}

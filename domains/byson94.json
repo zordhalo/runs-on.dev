@@ -1,0 +1,16 @@
+{
+  "name": "byson94",
+  "owner": {
+    "github": "byson94"
+  },
+  "claimedAt": "2026-11-25T15:27:23.285Z",
+  "records": {
+    "URL": "https://byson94.github.io"
+  },
+  "country": "IN",
+  "subdomains": {
+    "ink": {
+      "CNAME": "byson94.github.io"
+    }
+  }
+}

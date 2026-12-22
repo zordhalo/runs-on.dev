@@ -5,7 +5,20 @@
   },
   "claimedAt": "2026-10-04T01:00:51.782Z",
   "records": {
-    "CNAME": "8ca78651b2914ad0.vercel-dns-017.com"
+    "CNAME": "8847631cd3ce6a81.vercel-dns-017.com"
   },
-  "country": "EG"
+  "country": "EG",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=test.7amo.runs-on.dev,e0364da9f2da366652d1"
+      ]
+    },
+    "brand": {
+      "CNAME": "33d2700adc346d60.vercel-dns-017.com"
+    },
+    "test": {
+      "CNAME": "810b6951436b3c27.vercel-dns-017.com"
+    }
+  }
 }

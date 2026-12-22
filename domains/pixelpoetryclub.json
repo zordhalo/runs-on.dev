@@ -1,0 +1,34 @@
+{
+  "name": "pixelpoetryclub",
+  "owner": {
+    "github": "pixelpoetryclub"
+  },
+  "claimedAt": "2026-12-03T15:43:23.184Z",
+  "records": {
+    "CNAME": "catalystappsail.cs.zohohost.in"
+  },
+  "country": "IN",
+  "subdomains": {
+    "7d756305571ad75409fd35d85d64c60b": {
+      "CNAME": "catalystappsail.cs.zohohost.in"
+    },
+    "oci1._domainkey": {
+      "CNAME": "oci1.pixelpoetryclub.runs-on.dev.dkim.hyd1.oracleemaildelivery.com"
+    },
+    "mail": {
+      "MX": [
+        {
+          "priority": 10,
+          "value": "mx1.forwardemail.net"
+        },
+        {
+          "priority": 10,
+          "value": "mx2.forwardemail.net"
+        }
+      ],
+      "TXT": [
+        "forward-email=QXRMUFpBSW5RYUk4ZURWTU5VVDBka2MxaHZvRzFVRHFBQW9tb2Fjd0kxb1VhUkh5V1NIN3JNQ3pjUVI5Q2Jfc1JfUUpWd0Nr"
+      ]
+    }
+  }
+}

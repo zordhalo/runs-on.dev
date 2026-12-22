@@ -4,13 +4,38 @@
     "github": "Deizuu"
   },
   "claimedAt": "2026-09-30T20:07:28.729Z",
-  "records": {
-    "URL": "https://msg.lleyn-coho.ts.net"
-  },
+  "records": {},
   "country": "FR",
   "subdomains": {
-    "msg": {
-      "CNAME": "msg.lleyn-coho.ts.net"
+    "em1326137": {
+      "CNAME": "return.smtp2go.net"
+    },
+    "s1326137._domainkey": {
+      "CNAME": "dkim.smtp2go.net"
+    },
+    "link": {
+      "CNAME": "track.smtp2go.net"
+    },
+    "validation": {
+      "CNAME": "eu1.netbird.services"
+    },
+    "ente": {
+      "CNAME": "eu1.netbird.services"
+    },
+    "ente-api": {
+      "CNAME": "eu1.netbird.services"
+    },
+    "auth": {
+      "CNAME": "eu1.netbird.services"
+    },
+    "ente-minio": {
+      "CNAME": "eu1.netbird.services"
+    },
+    "ente-accounts": {
+      "CNAME": "eu1.netbird.services"
+    },
+    "ente-albums": {
+      "CNAME": "eu1.netbird.services"
     }
   }
 }
