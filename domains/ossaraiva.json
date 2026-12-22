@@ -22,6 +22,11 @@
     },
     "tools": {
       "CNAME": "ossaraiva.runs-on.dev"
+    },
+    "pass": {
+      "TXT": [
+        "ossaraiva.runs-on.dev"
+      ]
     }
   }
 }
