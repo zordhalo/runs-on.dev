@@ -6,7 +6,8 @@
   "claimedAt": "2026-09-17T20:36:11.331Z",
   "records": {
     "TXT": [
-      "cbdab25976529988892361f9763e5399"
+      "_vercel",
+      "vc-domain-verify=storage.runs-on.dev,bf33e897ae479df51da9"
     ]
   },
   "country": "IN",
