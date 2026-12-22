@@ -7,5 +7,12 @@
   "records": {
     "URL": "https://portfolio-xi-eight-zjp6q3hwwn.vercel.app"
   },
-  "country": "RO"
+  "country": "RO",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=ins3mnia.runs-on.dev,d88288efe45e9b8df4a4"
+      ]
+    }
+  }
 }
