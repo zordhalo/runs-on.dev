@@ -4,6 +4,8 @@
     "github": "hassan-ahmed0316"
   },
   "claimedAt": "2026-12-20T12:31:17.001Z",
-  "records": {},
+  "records": {
+    "CNAME": "meridian-web-3x6.pages.dev"
+  },
   "country": "PK"
 }
