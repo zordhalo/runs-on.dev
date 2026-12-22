@@ -4,7 +4,9 @@
     "github": "rajnimisra0642-netizen"
   },
   "claimedAt": "2026-12-21T12:30:45.578Z",
-  "records": {},
+  "records": {
+    "CNAME": "custom-domains.chatgpt.site"
+  },
   "country": "IN",
   "subdomains": {
     "api": {
