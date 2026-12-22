@@ -4,6 +4,8 @@
     "github": "Prayas-Dev"
   },
   "claimedAt": "2026-12-22T04:42:52.041Z",
-  "records": {},
+  "records": {
+    "CNAME": "4a30b62d7f61caf0.vercel-dns-017.com"
+  },
   "country": "IN"
 }
