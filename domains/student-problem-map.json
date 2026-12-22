@@ -5,5 +5,12 @@
   },
   "claimedAt": "2026-12-22T04:54:03.518Z",
   "records": {},
-  "country": "DE"
+  "country": "DE",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=student-problem-map.runs-on.dev,b06d1034052db655f437"
+      ]
+    }
+  }
 }
