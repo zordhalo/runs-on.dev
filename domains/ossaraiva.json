@@ -25,6 +25,11 @@
     },
     "pass": {
       "CNAME": "ossaraiva.runs-on.dev"
+    },
+    "_acme-challenge": {
+      "TXT": [
+        "Ma6mRcfBg03__X6uAgnys9dmtk0itzZ3qB2rvTLA3jY"
+      ]
     }
   }
 }
