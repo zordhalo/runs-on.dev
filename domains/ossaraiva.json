@@ -24,9 +24,7 @@
       "CNAME": "ossaraiva.runs-on.dev"
     },
     "pass": {
-      "TXT": [
-        "ossaraiva.runs-on.dev"
-      ]
+      "CNAME": "ossaraiva.runs-on.dev"
     }
   }
 }
