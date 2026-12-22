@@ -4,7 +4,11 @@
     "github": "REDIUSs"
   },
   "claimedAt": "2026-12-22T04:54:03.518Z",
-  "records": {},
+  "records": {
+    "A": [
+      "76.76.21.21"
+    ]
+  },
   "country": "DE",
   "subdomains": {
     "_vercel": {
