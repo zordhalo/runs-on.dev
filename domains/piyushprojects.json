@@ -25,6 +25,9 @@
     },
     "home": {
       "CNAME": "piyushprojects.pages.dev"
+    },
+    "newyear": {
+      "CNAME": "d7690c2a04357ef7.vercel-dns-017.com"
     }
   }
 }
