@@ -4,7 +4,9 @@
     "github": "Smrutiranjan-Patra"
   },
   "claimedAt": "2026-12-23T17:53:04.093Z",
-  "records": {},
+  "records": {
+    "CNAME": "portfolio-smrutiranjan.netlify.app"
+  },
   "country": "IN",
   "subdomains": {
     "netlify": {
