@@ -18,6 +18,11 @@
       "TXT": [
         "rsend-apne1.forge.rmta.net"
       ]
+    },
+    "send": {
+      "TXT": [
+        "send.forge.rmta.net"
+      ]
     }
   }
 }
