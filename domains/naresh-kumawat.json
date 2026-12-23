@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "c2823cc15c5b9b5c.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=naresh-kumawat.runs-on.dev,e6a7c33c57c6ff0256eb"
+      ]
+    }
+  }
 }
