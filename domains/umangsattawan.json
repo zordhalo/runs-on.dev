@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "8d92e5ce79fb6b18.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=umangsattawan.runs-on.dev,11bec8b8cb2c7d74164e"
+      ]
+    }
+  }
 }
