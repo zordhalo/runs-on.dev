@@ -4,6 +4,10 @@
     "github": "Wirmaple73"
   },
   "claimedAt": "2026-12-23T15:21:48.929Z",
-  "records": {},
+  "records": {
+    "A": [
+      "213.176.126.220"
+    ]
+  },
   "country": "IR"
 }
