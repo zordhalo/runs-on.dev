@@ -28,6 +28,11 @@
     },
     "newyear": {
       "CNAME": "d7690c2a04357ef7.vercel-dns-017.com"
+    },
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=newyear.piyushprojects.runs-on.dev,a00a650d5de91b62b192"
+      ]
     }
   }
 }
