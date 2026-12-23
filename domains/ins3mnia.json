@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "265e8de494dd2a74.vercel-dns-016.com"
   },
-  "country": "RO",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=ins3mnia.runs-on.dev,d88288efe45e9b8df4a4"
-      ]
-    }
-  }
+  "country": "RO"
 }
