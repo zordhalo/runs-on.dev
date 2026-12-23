@@ -13,6 +13,11 @@
       "TXT": [
         "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCqvosCPmMdq5mjCYExUuXG1r12h3/ak8FjgrnaQrnWdV7noZGQPeIhOI3p3Zc87vlK3Bo/+/nLZfLgzzX80HtqnzFpT9GPXRA5QBsteDbaGF2GCIzQmVFcMGVWGyRaOdGsy84VAStD98O5h54osoebo65HfI3wOng9jwRgSpitVwIDAQAB"
       ]
+    },
+    "rsend": {
+      "TXT": [
+        "rsend-apne1.forge.rmta.net"
+      ]
     }
   }
 }
