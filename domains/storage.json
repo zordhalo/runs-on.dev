@@ -28,7 +28,7 @@
     },
     "_vercel": {
       "TXT": [
-        "vc-domain-verify=app.storage.runs-on.dev,87e79c84310320dca148"
+        "vc-domain-verify=storage.runs-on.dev,bf33e897ae479df51da9"
       ]
     }
   }
