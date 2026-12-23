@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "vvikas.netlify.app"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "subdomain-owner-verification": {
+      "TXT": [
+        "b812b92d931a293c9791a3a3abca496b"
+      ]
+    }
+  }
 }
