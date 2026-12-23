@@ -28,6 +28,9 @@
     },
     "deskpilot": {
       "CNAME": "deskpilot-d52.pages.dev"
+    },
+    "illiquidbonds": {
+      "CNAME": "illiquid-bonds.pages.dev"
     }
   }
 }
