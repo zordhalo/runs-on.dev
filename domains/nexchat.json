@@ -23,6 +23,11 @@
       "TXT": [
         "send.forge.rmta.net"
       ]
+    },
+    "_dmarc": {
+      "TXT": [
+        "v=DMARC1; p=none;"
+      ]
     }
   }
 }
