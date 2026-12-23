@@ -4,6 +4,10 @@
     "github": "ayushrajjj"
   },
   "claimedAt": "2026-12-23T15:31:32.539Z",
-  "records": {},
+  "records": {
+    "TXT": [
+      "vc-domain-verify=runs-on.dev,9346a57a04bef2f2ddb6"
+    ]
+  },
   "country": "IN"
 }
