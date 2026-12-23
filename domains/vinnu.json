@@ -4,6 +4,8 @@
     "github": "vinnu1224"
   },
   "claimedAt": "2026-12-23T07:18:09.498Z",
-  "records": {},
+  "records": {
+    "CNAME": "vinnu.runs-on.devcom"
+  },
   "country": "IN"
 }
