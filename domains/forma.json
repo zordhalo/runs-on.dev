@@ -4,6 +4,8 @@
     "github": "rocktheskid"
   },
   "claimedAt": "2026-12-22T10:20:39.854Z",
-  "records": {},
+  "records": {
+    "CNAME": "forma-domain-gateway.pages.dev"
+  },
   "country": "PK"
 }
