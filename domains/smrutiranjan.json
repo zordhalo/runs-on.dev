@@ -5,5 +5,13 @@
   },
   "claimedAt": "2026-12-23T17:53:04.093Z",
   "records": {},
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "netlify": {
+      "TXT": [
+        "Host subdomain-owner-verification",
+        "value 32a4939848030727d1b3d571104169e9"
+      ]
+    }
+  }
 }
