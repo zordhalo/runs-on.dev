@@ -5,9 +5,7 @@
   },
   "claimedAt": "2026-12-23T15:31:32.539Z",
   "records": {
-    "TXT": [
-      "vc-domain-verify=ayushraj.runs-on.dev,da446bbcbe3d50bd831b"
-    ]
+    "CNAME": "afc19653675aae15.vercel-dns-017.com"
   },
   "country": "IN",
   "subdomains": {
