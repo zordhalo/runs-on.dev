@@ -4,6 +4,8 @@
     "github": "whoss4hill"
   },
   "claimedAt": "2026-12-23T10:27:59.312Z",
-  "records": {},
+  "records": {
+    "CNAME": "play-and-earn.pages.dev"
+  },
   "country": "IN"
 }
