@@ -4,6 +4,8 @@
     "github": "UmangSattawan"
   },
   "claimedAt": "2026-12-23T11:16:10.469Z",
-  "records": {},
+  "records": {
+    "CNAME": "8d92e5ce79fb6b18.vercel-dns-017.com"
+  },
   "country": "IN"
 }
