@@ -26,6 +26,18 @@
     },
     "burble": {
       "CNAME": "c7201b3dc0ad8ff5.vercel-dns-017.com"
+    },
+    "mail": {
+      "MX": [
+        {
+          "priority": 10,
+          "value": "mx1.improvmx.com"
+        },
+        {
+          "priority": 20,
+          "value": "mx2.improvmx.com"
+        }
+      ]
     }
   },
   "country": "PK"
