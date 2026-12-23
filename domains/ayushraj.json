@@ -9,5 +9,12 @@
       "vc-domain-verify=ayushraj.runs-on.dev,da446bbcbe3d50bd831b"
     ]
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=ayushraj.runs-on.dev,da446bbcbe3d50bd831b"
+      ]
+    }
+  }
 }
