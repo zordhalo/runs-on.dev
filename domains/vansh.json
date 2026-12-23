@@ -25,6 +25,9 @@
     },
     "bargesense": {
       "CNAME": "bargesense.pages.dev"
+    },
+    "deskpilot": {
+      "CNAME": "deskpilot-df2.pages.dev"
     }
   }
 }
