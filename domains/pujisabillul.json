@@ -6,7 +6,18 @@
   "claimedAt": "2026-12-24T14:12:27.943Z",
   "records": {
     "TXT": [
-      "brevo-code:d1dcbd77b5ab296099941746477098fe"
+      "brevo-code:d1dcbd77b5ab296099941746477098fe",
+      "v=spf1 include:spf.improvmx.com ~all"
+    ],
+    "MX": [
+      {
+        "priority": 10,
+        "value": "mx1.improvmx.com"
+      },
+      {
+        "priority": 20,
+        "value": "mx2.improvmx.com"
+      }
     ]
   },
   "country": "ID",
