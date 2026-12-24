@@ -4,6 +4,27 @@
     "github": "mitaliudani"
   },
   "claimedAt": "2026-12-24T17:02:34.745Z",
-  "records": {},
+  "records": {
+    "A": [
+      "185.199.108.153",
+      "185.199.109.153",
+      "185.199.110.153",
+      "185.199.111.153"
+    ],
+    "MX": [
+      {
+        "priority": 0,
+        "value": "mx1.forwardemail.net"
+      },
+      {
+        "priority": 0,
+        "value": "mx2.forwardemail.net"
+      }
+    ],
+    "TXT": [
+      "forward-email=QWtPSjJzdVg2bFNHWlVUQ1lSV2l5OGhHZ1RYRHFQVjVyLV9WUHBPMmpXUVlBdnlBVjNESlpMSXFrdVR3VWVlUVVGaFp2TjRHYzdWX3lNeXFsUQ==",
+      "v=spf1 a include:spf.forwardemail.net -all"
+    ]
+  },
   "country": "IN"
 }
