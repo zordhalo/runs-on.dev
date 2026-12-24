@@ -4,6 +4,8 @@
     "github": "ivyxynn"
   },
   "claimedAt": "2026-12-24T17:59:00.310Z",
-  "records": {},
+  "records": {
+    "CNAME": "ivyxynn.github.io"
+  },
   "country": "ID"
 }
