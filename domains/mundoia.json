@@ -4,6 +4,8 @@
     "github": "coachmaximo"
   },
   "claimedAt": "2026-12-24T15:57:20.633Z",
-  "records": {},
+  "records": {
+    "CNAME": "coachmaximo.github.io"
+  },
   "country": "BR"
 }
