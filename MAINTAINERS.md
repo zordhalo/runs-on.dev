@@ -12,8 +12,9 @@ This page says who can do what, how to take on more, and how to step back.
 
 Each level is earned by doing the one below it well.
 
-1. **Triager.** Labels issues, answers `dns-stuck` issues, nudges contributors
-   on stalled PRs and closes duplicates. GitHub role: Triage.
+1. **Triager.** Answers `dns-stuck` issues, reviews open PRs in comments,
+   nudges contributors on stalled PRs and points out duplicates. No GitHub
+   role needed: anyone can comment, and the registrant labels and closes.
 2. **Registry reviewer.** Approves and merges `domains/` pull requests using
    [docs/reviewing.md](./docs/reviewing.md). GitHub role: Write.
 3. **Code maintainer.** Also reviews changes to `app/`, `lib/` and
@@ -33,9 +34,10 @@ Each level is earned by doing the one below it well.
 ## Moving up
 
 Start by triaging: answer a few `dns-stuck` issues or review an open PR in
-a comment. After about 30 days of steady triage, the registrant offers the
-Triage role formally, then Write once your review calls have matched the
-checklist for a while. Nobody is expected to ask; we'll ask you.
+a comment. After about 30 days of steady triage, with review calls that
+match the checklist, the registrant offers Write access as a registry
+reviewer. (runs-on.dev is a personal repository, so GitHub offers no role
+between read and write.) Nobody is expected to ask; we'll ask you.
 
 ## Time
 
