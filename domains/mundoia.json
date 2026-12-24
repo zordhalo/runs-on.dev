@@ -5,8 +5,8 @@
   },
   "claimedAt": "2026-12-24T15:57:20.633Z",
   "records": {
-    "TXT": [
-      "subdomain-owner-verification"
+    "A": [
+      "75.2.60.5"
     ]
   },
   "country": "BR",
