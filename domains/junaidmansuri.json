@@ -5,5 +5,13 @@
   },
   "claimedAt": "2026-12-24T15:26:07.399Z",
   "records": {},
-  "country": "IN"
+  "country": "IN",
+  "profile": {
+    "links": [
+      {
+        "label": "My Portfolio",
+        "url": "https://my-portfolio-one-gamma-75.vercel.app/"
+      }
+    ]
+  }
 }
