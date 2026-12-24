@@ -5,7 +5,9 @@
   },
   "claimedAt": "2026-12-24T15:57:20.633Z",
   "records": {
-    "CNAME": "coachmaximo.github.io"
+    "TXT": [
+      "subdomain-owner-verification"
+    ]
   },
   "country": "BR"
 }
