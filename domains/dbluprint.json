@@ -4,6 +4,8 @@
     "github": "Dhwaneel10"
   },
   "claimedAt": "2026-12-24T06:43:46.440Z",
-  "records": {},
+  "records": {
+    "CNAME": "dbluprint.netlify.app"
+  },
   "country": "IN"
 }
