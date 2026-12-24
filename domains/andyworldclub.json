@@ -4,6 +4,8 @@
     "github": "Andyworldclub"
   },
   "claimedAt": "2026-12-24T14:08:12.248Z",
-  "records": {},
+  "records": {
+    "CNAME": "warp-yaml-a2n.pages.dev"
+  },
   "country": "DE"
 }
