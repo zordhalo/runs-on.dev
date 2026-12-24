@@ -4,6 +4,17 @@
     "github": "Joel-Long"
   },
   "claimedAt": "2026-12-24T14:39:40.822Z",
-  "records": {},
+  "records": {
+    "TXT": [
+      "purelymail_ownership_proof=85d96d0369c0b941ee3ec63452de84184bd39f46e2b2214bbd699c13584799d01af85238a9653a9a7f6cc0dfdfd4eaa326b7627aed176d3b2fc3f41e299413ac",
+      "v=spf1 include:_spf.purelymail.com ~all"
+    ],
+    "MX": [
+      {
+        "priority": 50,
+        "value": "mailserver.purelymail.com"
+      }
+    ]
+  },
   "country": "BD"
 }
