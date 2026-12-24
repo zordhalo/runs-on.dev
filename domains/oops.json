@@ -4,6 +4,10 @@
     "github": "oops-debug"
   },
   "claimedAt": "2026-12-24T14:52:38.475Z",
-  "records": {},
+  "records": {
+    "A": [
+      "123.56.48.89"
+    ]
+  },
   "country": "SG"
 }
