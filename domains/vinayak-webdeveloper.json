@@ -4,6 +4,8 @@
     "github": "vinayak14-root"
   },
   "claimedAt": "2026-12-24T16:26:57.249Z",
-  "records": {},
+  "records": {
+    "CNAME": "d6f0161775156518.vercel-dns-017.com"
+  },
   "country": "IN"
 }
