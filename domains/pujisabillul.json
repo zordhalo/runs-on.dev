@@ -9,5 +9,21 @@
       "brevo-code:d1dcbd77b5ab296099941746477098fe"
     ]
   },
-  "country": "ID"
+  "country": "ID",
+  "subdomains": {
+    "brevo1._domainkey": {
+      "CNAME": "b1.pujisabillul-runs-on-dev.dkim.brevo.com"
+    },
+    "brevo2._domainkey": {
+      "CNAME": "b2.pujisabillul-runs-on-dev.dkim.brevo.com"
+    },
+    "_dmarc": {
+      "TXT": [
+        "v=DMARC1; p=none; rua=mailto:rua@dmarc.brevo.com"
+      ]
+    },
+    "mail": {
+      "CNAME": "mail-pujisabillul-runs-on-dev.brand.brevosend.com"
+    }
+  }
 }
