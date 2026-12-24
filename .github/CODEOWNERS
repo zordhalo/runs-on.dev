@@ -1,0 +1,26 @@
+# Paths only the registrant reviews. Everything else (domains/, most of app/,
+# lib/ and scripts/) can be approved by any maintainer with write access; see
+# MAINTAINERS.md. Enforced once the main ruleset requires code-owner review.
+
+# CI, deploys and the secrets they hold
+/.github/                     @zordhalo
+
+# Governance
+/POLICY.md                    @zordhalo
+/MAINTAINERS.md               @zordhalo
+
+# The gates every claim passes through
+/lib/pr.js                    @zordhalo
+/lib/claim.js                 @zordhalo
+/lib/schema.js                @zordhalo
+/schema/                      @zordhalo
+
+# Sign-in and sessions
+/lib/session.js               @zordhalo
+/lib/oauth.js                 @zordhalo
+/app/api/auth/                @zordhalo
+/app/api/oauth/               @zordhalo
+
+# Scripts that write DNS or judge PRs with repo secrets
+/scripts/sync-dns.mjs         @zordhalo
+/scripts/validate-pr.mjs      @zordhalo
