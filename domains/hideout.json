@@ -4,6 +4,8 @@
     "github": "Stewy8506"
   },
   "claimedAt": "2026-12-24T09:44:52.180Z",
-  "records": {},
+  "records": {
+    "CNAME": "8abf668493f16202.vercel-dns-017.com"
+  },
   "country": "IN"
 }
