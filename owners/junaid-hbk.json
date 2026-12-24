@@ -1,6 +1,24 @@
 {
-  "github": "junaid-hbk",
-  "names": [
-    "junaidmansuri"
-  ]
+  "name": "junaidmansuri",
+  "owner": {
+    "github": "junaid-hbk"
+  },
+  "claimedAt": "2026-12-24T15:26:07.399Z",
+  "records": {
+    "CNAME": "460140b6dfa5ac2e.vercel-dns-017.com"
+  },
+  "country": "IN",
+  "profile": {
+    "links": [
+      {
+        "label": "My Portfolio",
+        "url": "https://my-portfolio-one-gamma-75.vercel.app/"
+      }
+    ]
+  },
+  "subdomains": {
+    "_vercel": {
+      "TXT": ["vc-domain-verify=junaidmansuri.runs-on.dev,dc5c0064b3f98b0fcde2"]
+    }
+  }
 }
