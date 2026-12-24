@@ -4,6 +4,8 @@
     "github": "simplyhasrat"
   },
   "claimedAt": "2026-12-24T13:03:31.054Z",
-  "records": {},
+  "records": {
+    "CNAME": "6d8e2627f885533d.vercel-dns-017.com"
+  },
   "country": "IN"
 }
