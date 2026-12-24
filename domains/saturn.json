@@ -7,9 +7,6 @@
   "records": {},
   "country": "CA",
   "subdomains": {
-    "saturn": {
-      "CNAME": "7b23fbd1e56b2dfb.vercel-dns-017.com"
-    },
     "_vercel": {
       "TXT": [
         "vc-domain-verify=saturn.runs-on.dev,8ae29a34a15c45041a17"
