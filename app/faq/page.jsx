@@ -13,6 +13,10 @@ const faqs = [
     a: 'Yes. Claiming a name costs nothing and there is no paid tier. Advance Labs pays the ~$10/year for runs-on.dev itself; you never pay to claim, hold, or point a name.',
   },
   {
+    q: 'Is this a free .dev domain?',
+    a: 'It is a free subdomain on a .dev domain. You get yourname.runs-on.dev at no cost, with HTTPS, and can point it at your own hosting. A registered .dev domain such as yourname.dev has to be bought from a registrar and renewed every year.',
+  },
+  {
     q: 'Is it a TLD?',
     a: 'No. runs-on.dev is a subdomain registry, not a top-level domain. Your name is <name>.runs-on.dev, not a domain you own outright. A real TLD means an ICANN application and running a registry, which is a different and much more expensive thing.',
   },
