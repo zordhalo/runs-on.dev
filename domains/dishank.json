@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "8480025f765bfb95.vercel-dns-017.com"
   },
-  "country": "AU",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=dishank.runs-on.dev,f5dcfbf8e70601f40226"
-      ]
-    }
-  }
+  "country": "AU"
 }

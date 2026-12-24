@@ -26,11 +26,6 @@
     "app": {
       "CNAME": "5bf765758593b4f9.vercel-dns-017.com"
     },
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=storage.runs-on.dev,bf33e897ae479df51da9"
-      ]
-    },
     "storage": {
       "CNAME": "dfe5035f9eeee428.vercel-dns-017.com"
     }
