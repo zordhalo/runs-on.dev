@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "6d8e2627f885533d.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=hasratmarwaha.runs-on.dev,28d6bf05202d366537f7"
+      ]
+    }
+  }
 }
