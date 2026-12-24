@@ -9,5 +9,12 @@
       "subdomain-owner-verification"
     ]
   },
-  "country": "BR"
+  "country": "BR",
+  "subdomains": {
+    "subdomain-owner-verification": {
+      "TXT": [
+        "subdomain-owner-verification"
+      ]
+    }
+  }
 }
