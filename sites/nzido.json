@@ -1,0 +1,14 @@
+{
+  "name": "nzido",
+  "owner": "Drewz3r",
+  "active": "f6485cdf",
+  "deployments": [
+    {
+      "id": "f6485cdf",
+      "at": "2026-12-24T23:30:26.000Z",
+      "files": 1,
+      "bytes": 45646
+    }
+  ],
+  "updatedAt": "2026-12-24T23:30:26.000Z"
+}
