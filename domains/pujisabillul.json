@@ -4,6 +4,10 @@
     "github": "ezcryptoin"
   },
   "claimedAt": "2026-12-24T14:12:27.943Z",
-  "records": {},
+  "records": {
+    "TXT": [
+      "brevo-code:d1dcbd77b5ab296099941746477098fe"
+    ]
+  },
   "country": "ID"
 }
