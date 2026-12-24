@@ -12,7 +12,9 @@
   "country": "BR",
   "subdomains": {
     "www": {
-      "CNAME": "sparkling-horse-0c690b.netlify.app"
+      "A": [
+        "75.2.60.5"
+      ]
     }
   }
 }
