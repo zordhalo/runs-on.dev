@@ -19,5 +19,23 @@
       }
     ]
   },
-  "country": "HK"
+  "country": "HK",
+  "subdomains": {
+    "resend._domainkey": {
+      "TXT": [
+        "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDTvmJZOB1alTmx7N84IsoLXlIJ6+QZrmZLXQv1UqZ81Tfx7DII7Ly6FeaN/lT4qt4Fc3Y/cRD6eFk7svqJs3u4hG6sGm1WKqiupWTAkw9qnTqavB9WE6TMxvAcmmpozmVOf4iMOtA1EGkGLNJwU2hMFd3t46/nx6d4Zb+uHe9N4QIDAQAB"
+      ]
+    },
+    "rsend": {
+      "CNAME": "rsend-apne1.forge.rmta.net"
+    },
+    "send": {
+      "CNAME": "send.forge.rmta.net"
+    },
+    "_dmarc": {
+      "TXT": [
+        "v=DMARC1; p=none;"
+      ]
+    }
+  }
 }
