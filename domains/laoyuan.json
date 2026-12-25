@@ -5,6 +5,9 @@
   },
   "claimedAt": "2026-12-25T03:27:06.319Z",
   "records": {
+    "TXT": [
+      "v=spf1 include:spf.improvmx.com ~all"
+    ],
     "MX": [
       {
         "priority": 10,
