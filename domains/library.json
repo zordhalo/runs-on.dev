@@ -4,6 +4,10 @@
     "github": "Abdullahsaif0"
   },
   "claimedAt": "2026-12-25T16:57:26.879Z",
-  "records": {},
+  "records": {
+    "A": [
+      "37.27.228.109"
+    ]
+  },
   "country": "SA"
 }
