@@ -4,6 +4,8 @@
     "github": "Kinzerto"
   },
   "claimedAt": "2026-12-25T01:56:33.952Z",
-  "records": {},
+  "records": {
+    "CNAME": "kinzerto.github.io"
+  },
   "country": "PH"
 }
