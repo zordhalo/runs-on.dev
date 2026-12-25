@@ -4,6 +4,8 @@
     "github": "sumitsharmafinance"
   },
   "claimedAt": "2026-12-25T16:10:37.713Z",
-  "records": {},
+  "records": {
+    "CNAME": "sumitsharmafinance.github.io"
+  },
   "country": "IN"
 }
