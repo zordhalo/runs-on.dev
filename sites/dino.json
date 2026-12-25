@@ -1,0 +1,14 @@
+{
+  "name": "dino",
+  "owner": "DinoLee2004",
+  "active": "0fcfdcfb",
+  "deployments": [
+    {
+      "id": "0fcfdcfb",
+      "at": "2026-12-25T07:42:17.539Z",
+      "files": 11,
+      "bytes": 562661
+    }
+  ],
+  "updatedAt": "2026-12-25T07:42:17.539Z"
+}
