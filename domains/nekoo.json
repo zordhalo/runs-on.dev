@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "6817dbff8562489c.vercel-dns-017.com"
   },
-  "country": "ID",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=nekoo.runs-on.dev,3d1215440fff22ccd25d"
-      ]
-    }
-  }
+  "country": "ID"
 }

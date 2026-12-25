@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "443b583e6621dfdb.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=zelvio.runs-on.dev,51ec4834b0c26c30bf54"
-      ]
-    }
-  }
+  "country": "IN"
 }
