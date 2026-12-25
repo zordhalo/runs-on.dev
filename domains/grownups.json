@@ -5,5 +5,8 @@
   },
   "claimedAt": "2026-12-25T20:40:42.503Z",
   "records": {},
-  "country": "IN"
+  "country": "IN",
+  "profile": {
+    "name": "GROWNUPS"
+  }
 }
