@@ -7,5 +7,12 @@
   "records": {
     "URL": "https://morsalin.devs.dev"
   },
-  "country": "BD"
+  "country": "BD",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=morsalin.runs-on.dev,59ecee77053781b3a695"
+      ]
+    }
+  }
 }
