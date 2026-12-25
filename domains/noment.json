@@ -4,6 +4,8 @@
     "github": "www123456-gif"
   },
   "claimedAt": "2026-12-24T15:11:36.889Z",
-  "records": {},
+  "records": {
+    "CNAME": "hardware-quiz-45y.pages.dev"
+  },
   "country": "JP"
 }
