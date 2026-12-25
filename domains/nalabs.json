@@ -4,6 +4,8 @@
     "github": "rampremi"
   },
   "claimedAt": "2026-12-25T08:17:23.747Z",
-  "records": {},
+  "records": {
+    "CNAME": "nowaradhyalabs.vercel.app"
+  },
   "country": "IN"
 }
