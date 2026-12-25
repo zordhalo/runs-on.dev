@@ -4,6 +4,8 @@
     "github": "Rezarexx"
   },
   "claimedAt": "2026-12-25T13:13:16.863Z",
-  "records": {},
+  "records": {
+    "CNAME": "rezarexx.github.io"
+  },
   "country": "SG"
 }
