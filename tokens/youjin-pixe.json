@@ -1,12 +1,6 @@
 {
   "tokens": [
     {
-      "id": "1adacedd556330d6",
-      "scope": "manage",
-      "createdAt": 1798168256927,
-      "exp": 1805944256927
-    },
-    {
       "id": "2cd78ed6e94c818a",
       "scope": "manage",
       "createdAt": 1798168953064,
