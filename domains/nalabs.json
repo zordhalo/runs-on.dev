@@ -7,5 +7,15 @@
   "records": {
     "CNAME": "nowaradhyalabs.vercel.app"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "nalabs": {
+      "CNAME": "d54e0bccdab7b169.vercel-dns-017.com"
+    },
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=nalabs.runs-on.dev,db9f3999526a83eafbf8"
+      ]
+    }
+  }
 }
