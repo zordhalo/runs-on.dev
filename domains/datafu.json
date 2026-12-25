@@ -4,6 +4,8 @@
     "github": "datafu"
   },
   "claimedAt": "2026-12-25T04:36:00.748Z",
-  "records": {},
+  "records": {
+    "CNAME": "tools.168122.xyz"
+  },
   "country": "JP"
 }
