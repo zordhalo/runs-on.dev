@@ -5,9 +5,7 @@
   },
   "claimedAt": "2026-12-25T13:13:16.863Z",
   "records": {
-    "TXT": [
-      "v=spf1 -all"
-    ]
+    "CNAME": "rezarexx.github.io"
   },
   "country": "SG"
 }
