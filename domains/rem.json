@@ -52,6 +52,11 @@
     },
     "link": {
       "CNAME": "track.smtp2go.net"
+    },
+    "manga": {
+      "A": [
+        "13.143.134.53"
+      ]
     }
   }
 }
