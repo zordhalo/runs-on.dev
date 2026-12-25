@@ -4,6 +4,8 @@
     "github": "Kryvex1"
   },
   "claimedAt": "2026-12-25T11:25:14.357Z",
-  "records": {},
+  "records": {
+    "CNAME": "ingress.bot-hosting.cloud"
+  },
   "country": "IN"
 }
