@@ -9,7 +9,7 @@
       "13.143.134.53"
     ],
     "TXT": [
-      "v=spf1 include:spf.improvmx.com ~all"
+      "v=spf1 ip4:13.143.134.53 include:spf.improvmx.com ~all"
     ],
     "MX": [
       {
