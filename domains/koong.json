@@ -4,6 +4,8 @@
     "github": "sensa2un1"
   },
   "claimedAt": "2026-12-24T23:12:30.066Z",
-  "records": {},
+  "records": {
+    "CNAME": "sensa2un1.github.io"
+  },
   "country": "US"
 }
