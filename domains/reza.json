@@ -4,6 +4,8 @@
     "github": "yllnore"
   },
   "claimedAt": "2026-12-25T09:02:52.551Z",
-  "records": {},
+  "records": {
+    "CNAME": "rezasaputra.pages.dev"
+  },
   "country": "ID"
 }
