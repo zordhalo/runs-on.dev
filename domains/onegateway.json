@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "ingress.bot-hosting.cloud"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_bothosting-verify": {
+      "TXT": [
+        "xw95b59scahjyumgmgv08o20"
+      ]
+    }
+  }
 }
