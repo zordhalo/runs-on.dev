@@ -4,6 +4,8 @@
     "github": "bisencio"
   },
   "claimedAt": "2026-12-25T15:40:27.723Z",
-  "records": {},
+  "records": {
+    "CNAME": "84faf46214a9b6de.vercel-dns-017.com"
+  },
   "country": "PH"
 }
