@@ -4,6 +4,8 @@
     "github": "viku8208-debug"
   },
   "claimedAt": "2026-12-25T03:55:57.887Z",
-  "records": {},
+  "records": {
+    "CNAME": "7ee4cfb697e38523.vercel-dns-017.com"
+  },
   "country": "IN"
 }
