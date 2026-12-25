@@ -39,6 +39,12 @@
       "TXT": [
         "v=DMARC1; p=none;"
       ]
+    },
+    "status": {
+      "CNAME": "zz-status.pages.dev"
+    },
+    "link": {
+      "CNAME": "zz-link.pages.dev"
     }
   }
 }
