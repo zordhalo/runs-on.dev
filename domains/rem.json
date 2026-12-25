@@ -46,6 +46,12 @@
     },
     "em1394393": {
       "CNAME": "return.smtp2go.net"
+    },
+    "s1394393._domainkey": {
+      "CNAME": "dkim.smtp2go.net"
+    },
+    "link": {
+      "CNAME": "track.smtp2go.net"
     }
   }
 }
