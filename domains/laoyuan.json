@@ -4,6 +4,17 @@
     "github": "13370463558"
   },
   "claimedAt": "2026-12-25T03:27:06.319Z",
-  "records": {},
+  "records": {
+    "MX": [
+      {
+        "priority": 10,
+        "value": "mx1.improvmx.com"
+      },
+      {
+        "priority": 20,
+        "value": "mx2.improvmx.com"
+      }
+    ]
+  },
   "country": "JP"
 }
