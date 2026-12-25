@@ -7,5 +7,10 @@
   "records": {
     "CNAME": "cusspeedtest.pages.dev"
   },
-  "country": "SG"
+  "country": "SG",
+  "subdomains": {
+    "yanyi": {
+      "CNAME": "cusspeedtest.pages.dev"
+    }
+  }
 }
