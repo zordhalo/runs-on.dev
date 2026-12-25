@@ -4,6 +4,8 @@
     "github": "interwang861"
   },
   "claimedAt": "2026-12-25T01:43:52.489Z",
-  "records": {},
+  "records": {
+    "CNAME": "cusspeedtest.pages.dev"
+  },
   "country": "SG"
 }
