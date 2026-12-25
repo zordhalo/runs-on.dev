@@ -44,9 +44,16 @@
         "13.143.134.53"
       ]
     },
-    "matrix": {
-      "A": [
-        "13.143.134.53"
+    "mail._domainkey": {
+      "TXT": [
+        "v=DKIM1; h=sha256; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAztlpi4nSNdqYDHhrRa/NTk/m7Rgm4NIx5UuMWqEGY9zN3m03YL+JIkR//+ZWTHt/UmMl4YH+cay7R5MPXN+eyHo4qCnajlAE7ue/57pYc4oPxDM0P/zpj3GIikMgg1Io",
+        "a43d7l9EZK6WbS2BQAZShkliu/GiviZr98+V5POuAp2roK9eB9zrnq7oK/P+KnxoS1pgq/PP73/VboS44SKurE9MhNOshm7/3JCkhxCcc1mL0waeqLez9MZRQrregy+uXC9rs5Cqa3KCqxVn4fhmMkQsRTyHNbYEQa1m5m5+fU6vFncphKxuWvcpyF5Y7S/WK3MdNFPn",
+        "hLQTH5gWEe2LEQIDAQAB"
+      ]
+    },
+    "_dmarc": {
+      "TXT": [
+        "v=DMARC1; p=none; rua=mailto:postmaster@rem.runs-on.dev"
       ]
     }
   }
