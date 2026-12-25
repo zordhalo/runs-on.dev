@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "maleeshasandeep-png.github.io"
   },
-  "country": "LK"
+  "country": "LK",
+  "subdomains": {
+    "_heroku": {
+      "TXT": [
+        "mahee.runs_on.dev"
+      ]
+    }
+  }
 }
