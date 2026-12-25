@@ -4,6 +4,8 @@
     "github": "myATAG"
   },
   "claimedAt": "2026-12-25T08:15:55.009Z",
-  "records": {},
+  "records": {
+    "CNAME": "tidewatch.cc.cd"
+  },
   "country": "HK"
 }
