@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "71401cf22ea3cb43.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=lavish.runs-on.dev,7f924e2356d2967ce13f"
+      ]
+    }
+  }
 }
