@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "c58fd923f6151b38.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=gowtham.runs-on.dev,014345b4c3bd0d0a277c"
+      ]
+    }
+  }
 }
