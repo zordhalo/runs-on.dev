@@ -4,6 +4,8 @@
     "github": "drididali440-ops"
   },
   "claimedAt": "2026-12-26T19:20:28.425Z",
-  "records": {},
+  "records": {
+    "CNAME": "drididali440-ops.github.io"
+  },
   "country": "US"
 }
