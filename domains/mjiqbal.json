@@ -4,6 +4,8 @@
     "github": "jafit1"
   },
   "claimedAt": "2026-12-26T03:54:26.295Z",
-  "records": {},
+  "records": {
+    "CNAME": "jafit1.github.io"
+  },
   "country": "ID"
 }
