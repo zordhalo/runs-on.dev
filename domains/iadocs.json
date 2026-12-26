@@ -5,5 +5,12 @@
   },
   "claimedAt": "2026-12-26T02:57:27.941Z",
   "records": {},
-  "country": "MA"
+  "country": "MA",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=iadocs.runs-on.dev,06f67b020f783290815d"
+      ]
+    }
+  }
 }
