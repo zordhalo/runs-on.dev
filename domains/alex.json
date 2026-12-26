@@ -5,18 +5,7 @@
   },
   "claimedAt": "2026-10-18T03:03:19.262Z",
   "records": {
-    "A": [
-      "185.199.108.153",
-      "185.199.109.153",
-      "185.199.110.153",
-      "185.199.111.153"
-    ],
-    "MX": [
-      {
-        "priority": 60,
-        "value": "receive-apne1.forge.rmta.net"
-      }
-    ]
+    "CNAME": "jralex07.github.io"
   },
   "country": "IN",
   "subdomains": {
