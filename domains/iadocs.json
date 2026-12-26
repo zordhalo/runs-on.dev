@@ -4,7 +4,9 @@
     "github": "Aymensy"
   },
   "claimedAt": "2026-12-26T02:57:27.941Z",
-  "records": {},
+  "records": {
+    "CNAME": "4fffb91634e3991c.vercel-dns-017.com"
+  },
   "country": "MA",
   "subdomains": {
     "_vercel": {
