@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "84faf46214a9b6de.vercel-dns-017.com"
   },
-  "country": "PH",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=beanis.runs-on.dev,282b19957ce42f11b013"
-      ]
-    }
-  }
+  "country": "PH"
 }

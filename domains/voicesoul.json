@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "621a9408c20de382.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=voicesoul.runs-on.dev,9975f4152474cb88f9f6"
-      ]
-    }
-  }
+  "country": "IN"
 }

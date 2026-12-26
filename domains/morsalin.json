@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "95fc81cb8a8f1662.vercel-dns-017.com"
   },
-  "country": "BD",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=morsalin.runs-on.dev,59ecee77053781b3a695"
-      ]
-    }
-  }
+  "country": "BD"
 }

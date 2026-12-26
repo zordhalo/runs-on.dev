@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "4fffb91634e3991c.vercel-dns-017.com"
   },
-  "country": "MA",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=iadocs.runs-on.dev,06f67b020f783290815d"
-      ]
-    }
-  }
+  "country": "MA"
 }
