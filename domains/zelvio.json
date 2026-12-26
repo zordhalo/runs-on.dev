@@ -13,6 +13,9 @@
       "TXT": [
         "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDLGgO/hSuUIGxcP5hzxxkNWIZDsJECsnWVm5Aace/ZcOfDc05fDsshwQ4VoqqiRq6+XJq96wk6FCUrpVAnWh2intGrzSjZnvmT7E1q2FS0BfUtZUiwkuBKj9634lriw6URMcP/rsNSXu0Y78x3zkls+ty4hx9WXT3svoXBqC4PcQIDAQAB"
       ]
+    },
+    "rsend": {
+      "CNAME": "rsend-apne1.forge.rmta.net"
     }
   }
 }
