@@ -4,6 +4,10 @@
     "github": "starkimmy"
   },
   "claimedAt": "2026-12-26T07:35:16.916Z",
-  "records": {},
+  "records": {
+    "A": [
+      "172.232.232.253"
+    ]
+  },
   "country": "ID"
 }
