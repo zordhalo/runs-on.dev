@@ -41,21 +41,21 @@ const mono = IBM_Plex_Mono({
 export const metadata = {
   metadataBase: new URL('https://runs-on.dev'),
   title: {
-    default: 'runs-on.dev · free subdomains',
+    default: 'Free .dev subdomain, live in seconds · runs-on.dev',
     template: '%s · runs-on.dev',
   },
-  description: 'Claim your own name.runs-on.dev in seconds. Free, forever.',
+  description: 'Get yourname.runs-on.dev free, with HTTPS, in seconds. No card, no ads. It is a free subdomain on a .dev domain, not a registered .dev domain of your own.',
   openGraph: {
     siteName: 'runs-on.dev',
     type: 'website',
     url: 'https://runs-on.dev',
-    title: 'runs-on.dev · free subdomains',
-    description: 'Claim your own name.runs-on.dev in seconds. Free, forever.',
+    title: 'Free .dev subdomain, live in seconds · runs-on.dev',
+    description: 'Get yourname.runs-on.dev free, with HTTPS, in seconds. No card, no ads. It is a free subdomain on a .dev domain, not a registered .dev domain of your own.',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'runs-on.dev · free subdomains',
-    description: 'Claim your own name.runs-on.dev in seconds. Free, forever.',
+    title: 'Free .dev subdomain, live in seconds · runs-on.dev',
+    description: 'Get yourname.runs-on.dev free, with HTTPS, in seconds. No card, no ads. It is a free subdomain on a .dev domain, not a registered .dev domain of your own.',
   },
   // Bing Webmaster Tools ownership. Not a secret -- a verification token is
   // only meaningful when it is publicly readable in the head of the site it

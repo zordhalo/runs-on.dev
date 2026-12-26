@@ -14,8 +14,8 @@ import { getOwnerIndex } from '../lib/owners.js';
 import { getRecord } from '../lib/registry.js';
 
 export const metadata = {
-  title: 'runs-on.dev · free subdomains',
-  description: 'Claim your own name.runs-on.dev in seconds. Free, forever.',
+  title: 'Free .dev subdomain, live in seconds · runs-on.dev',
+  description: 'Get yourname.runs-on.dev free, with HTTPS, in seconds. No card, no ads. It is a free subdomain on a .dev domain, not a registered .dev domain of your own.',
   alternates: { canonical: 'https://runs-on.dev' },
 };
 
@@ -46,7 +46,7 @@ const websiteJsonLd = {
           url: 'https://runs-on.dev/contact',
         },
       ],
-      address: { '@type': 'PostalAddress', addressCountry: 'IN' },
+      address: { '@type': 'PostalAddress', addressCountry: 'CA' },
     },
     {
       '@type': 'WebApplication',
@@ -114,7 +114,7 @@ export default async function Home() {
     <main>
       <JsonLd data={websiteJsonLd} />
 
-      <h1 className="sr-only">runs-on.dev · a free subdomain registry</h1>
+      <h1 className="sr-only">runs-on.dev · free .dev subdomains for developers</h1>
 
       {/* Hero: the claim line IS the display headline, set at 63px weight 400
           with negative tracking. Centered stack, then the dot-map world below. */}
@@ -177,6 +177,26 @@ export default async function Home() {
                 </dd>
               </div>
             </dl>
+          </div>
+        </Section>
+
+        <Section title="Free .dev domain or free subdomain?">
+          <div className="mx-auto max-w-[600px] text-center">
+            <h2 className="text-[23px] leading-[1.07] font-normal tracking-[-0.005em] text-(--color-ink)">
+              Looking for a free .dev domain? Here is what you can get for free.
+            </h2>
+            <p className="mt-5 text-[16px] leading-[1.5] text-(--color-muted)">
+              A .dev domain of your own, like{' '}
+              <span className="font-(family-name:--font-mono) text-[15px]">yourname.dev</span>, has
+              to be bought from a registrar and renewed every year. Here you get{' '}
+              <span className="font-(family-name:--font-mono) text-[15px]">yourname.runs-on.dev</span>{' '}
+              for nothing: a subdomain that works with your own hosting, HTTPS included. You hold
+              the name, Advance Labs owns the domain it sits under.
+            </p>
+            <p className="mt-5 text-[14px] leading-relaxed text-(--color-muted)">
+              Building something you plan to sell or keep for years? Buy the domain. For a
+              portfolio, a side project or a demo, this is enough.
+            </p>
           </div>
         </Section>
 
