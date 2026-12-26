@@ -4,6 +4,8 @@
     "github": "Yenvys"
   },
   "claimedAt": "2026-12-25T16:51:16.617Z",
-  "records": {},
+  "records": {
+    "CNAME": "yenvys.github.io"
+  },
   "country": "ID"
 }
