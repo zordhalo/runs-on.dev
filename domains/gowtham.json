@@ -4,6 +4,8 @@
     "github": "NeutroonX"
   },
   "claimedAt": "2026-09-17T20:56:31.693Z",
-  "records": {},
+  "records": {
+    "CNAME": "c58fd923f6151b38.vercel-dns-017.com"
+  },
   "country": "IN"
 }
