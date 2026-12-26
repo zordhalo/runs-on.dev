@@ -16,6 +16,9 @@
     },
     "rsend": {
       "CNAME": "rsend-apne1.forge.rmta.net"
+    },
+    "send": {
+      "CNAME": "send.forge.rmta.net"
     }
   }
 }
