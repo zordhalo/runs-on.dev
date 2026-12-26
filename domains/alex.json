@@ -23,9 +23,6 @@
     },
     "demo": {
       "CNAME": "jralex07.github.io"
-    },
-    "app": {
-      "CNAME": "mv-detailing-management.netlify.app"
     }
   }
 }
