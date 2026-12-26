@@ -9,6 +9,12 @@
   },
   "country": "ID",
   "profile": {
-    "name": "Alfarel"
+    "name": "Alfarel",
+    "links": [
+      {
+        "label": "My Portofolio",
+        "url": "https://yenvys.runs-on.dev"
+      }
+    ]
   }
 }
