@@ -5,5 +5,13 @@
   },
   "claimedAt": "2026-12-26T06:47:56.931Z",
   "records": {},
-  "country": "ID"
+  "country": "ID",
+  "profile": {
+    "links": [
+      {
+        "label": "Portfolio",
+        "url": "https://avavsam.my.id/"
+      }
+    ]
+  }
 }
