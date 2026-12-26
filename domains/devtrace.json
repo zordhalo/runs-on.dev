@@ -5,9 +5,7 @@
   },
   "claimedAt": "2026-10-18T10:27:26.462Z",
   "records": {
-    "TXT": [
-      "vc-domain-verify=devtrace.runs-on.dev,4aa2923aa0b53f2dd6b0"
-    ]
+    "CNAME": "dcace1ad02fd7671.vercel-dns-017.com"
   },
   "country": "IN"
 }
