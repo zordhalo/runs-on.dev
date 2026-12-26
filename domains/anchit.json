@@ -4,6 +4,8 @@
     "github": "notanchit"
   },
   "claimedAt": "2026-12-26T12:04:12.195Z",
-  "records": {},
+  "records": {
+    "CNAME": "120e06ce62aabbac.vercel-dns-017.com"
+  },
   "country": "IN"
 }
