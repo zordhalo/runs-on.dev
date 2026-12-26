@@ -4,7 +4,9 @@
     "github": "Bro6912"
   },
   "claimedAt": "2026-09-05T06:12:10.143Z",
-  "records": {},
+  "records": {
+    "CNAME": "0032a0e0bb653157.vercel-dns-017.com"
+  },
   "profile": {
     "name": "Bro6912"
   }
