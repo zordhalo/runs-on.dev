@@ -9,5 +9,12 @@
   },
   "profile": {
     "name": "Bro6912"
+  },
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=nirjalmhrzn0.runs-on.dev,935da24348742531124f"
+      ]
+    }
   }
 }
