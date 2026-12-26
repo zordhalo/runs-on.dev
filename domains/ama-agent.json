@@ -4,6 +4,8 @@
     "github": "haqmcha7-sudo"
   },
   "claimedAt": "2026-12-26T14:18:31.771Z",
-  "records": {},
+  "records": {
+    "CNAME": "ama.bounceme.net"
+  },
   "country": "MA"
 }
