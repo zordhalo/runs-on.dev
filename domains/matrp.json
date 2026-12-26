@@ -4,6 +4,8 @@
     "github": "nebudi065-oss"
   },
   "claimedAt": "2026-12-26T09:24:10.669Z",
-  "records": {},
+  "records": {
+    "CNAME": "nebudi065-oss.github.io"
+  },
   "country": "US"
 }
