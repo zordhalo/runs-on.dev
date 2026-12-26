@@ -7,5 +7,18 @@
   "records": {
     "CNAME": "meridian-web-3x6.pages.dev"
   },
+  "subdomains": {
+    "mail": {
+      "MX": [
+        {
+          "priority": 10,
+          "value": "my.mailbux.com"
+        }
+      ],
+      "TXT": [
+        "v=spf1 include:msg25.com ~all"
+      ]
+    }
+  },
   "country": "PK"
 }
