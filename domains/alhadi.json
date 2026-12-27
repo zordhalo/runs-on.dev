@@ -4,6 +4,10 @@
     "github": "Alhadi2009"
   },
   "claimedAt": "2026-10-12T07:12:45.886Z",
-  "records": {},
+  "records": {
+    "A": [
+      "45.46.171.178"
+    ]
+  },
   "country": "US"
 }
