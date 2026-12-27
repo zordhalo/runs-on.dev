@@ -5,9 +5,7 @@
   },
   "claimedAt": "2026-10-18T10:27:26.462Z",
   "records": {
-    "TXT": [
-      "vc-domain-verify=devtrace.runs-on.dev,4aa2923aa0b53f2dd6b0"
-    ]
+    "CNAME": "edge.getvoroa.com"
   },
   "country": "IN"
 }
