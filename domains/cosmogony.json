@@ -11,7 +11,7 @@
   "subdomains": {
     "_vercel": {
       "TXT": [
-        "vc-domain-verify=cosmogony.runs-on.dev,046f0c715f52fd144ffc"
+        "vc-domain-verify=cosmogony.runs-on.dev,8a7de6c14e83bff0b9de"
       ]
     }
   }
