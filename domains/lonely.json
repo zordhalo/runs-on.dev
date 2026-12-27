@@ -4,6 +4,8 @@
     "github": "lonelyk757-art"
   },
   "claimedAt": "2026-12-24T17:59:22.136Z",
-  "records": {},
+  "records": {
+    "CNAME": "ns4.altare.global"
+  },
   "country": "NG"
 }
