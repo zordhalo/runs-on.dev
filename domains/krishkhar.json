@@ -4,6 +4,16 @@
     "github": "krishkharinta"
   },
   "claimedAt": "2026-12-27T14:17:54.047Z",
-  "records": {},
+  "records": {
+    "TXT": [
+      "v=spf1 include:msg25.com ~all"
+    ],
+    "MX": [
+      {
+        "priority": 10,
+        "value": "my.mailbux.com"
+      }
+    ]
+  },
   "country": "IN"
 }
