@@ -4,6 +4,8 @@
     "github": "sathish-varan"
   },
   "claimedAt": "2026-12-25T18:43:48.161Z",
-  "records": {},
+  "records": {
+    "CNAME": "4e2743afccb70e8e.vercel-dns-017.com"
+  },
   "country": "IN"
 }
