@@ -4,6 +4,10 @@
     "github": "gunadhana-dev"
   },
   "claimedAt": "2026-12-27T11:31:36.691Z",
-  "records": {},
+  "records": {
+    "A": [
+      "172.236.212.163"
+    ]
+  },
   "country": "ID"
 }
