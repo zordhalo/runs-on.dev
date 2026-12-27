@@ -11,6 +11,9 @@
       "TXT": [
         "vc-domain-verify=cosmogony.runs-on.dev,7f713d43c9cf8a0830ca"
       ]
+    },
+    "cosmogony": {
+      "CNAME": "a170a3cca9db90c9.vercel-dns-017.com"
     }
   }
 }
