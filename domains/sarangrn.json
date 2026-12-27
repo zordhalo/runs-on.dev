@@ -1,4 +1,9 @@
 {
+  "name": "sarangrn",
+  "owner": {
+    "github": "saranghaeyong"
+  },
+  "claimedAt": "2026-12-27T12:00:00.000Z",
   "records": { 
     "CNAME": "15e6d44d2b0be997.vercel-dns-017.com" 
   },
