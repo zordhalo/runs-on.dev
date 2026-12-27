@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "cosmogony.onrender.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=runs-on.dev,4c6eb2d7d79df64b20ae"
-      ]
-    }
-  }
+  "country": "IN"
 }
