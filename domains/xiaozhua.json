@@ -4,7 +4,9 @@
     "github": "z1556697217-dev"
   },
   "claimedAt": "2026-12-27T15:08:19.037Z",
-  "records": {},
+  "records": {
+    "CNAME": "custom-domains.chatgpt.site"
+  },
   "country": "JP",
   "subdomains": {
     "_openai-site-verification": {
