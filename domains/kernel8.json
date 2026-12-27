@@ -4,6 +4,10 @@
     "github": "Jack-poker"
   },
   "claimedAt": "2026-12-27T18:28:56.795Z",
-  "records": {},
+  "records": {
+    "A": [
+      "167.86.94.189"
+    ]
+  },
   "country": "RW"
 }
