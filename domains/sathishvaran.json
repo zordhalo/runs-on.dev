@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "4e2743afccb70e8e.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=sathishvaran.runs-on.dev,3994de38b5d180afaca4"
+      ]
+    }
+  }
 }
