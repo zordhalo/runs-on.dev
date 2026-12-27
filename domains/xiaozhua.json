@@ -5,5 +5,17 @@
   },
   "claimedAt": "2026-12-27T15:08:19.037Z",
   "records": {},
-  "country": "JP"
+  "country": "JP",
+  "subdomains": {
+    "_openai-site-verification": {
+      "TXT": [
+        "openai-site-verification=SBh5LvpPHdSmunr09bduXZVhtSugUrHWaAf1ch-TeY8"
+      ]
+    },
+    "_cf-custom-hostname": {
+      "TXT": [
+        "1b6822a0-df30-4c37-9992-1dd65499520a"
+      ]
+    }
+  }
 }
