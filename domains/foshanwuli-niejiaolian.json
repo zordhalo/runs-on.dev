@@ -7,5 +7,17 @@
   "records": {
     "CNAME": "custom-domains.chatgpt.site"
   },
-  "country": "US"
+  "country": "US",
+  "subdomains": {
+    "_openai-site-verification": {
+      "TXT": [
+        "openai-site-verification=nk5IazIvHABjc88AxnUMPWs47eyThZUOgrDHLGjhZkQ"
+      ]
+    },
+    "_cf-custom-hostname": {
+      "TXT": [
+        "8271dd36-ca8d-4ef0-bdda-614b05c3fa9d"
+      ]
+    }
+  }
 }
