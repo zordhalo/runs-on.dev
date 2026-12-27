@@ -4,6 +4,8 @@
     "github": "blyr71594-glitch"
   },
   "claimedAt": "2026-12-27T17:29:23.860Z",
-  "records": {},
+  "records": {
+    "CNAME": "blyr71594-glitch.github.io"
+  },
   "country": "US"
 }
