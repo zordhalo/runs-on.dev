@@ -5,5 +5,12 @@
   },
   "claimedAt": "2026-12-27T16:00:11.443Z",
   "records": {},
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=cosmogony.runs-on.dev,7f713d43c9cf8a0830ca"
+      ]
+    }
+  }
 }
