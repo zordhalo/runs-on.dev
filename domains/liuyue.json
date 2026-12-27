@@ -4,6 +4,8 @@
     "github": "hagertygodoy398-tech"
   },
   "claimedAt": "2026-12-27T08:07:26.389Z",
-  "records": {},
+  "records": {
+    "CNAME": "edge.go.altare.global"
+  },
   "country": "US"
 }
