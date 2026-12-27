@@ -9,8 +9,10 @@
   },
   "country": "IN",
   "subdomains": {
-    "cosmogony": {
-      "CNAME": "cosmogony.onrender.com"
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=runs-on.dev,4c6eb2d7d79df64b20ae"
+      ]
     }
   }
 }
