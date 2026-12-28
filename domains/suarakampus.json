@@ -4,6 +4,10 @@
     "github": "RizkyLN"
   },
   "claimedAt": "2026-12-28T06:28:35.251Z",
-  "records": {},
+  "records": {
+    "A": [
+      "209.74.82.254"
+    ]
+  },
   "country": "ID"
 }
