@@ -6,5 +6,12 @@
   "claimedAt": "2026-09-02T16:43:29.749Z",
   "records": {
     "CNAME": "0186504ea7aaafe2.vercel-dns-017.com"
+  },
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=aakash-dandekar.runs-on.dev,f44479e17cce554c4d76"
+      ]
+    }
   }
 }
