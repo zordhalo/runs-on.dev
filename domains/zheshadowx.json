@@ -4,6 +4,10 @@
     "github": "zhe293"
   },
   "claimedAt": "2026-12-28T02:42:02.880Z",
-  "records": {},
+  "records": {
+    "A": [
+      "107.175.21.99"
+    ]
+  },
   "country": "US"
 }
