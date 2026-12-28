@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "069fe0245805d402.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=sarthak-choudhari.runs-on.dev,83a7efbfd8887c486b78"
+      ]
+    }
+  }
 }
