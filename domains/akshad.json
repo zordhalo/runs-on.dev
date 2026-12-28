@@ -4,6 +4,8 @@
     "github": "AkshadGiri"
   },
   "claimedAt": "2026-12-28T10:48:47.988Z",
-  "records": {},
+  "records": {
+    "CNAME": "akshadgiri.github.io"
+  },
   "country": "IN"
 }
