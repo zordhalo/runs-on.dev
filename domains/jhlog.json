@@ -4,7 +4,9 @@
     "github": "Mike42-maker"
   },
   "claimedAt": "2026-12-28T16:29:16.917Z",
-  "records": {},
+  "records": {
+    "CNAME": "custom-domains.chatgpt.site"
+  },
   "country": "US",
   "subdomains": {
     "_openai-site-verification": {
