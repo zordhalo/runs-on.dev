@@ -4,6 +4,8 @@
     "github": "xxtushar"
   },
   "claimedAt": "2026-12-28T00:05:28.040Z",
-  "records": {},
+  "records": {
+    "CNAME": "37094c5cca8c43c4.vercel-dns-017.com"
+  },
   "country": "IN"
 }
