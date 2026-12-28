@@ -4,6 +4,8 @@
     "github": "SarthC"
   },
   "claimedAt": "2026-12-28T11:48:54.779Z",
-  "records": {},
+  "records": {
+    "CNAME": "069fe0245805d402.vercel-dns-017.com"
+  },
   "country": "IN"
 }
