@@ -4,6 +4,10 @@
     "github": "tenemiyo"
   },
   "claimedAt": "2026-12-28T08:43:47.191Z",
-  "records": {},
+  "records": {
+    "A": [
+      "221.249.44.112"
+    ]
+  },
   "country": "JP"
 }
