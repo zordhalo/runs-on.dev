@@ -9,11 +9,6 @@
   },
   "country": "IN",
   "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=sathishvaran.runs-on.dev,3994de38b5d180afaca4"
-      ]
-    },
     "nc467fcet44i": {
       "CNAME": "gv-e2xg4z5xrlkqbi.dv.googlehosted.com"
     }
