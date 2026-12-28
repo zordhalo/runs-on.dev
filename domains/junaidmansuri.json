@@ -4,7 +4,9 @@
     "github": "junaid-hbk"
   },
   "claimedAt": "2026-12-24T15:26:07.399Z",
-  "records": {},
+  "records": {
+    "CNAME": "460140b6dfa5ac2e.vercel-dns-017.com"
+  },
   "country": "IN",
   "profile": {
     "links": [
