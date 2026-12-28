@@ -1,0 +1,43 @@
+{
+  "status": "suggested",
+  "createdAt": "2026-12-28T16:46:30.019Z",
+  "title": "Add ryo.runs-on.dev",
+  "summary": "Covers Add ryo.runs-on.dev (#549), merged into the registry.",
+  "why": "Ships a change readers of the registry would notice. Worth documenting so users discover it and search engines can index it.",
+  "prs": [
+    {
+      "number": 549,
+      "title": "Add ryo.runs-on.dev",
+      "url": "https://github.com/zordhalo/runs-on.dev/pull/549"
+    }
+  ],
+  "category": "feature",
+  "tags": [
+    "Feature",
+    "runs"
+  ],
+  "outline": [
+    "What changed (one paragraph, plain language)",
+    "Why it matters for people with a name.runs-on.dev name",
+    "How it works (mention: domains/ryo.json)",
+    "How to use it (link the relevant guide or the manage page)",
+    "What is next"
+  ],
+  "keyPoints": [
+    "Add ryo.runs-on.dev"
+  ],
+  "links": [
+    {
+      "label": "PR #549: Add ryo.runs-on.dev",
+      "url": "https://github.com/zordhalo/runs-on.dev/pull/549"
+    }
+  ],
+  "seo": {
+    "title": "Add ryo.runs-on.dev · runs-on.dev",
+    "metaDescription": "Covers Add ryo.runs-on.dev (#549), merged into the registry."
+  },
+  "coveredPrs": [
+    549
+  ],
+  "suggestedSlugBase": "runs"
+}

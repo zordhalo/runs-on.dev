@@ -1,0 +1,43 @@
+{
+  "status": "suggested",
+  "createdAt": "2026-12-28T16:46:30.019Z",
+  "title": "Add yoio.runs-on.dev",
+  "summary": "Covers Add yoio.runs-on.dev (#528), merged into the registry.",
+  "why": "Ships a change readers of the registry would notice. Worth documenting so users discover it and search engines can index it.",
+  "prs": [
+    {
+      "number": 528,
+      "title": "Add yoio.runs-on.dev",
+      "url": "https://github.com/zordhalo/runs-on.dev/pull/528"
+    }
+  ],
+  "category": "feature",
+  "tags": [
+    "Feature",
+    "yoio"
+  ],
+  "outline": [
+    "What changed (one paragraph, plain language)",
+    "Why it matters for people with a name.runs-on.dev name",
+    "How it works (mention: domains/yoio.json)",
+    "How to use it (link the relevant guide or the manage page)",
+    "What is next"
+  ],
+  "keyPoints": [
+    "Add yoio.runs-on.dev"
+  ],
+  "links": [
+    {
+      "label": "PR #528: Add yoio.runs-on.dev",
+      "url": "https://github.com/zordhalo/runs-on.dev/pull/528"
+    }
+  ],
+  "seo": {
+    "title": "Add yoio.runs-on.dev · runs-on.dev",
+    "metaDescription": "Covers Add yoio.runs-on.dev (#528), merged into the registry."
+  },
+  "coveredPrs": [
+    528
+  ],
+  "suggestedSlugBase": "yoio-runs"
+}

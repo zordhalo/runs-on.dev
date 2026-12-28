@@ -1,0 +1,43 @@
+{
+  "status": "suggested",
+  "createdAt": "2026-12-28T16:46:30.018Z",
+  "title": "Maintainer levels, reviewing checklist, CODEOWNERS",
+  "summary": "Covers docs: maintainer levels, reviewing checklist, CODEOWNERS (#560), merged into the registry.",
+  "why": "Ships a change readers of the registry would notice. Worth documenting so users discover it and search engines can index it.",
+  "prs": [
+    {
+      "number": 560,
+      "title": "docs: maintainer levels, reviewing checklist, CODEOWNERS",
+      "url": "https://github.com/zordhalo/runs-on.dev/pull/560"
+    }
+  ],
+  "category": "docs",
+  "tags": [
+    "Docs",
+    "maintainer"
+  ],
+  "outline": [
+    "What changed (one paragraph, plain language)",
+    "Why it matters for people with a name.runs-on.dev name",
+    "How it works (mention: .github/CODEOWNERS, MAINTAINERS.md, docs/reviewing.md)",
+    "How to use it (link the relevant guide or the manage page)",
+    "What is next"
+  ],
+  "keyPoints": [
+    "maintainer levels, reviewing checklist, CODEOWNERS"
+  ],
+  "links": [
+    {
+      "label": "PR #560: docs: maintainer levels, reviewing checklist, CODEOWNERS",
+      "url": "https://github.com/zordhalo/runs-on.dev/pull/560"
+    }
+  ],
+  "seo": {
+    "title": "Maintainer levels, reviewing checklist, CODEOWNERS · runs-on",
+    "metaDescription": "Covers docs: maintainer levels, reviewing checklist, CODEOWNERS (#560), merged into the registry."
+  },
+  "coveredPrs": [
+    560
+  ],
+  "suggestedSlugBase": "maintainer-levels-reviewing-checklist-codeowners"
+}
