@@ -9,7 +9,7 @@
   },
   "subdomains": {
     "pramaan": {
-      "CNAME": "pramaan-kz9p.onrender.com"
+      "CNAME": "pramaan-6c8.pages.dev"
     },
     "ai-persona": {
       "CNAME": "ai-persona-domain.pages.dev"
@@ -31,6 +31,9 @@
     },
     "illiquid-bonds": {
       "CNAME": "illiquid-bonds.pages.dev"
+    },
+    "compliance-compiler": {
+      "CNAME": "compliance-compiler.pages.dev"
     }
   }
 }
