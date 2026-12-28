@@ -11,6 +11,9 @@
   "subdomains": {
     "octo": {
       "CNAME": "vyshnvv.github.io"
+    },
+    "noshut": {
+      "CNAME": "vyshnvv.github.io"
     }
   }
 }
