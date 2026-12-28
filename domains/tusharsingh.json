@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "37094c5cca8c43c4.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=tusharsingh.runs-on.dev,f2bd3f693b2f11700c13"
+      ]
+    }
+  }
 }
