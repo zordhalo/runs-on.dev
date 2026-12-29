@@ -5,6 +5,12 @@
       "scope": "sites",
       "createdAt": 1798525097678,
       "exp": 1801117097678
+    },
+    {
+      "id": "a79be9cb52d47bf9",
+      "scope": "manage",
+      "createdAt": 1798525242087,
+      "exp": 1801117242087
     }
   ]
 }
