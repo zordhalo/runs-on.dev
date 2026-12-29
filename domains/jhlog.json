@@ -26,11 +26,6 @@
     },
     "_dnsauth": {
       "CNAME": "jhlog.runs-on.dev.eoacme0.com"
-    },
-    "_acme-challenge": {
-      "TXT": [
-        "bcmgpigopxsPANwKfOe24ODsrOc4ViNuAWe5qPd23qs"
-      ]
     }
   }
 }
