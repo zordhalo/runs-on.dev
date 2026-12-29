@@ -5,5 +5,18 @@
   },
   "claimedAt": "2026-12-29T04:01:53.780Z",
   "records": {},
-  "country": "US"
+  "country": "US",
+  "profile": {
+    "name": "Number Into Roman",
+    "links": [
+      {
+        "label": "Number Into Roman",
+        "url": "https://www.numberintoroman.com/"
+      },
+      {
+        "label": "Roman Numerals Chart",
+        "url": "https://www.numberintoroman.com/roman-numerals-chart/"
+      }
+    ]
+  }
 }
