@@ -4,6 +4,8 @@
     "github": "THEYCALLMENOOB1"
   },
   "claimedAt": "2026-12-29T12:22:52.479Z",
-  "records": {},
+  "records": {
+    "CNAME": "939f80b41ffa4f31.vercel-dns-017.com"
+  },
   "country": "IN"
 }
