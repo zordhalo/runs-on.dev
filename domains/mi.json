@@ -4,6 +4,10 @@
     "github": "sackm"
   },
   "claimedAt": "2026-12-29T03:21:50.575Z",
-  "records": {},
+  "records": {
+    "A": [
+      "16.179.19.196"
+    ]
+  },
   "country": "US"
 }
