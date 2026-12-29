@@ -23,6 +23,9 @@
       "TXT": [
         "reclaim-4np8tuvh4dk55ymdxv55r3qnx1poc57b"
       ]
+    },
+    "_dnsauth": {
+      "CNAME": "jhlog.runs-on.dev.eoacme0.com"
     }
   }
 }
