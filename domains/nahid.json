@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "6b182c96b04a0c5f.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=nahid.runs-on.dev,0cea9d29dc8a390e45da"
-      ]
-    }
-  }
+  "country": "IN"
 }

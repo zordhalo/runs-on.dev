@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "4c7ab6575ac466f7.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=niharbiswal.runs-on.dev,e7e72dbf6d9230d0f671"
-      ]
-    }
-  }
+  "country": "IN"
 }
