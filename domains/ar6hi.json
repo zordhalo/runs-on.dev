@@ -12,5 +12,12 @@
       "be714c4ddc5b2b5fb4b4a1fcde9c2d0c"
     ]
   },
-  "country": "FI"
+  "country": "FI",
+  "subdomains": {
+    "subdomain-owner-verification": {
+      "TXT": [
+        "be714c4ddc5b2b5fb4b4a1fcde9c2d0c"
+      ]
+    }
+  }
 }
