@@ -4,6 +4,8 @@
     "github": "Raimundo807"
   },
   "claimedAt": "2026-12-29T11:34:25.929Z",
-  "records": {},
+  "records": {
+    "CNAME": "gemerson-portfolio.pages.dev"
+  },
   "country": "BR"
 }
