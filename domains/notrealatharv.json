@@ -4,6 +4,8 @@
     "github": "Notrealatharv"
   },
   "claimedAt": "2026-12-30T06:54:45.967Z",
-  "records": {},
+  "records": {
+    "CNAME": "c39264da8031c6bf.vercel-dns-017.com"
+  },
   "country": "IN"
 }
