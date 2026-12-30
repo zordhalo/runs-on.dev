@@ -4,6 +4,8 @@
     "github": "dimasanjay1029-gif"
   },
   "claimedAt": "2026-12-30T15:15:22.165Z",
-  "records": {},
+  "records": {
+    "CNAME": "338c470193da5e57.vercel-dns-017.com"
+  },
   "country": "ID"
 }
