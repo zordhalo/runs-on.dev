@@ -4,6 +4,20 @@
     "github": "1224259471-cell"
   },
   "claimedAt": "2026-12-30T07:43:56.506Z",
-  "records": {},
-  "country": "JP"
+  "records": {
+    "CNAME": "custom-domains.chatgpt.site"
+  },
+  "country": "JP",
+  "subdomains": {
+    "_openai-site-verification": {
+      "TXT": [
+        "openai-site-verification=XyUeKgfNf2k2WlwiE7KHxKmwGJbd3fx7_N9jFiKE2Ro"
+      ]
+    },
+    "_cf-custom-hostname": {
+      "TXT": [
+        "a1ae0010-9aef-4e83-9ad8-272b7933ccd8"
+      ]
+    }
+  }
 }
