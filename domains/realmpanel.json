@@ -4,6 +4,10 @@
     "github": "Danuka-R"
   },
   "claimedAt": "2026-12-30T06:59:02.762Z",
-  "records": {},
+  "records": {
+    "A": [
+      "15.135.147.180"
+    ]
+  },
   "country": "SG"
 }
