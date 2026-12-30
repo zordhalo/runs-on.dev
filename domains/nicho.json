@@ -4,6 +4,8 @@
     "github": "NicholasFerdinand"
   },
   "claimedAt": "2026-12-30T15:17:38.813Z",
-  "records": {},
+  "records": {
+    "CNAME": "website-sdp-smeplim.vercel.app"
+  },
   "country": "ID"
 }
