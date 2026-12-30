@@ -7,5 +7,36 @@
   "records": {
     "CNAME": "9067a7b45673da39.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=waitlist-veyra.runs-on.dev,0091d8658404b36d83db"
+      ]
+    },
+    "resend._domainkey": {
+      "TXT": [
+        "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC/xejwvbf6jkS1jgR2cYIRX0arMPi27d+8eiDV7XeKRJ4+oKg1EqqcX3o/rVip0M1DZ1F/UzLe4mvOByKiL1AriboseqfEXVa1xIVIWk0jTUqCv8H1Rv+O/oR5QV7Hi9z5LLmHHLze4I0nMs52luca15onKh6E48Lmx3ZiaIHTRQIDAQAB"
+      ]
+    },
+    "rsend": {
+      "CNAME": "rsend-apne1.forge.rmta.net"
+    },
+    "send": {
+      "CNAME": "send.forge.rmta.net"
+    },
+    "_dmarc": {
+      "TXT": [
+        "v=DMARC1; p=none;"
+      ]
+    },
+    "mail": {
+      "MX": [
+        {
+          "priority": 10,
+          "value": "receive-apne1.forge.rmta.net"
+        }
+      ]
+    }
+  }
 }
