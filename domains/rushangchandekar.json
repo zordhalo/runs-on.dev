@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "40da5e30545f4caa.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=rushangchandekar.runs-on.dev,fb327b11cb5584ce09c9"
+      ]
+    }
+  }
 }
