@@ -5,5 +5,26 @@
   },
   "claimedAt": "2026-12-30T18:32:16.336Z",
   "records": {},
-  "country": "JP"
+  "country": "JP",
+  "subdomains": {
+    "resend._domainkey": {
+      "TXT": [
+        "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCoKroXXwVNejA89bXNjrLliyWsB2cHjBfeisifB7MMJiID0BA6FWOfDQdDxfdZW5r+Zm10xbJoFWLOUGKvvMrwuSZSXwdm9pV45eysafRKxtA0AsTt3Yfoi121+VT6OuTxf5LZ5Vu6/yyTrk52fROh0MfOKHrKRNzsDL+mcjbGPwIDAQAB"
+      ]
+    },
+    "send": {
+      "MX": [
+        {
+          "priority": 10,
+          "value": "feedback-smtp.ap-northeast-1.amazonses.com"
+        }
+      ],
+      "TXT": [
+        "v=spf1 include:amazonses.com ~all"
+      ]
+    },
+    "rsend": {
+      "CNAME": "send.forge.rmta.net"
+    }
+  }
 }
