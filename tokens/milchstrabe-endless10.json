@@ -1,3 +1,10 @@
 {
-  "tokens": []
+  "tokens": [
+    {
+      "id": "34eff85b352e3e71",
+      "scope": "sites",
+      "createdAt": 1798599219023,
+      "exp": 1801191219023
+    }
+  ]
 }
