@@ -4,6 +4,8 @@
     "github": "ino-cpu"
   },
   "claimedAt": "2026-12-30T13:09:53.622Z",
-  "records": {},
+  "records": {
+    "CNAME": "ino-cpu.github.io"
+  },
   "country": "ID"
 }
