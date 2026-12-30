@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "5aa024ac2a9530c2.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=revathiiyer.runs-on.dev,9870f2702e3d3a21c9e0"
+      ]
+    }
+  }
 }
