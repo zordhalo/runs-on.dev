@@ -4,7 +4,9 @@
     "github": "me3i"
   },
   "claimedAt": "2026-12-30T08:00:50.060Z",
-  "records": {},
+  "records": {
+    "CNAME": "liminal-8hc.pages.dev"
+  },
   "country": "IN",
   "profile": {
     "name": "me3i"
