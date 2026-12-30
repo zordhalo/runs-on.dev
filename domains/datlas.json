@@ -5,5 +5,17 @@
   },
   "claimedAt": "2026-12-30T18:12:58.314Z",
   "records": {},
-  "country": "MA"
+  "country": "MA",
+  "subdomains": {
+    "_openai-site-verification": {
+      "TXT": [
+        "openai-site-verification=XPkFfjSK9SQ2ZjsQCskaxuHZ-AS18bhzC8AxODZoCKU"
+      ]
+    },
+    "_cf-custom-hostname": {
+      "TXT": [
+        "659af0e4-33f6-4724-94eb-71b83b97b043"
+      ]
+    }
+  }
 }
