@@ -5,7 +5,9 @@
   },
   "claimedAt": "2026-12-28T09:46:05.093Z",
   "records": {
-    "CNAME": "unpbun.github.io"
+    "A": [
+      "5.231.77.32"
+    ]
   },
   "country": "DE"
 }
