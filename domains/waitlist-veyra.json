@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "9067a7b45673da39.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=waitlist-veyra.runs-on.dev,0091d8658404b36d83db"
+      ]
+    }
+  }
 }
