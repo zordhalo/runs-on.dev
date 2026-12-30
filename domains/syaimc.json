@@ -4,6 +4,10 @@
     "github": "YutaForSayu"
   },
   "claimedAt": "2026-12-30T15:53:22.504Z",
-  "records": {},
+  "records": {
+    "A": [
+      "61.18.143.6"
+    ]
+  },
   "country": "ID"
 }
