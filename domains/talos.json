@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "4t6j387o.up.railway.app"
   },
-  "country": "FI"
+  "country": "FI",
+  "subdomains": {
+    "_railway-verify": {
+      "TXT": [
+        "railway-verify=a91cf9c7664c6b66eb09787322fc5d4a1f6d18002e2c598895b6a294cc886a0b"
+      ]
+    }
+  }
 }
