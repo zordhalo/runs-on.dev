@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "c2823cc15c5b9b5c.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_installlens": {
+      "TXT": [
+        "installlens=4aa37987023f03e76d93fd45ef975aa2"
+      ]
+    }
+  }
 }
