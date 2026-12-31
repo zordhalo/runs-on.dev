@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "338c470193da5e57.vercel-dns-017.com"
   },
-  "country": "ID",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=kamil.runs-on.dev,c3b98b807cef07af5134"
-      ]
-    }
-  }
+  "country": "ID"
 }

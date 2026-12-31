@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "7f69330116d8c473.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=studyhub.runs-on.dev,1929e1eed62b0c1fe065"
-      ]
-    }
-  }
+  "country": "IN"
 }
