@@ -4,6 +4,10 @@
     "github": "fengchige"
   },
   "claimedAt": "2026-12-31T05:31:08.830Z",
-  "records": {},
+  "records": {
+    "A": [
+      "154.201.94.38"
+    ]
+  },
   "country": "US"
 }
