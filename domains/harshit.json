@@ -6,12 +6,5 @@
   "claimedAt": "2026-09-02T18:23:48.416Z",
   "records": {
     "CNAME": "nexus-0gd5g5.amplify.app"
-  },
-  "subdomains": {
-    "_amplify-challenge": {
-      "TXT": [
-        "amplify-domain-verification=7b381469-0801-4565-8719-54544949e6ad"
-      ]
-    }
   }
 }
