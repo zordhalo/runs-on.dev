@@ -4,7 +4,9 @@
     "github": "Koushik3-droid"
   },
   "claimedAt": "2026-12-29T08:13:11.079Z",
-  "records": {},
+  "records": {
+    "CNAME": "81975a167a4fa6bb.vercel-dns-017.com"
+  },
   "country": "IN",
   "subdomains": {
     "_vercel": {
