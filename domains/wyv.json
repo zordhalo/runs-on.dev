@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "femboy-8du.pages.dev"
   },
-  "country": "NL"
+  "country": "NL",
+  "subdomains": {
+    "_discord": {
+      "TXT": [
+        "dh=165a79bbfe6dff2e51ec4e5e069db1b3abe7cec6"
+      ]
+    }
+  }
 }
