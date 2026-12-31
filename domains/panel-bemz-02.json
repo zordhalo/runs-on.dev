@@ -5,7 +5,9 @@
   },
   "claimedAt": "2026-12-31T06:11:06.454Z",
   "records": {
-    "CNAME": "panel-bemz-02.rusn-on.dev"
+    "A": [
+      "66.33.22.249"
+    ]
   },
   "country": "ID"
 }
