@@ -15,27 +15,6 @@
     },
     "link": {
       "CNAME": "track.smtp2go.net"
-    },
-    "validation": {
-      "CNAME": "eu1.netbird.services"
-    },
-    "ente": {
-      "CNAME": "eu1.netbird.services"
-    },
-    "ente-api": {
-      "CNAME": "eu1.netbird.services"
-    },
-    "auth": {
-      "CNAME": "eu1.netbird.services"
-    },
-    "ente-minio": {
-      "CNAME": "eu1.netbird.services"
-    },
-    "ente-accounts": {
-      "CNAME": "eu1.netbird.services"
-    },
-    "ente-albums": {
-      "CNAME": "eu1.netbird.services"
     }
   }
 }
