@@ -4,6 +4,8 @@
     "github": "Yugu-48"
   },
   "claimedAt": "2026-12-31T15:52:08.551Z",
-  "records": {},
+  "records": {
+    "CNAME": "cd070e010f4f8174.vercel-dns-017.com"
+  },
   "country": "IN"
 }
