@@ -4,6 +4,8 @@
     "github": "NBAJASPER"
   },
   "claimedAt": "2027-01-01T10:08:13.139Z",
-  "records": {},
+  "records": {
+    "CNAME": "nbajasper.github.io"
+  },
   "country": "NG"
 }
