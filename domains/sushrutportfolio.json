@@ -9,7 +9,7 @@
   },
   "country": "IN",
   "subdomains": {
-    "_vercel": {
+    "_sushrut": {
       "TXT": [
         "vc-domain-verify=sushrutportfolio.runs-on.dev,25396a75c2b31b2e195d"
       ]
