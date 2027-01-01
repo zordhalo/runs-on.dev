@@ -4,7 +4,9 @@
     "github": "Sushrut1045"
   },
   "claimedAt": "2027-01-01T18:47:18.629Z",
-  "records": {},
+  "records": {
+    "CNAME": "a6d83b76cda9fc67.vercel-dns-017.com"
+  },
   "country": "IN",
   "subdomains": {
     "_vercel": {
