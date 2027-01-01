@@ -7,5 +7,10 @@
   "records": {
     "CNAME": "palestineunsilenced.pages.dev"
   },
-  "country": "MX"
+  "country": "MX",
+  "subdomains": {
+    "palestineunsilenced": {
+      "CNAME": "palestineunsilenced.pages.dev"
+    }
+  }
 }
