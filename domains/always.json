@@ -4,6 +4,13 @@
     "github": "XyloAPI"
   },
   "claimedAt": "2027-01-01T17:32:48.156Z",
-  "records": {},
+  "records": {
+    "MX": [
+      {
+        "priority": 10,
+        "value": "mail2rest.com"
+      }
+    ]
+  },
   "country": "ID"
 }
