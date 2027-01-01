@@ -20,6 +20,22 @@
       "TXT": [
         "dh=1346b409dcba67eebb06dda2ec7fd07545001e54"
       ]
+    },
+    "resend._domainkey": {
+      "TXT": [
+        "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDkz0yDGGiM/Ptm6cNI4QIaJLekg5uRnMGJzVOsqk7E/+dddknzmltSqgKhl+qHWP6mOy/mb6N43BZ6oda/M+1ekzB/jDMo5Yb9i7Wep7aWUkWHmtPfj5e+RR42rgWJHu9ZdVm6p6LpNFCz2/b5TbSDS/zJiJaWCS4NXXCJq/czEQIDAQAB"
+      ]
+    },
+    "rsend": {
+      "CNAME": "rsend.forge.rmta.net"
+    },
+    "send": {
+      "CNAME": "send.forge.rmta.net"
+    },
+    "_dmarc": {
+      "TXT": [
+        "v=DMARC1; p=none;"
+      ]
     }
   }
 }
