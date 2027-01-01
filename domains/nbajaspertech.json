@@ -7,5 +7,10 @@
   "records": {
     "CNAME": "nbajasper.github.io"
   },
-  "country": "NG"
+  "country": "NG",
+  "subdomains": {
+    "portfolio": {
+      "CNAME": "nbajasper.github.io"
+    }
+  }
 }
