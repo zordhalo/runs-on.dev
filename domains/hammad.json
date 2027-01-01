@@ -5,7 +5,9 @@
   },
   "claimedAt": "2026-12-31T20:06:09.080Z",
   "records": {
-    "CNAME": "janjua004.github.io"
+    "TXT": [
+      "google-site-verification=qxj1ZtN_grIKz_JTZvZlaX3kXgYkHGmyjahHWU2Dg1A"
+    ]
   },
   "country": "PK"
 }
