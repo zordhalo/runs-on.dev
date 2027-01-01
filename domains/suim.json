@@ -4,6 +4,8 @@
     "github": "maffan236"
   },
   "claimedAt": "2027-01-01T04:58:55.675Z",
-  "records": {},
+  "records": {
+    "CNAME": "maffan.runs-on.dev"
+  },
   "country": "PK"
 }
