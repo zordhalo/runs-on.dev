@@ -4,6 +4,8 @@
     "github": "m-chouaiiib"
   },
   "claimedAt": "2027-01-02T01:24:00.920Z",
-  "records": {},
+  "records": {
+    "CNAME": "12bfcd89f6ba745c.vercel-dns-017.com"
+  },
   "country": "MA"
 }
