@@ -7,5 +7,10 @@
   "records": {
     "URL": "https://sojib.is-a.dev/MatraKi-Keyboard/"
   },
-  "country": "BD"
+  "country": "BD",
+  "subdomains": {
+    "kontho": {
+      "CNAME": "kontho-studio.pages.dev"
+    }
+  }
 }
