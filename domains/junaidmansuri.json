@@ -15,5 +15,10 @@
         "url": "https://my-portfolio-one-gamma-75.vercel.app/"
       }
     ]
+  },
+  "subdomains": {
+    "_vercel": {
+      "TXT": "vc-domain-verify=junaidmansuri.runs-on.dev,dc5c0064b3f98b0fcde2"
+    }
   }
 }
