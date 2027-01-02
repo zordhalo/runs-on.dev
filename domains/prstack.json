@@ -7,5 +7,18 @@
   "records": {
     "CNAME": "apex-loadbalancer.netlify.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "resend._domainkey": {
+      "TXT": [
+        "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDD/IDSrES3TQZU04/wIzyOg/l/7zwdSKCu7C0aaj/BD3YKno5JqDSnG88Ro+bnuMCZ7+crhlqdQpQm7vZjRak6NEF5gb6BJc/QcQcQJXShiZOqIzIZOUviPRQyK6g9zdHQg1qcfL0lGhYZbDYcyMhv+ZDKhrlNt1rtAB/t77engwIDAQAB"
+      ]
+    },
+    "rsend": {
+      "CNAME": "rsend-apne1.forge.rmta.net"
+    },
+    "send": {
+      "CNAME": "send.forge.rmta.net"
+    }
+  }
 }
