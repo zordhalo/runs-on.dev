@@ -4,7 +4,9 @@
     "github": "Veena2708"
   },
   "claimedAt": "2027-01-02T14:52:56.439Z",
-  "records": {},
+  "records": {
+    "CNAME": "19dce4e731afbd5e.vercel-dns-017.com"
+  },
   "country": "IN",
   "subdomains": {
     "_vercel": {
