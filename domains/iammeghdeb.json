@@ -4,6 +4,10 @@
     "github": "Megh2005"
   },
   "claimedAt": "2026-12-22T07:10:00.669Z",
-  "records": {},
+  "records": {
+    "TXT": [
+      "amplify-domain-verification=7201eccd-2532-4581-ab0d-aefd3beede3a"
+    ]
+  },
   "country": "IN"
 }
