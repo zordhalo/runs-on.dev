@@ -4,7 +4,9 @@
     "github": "wyzro"
   },
   "claimedAt": "2027-01-02T13:20:40.065Z",
-  "records": {},
+  "records": {
+    "URL": "https://github.com/wyzro"
+  },
   "country": "ID",
   "subdomains": {
     "_verify": {
