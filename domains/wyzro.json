@@ -13,6 +13,11 @@
       "TXT": [
         "wyzro-runs-on-verify-2027"
       ]
+    },
+    "verify": {
+      "TXT": [
+        "wyzro-runs-on-verified"
+      ]
     }
   }
 }
