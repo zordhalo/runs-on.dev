@@ -5,5 +5,17 @@
   },
   "claimedAt": "2027-01-01T16:08:32.375Z",
   "records": {},
-  "country": "US"
+  "country": "US",
+  "subdomains": {
+    "_openai-site-verification": {
+      "TXT": [
+        "openai-site-verification=_4XZLkomSixxwVIoByGkAQi948nP6c9ZPmRXcheDo4I"
+      ]
+    },
+    "_cf-custom-hostname": {
+      "TXT": [
+        "429c2f72-a82b-4207-ab62-4004f349da7d"
+      ]
+    }
+  }
 }
