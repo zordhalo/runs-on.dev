@@ -4,7 +4,9 @@
     "github": "pianzhizye"
   },
   "claimedAt": "2027-01-01T16:08:32.375Z",
-  "records": {},
+  "records": {
+    "CNAME": "custom-domains.chatgpt.site"
+  },
   "country": "US",
   "subdomains": {
     "_openai-site-verification": {
