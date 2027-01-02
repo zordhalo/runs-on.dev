@@ -9,5 +9,9 @@
       "10.99.2.40"
     ]
   },
-  "country": "ID"
+  "country": "ID",
+  "profile": {
+    "name": "bima",
+    "bio": "hei"
+  }
 }
