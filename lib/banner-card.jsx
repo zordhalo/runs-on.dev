@@ -6,31 +6,18 @@
  * its default because most people read GitHub on a dark theme and a bright card glares there.
  *
  * Both come from this one function so the two can never drift apart. Theme values follow
- * the site's Hyperstudio language: obsidian/carbon grounds, chalk type, hairline accents,
- * weight 400 at display sizes.
+ * the site's Hyperstudio language: light pairs a chalk ground with obsidian type, dark
+ * keeps carbon/chalk, both with hairline accents and weight 400 at display sizes.
  */
+
+import { BANNER_THEMES } from './banner-themes.js';
 
 // Re-exported so existing importers keep working; the number lives in
 // lib/banner-size.js.
 export { BANNER_SIZE } from './banner-size.js';
 
-const THEMES = {
-  light: {
-    ground: '#101010',
-    muted: '#9C9C9C',
-    ink: '#F3F3F3',
-    signal: '#F3F3F3',
-  },
-  dark: {
-    ground: '#080808',
-    muted: '#9C9C9C',
-    ink: '#F3F3F3',
-    signal: '#8A8172',
-  },
-};
-
 export function BannerCard({ theme = 'light' }) {
-  const t = THEMES[theme] ?? THEMES.light;
+  const t = BANNER_THEMES[theme] ?? BANNER_THEMES.light;
 
   return (
     <div
