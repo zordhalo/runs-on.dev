@@ -4,6 +4,12 @@
     "github": "bruhwillgaming"
   },
   "claimedAt": "2026-12-03T00:37:45.196Z",
-  "records": {},
+  "records": [
+    {
+      "name": "_discord.idk.runs-on.dev",
+      "type": "TXT",
+      "content": "dh=586e715c5b9f1e884bafdc6aad512f57b7d73482"
+    }
+  ],
   "country": "CA"
 }
