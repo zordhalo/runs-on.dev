@@ -3,6 +3,11 @@
 How maintainers review pull requests and answer support issues. Levels and
 roles are in [MAINTAINERS.md](../MAINTAINERS.md).
 
+Triage is open to anyone. You don't have to have claimed a name, or hold
+any GitHub role, to answer a `dns-stuck` issue or review an open `domains/`
+pull request in a comment: the registrant labels, merges and closes from
+what you post. A claim only matters for the registry itself.
+
 ## Registry pull requests (`domains/<name>.json`)
 
 A green `validate` check means the file is well formed and the author owns
