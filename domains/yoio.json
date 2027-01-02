@@ -2,10 +2,10 @@
   "name": "yoio",
   "owner": { "github": "bitchballout" },
   "claimedAt": "2026-12-12T21:11:45.000Z",
-  "records": { "CNAME": "yoio-2tq.pages.dev" },
+  "records": { "URL": "https://yoio.is-a.bot" },
   "profile": {
     "name": "yoio",
     "bio": "yoio is a rule-based chatbot, no AI, trying to be communicative to the whole world. Personal, free, non-commercial project.",
-    "links": [{ "label": "Website", "url": "https://www.yoio.giize.com" }]
+    "links": [{ "label": "Website", "url": "https://yoio.is-a.bot" }]
   }
 }
