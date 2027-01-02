@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "41a201794ae62b49.vercel-dns-017.com"
   },
-  "country": "ID"
+  "country": "ID",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=kyamzz.runs-on.dev,56cc1ec151fd02c8416d"
+      ]
+    }
+  }
 }
