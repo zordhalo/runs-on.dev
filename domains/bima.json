@@ -4,6 +4,10 @@
     "github": "bima882"
   },
   "claimedAt": "2026-12-30T16:27:40.848Z",
-  "records": {},
+  "records": {
+    "A": [
+      "10.99.2.40"
+    ]
+  },
   "country": "ID"
 }
