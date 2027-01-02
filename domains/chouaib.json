@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "12bfcd89f6ba745c.vercel-dns-017.com"
   },
-  "country": "MA"
+  "country": "MA",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=chouaib.runs-on.dev,b47cdaa94a2b12262951"
+      ]
+    }
+  }
 }
