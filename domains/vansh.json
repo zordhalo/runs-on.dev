@@ -34,6 +34,9 @@
     },
     "compliance-compiler": {
       "CNAME": "compliance-compiler.pages.dev"
+    },
+    "lost-rider": {
+      "CNAME": "lost-rider.pages.dev"
     }
   }
 }
