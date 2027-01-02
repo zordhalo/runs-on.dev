@@ -5,5 +5,12 @@
   },
   "claimedAt": "2027-01-02T13:20:40.065Z",
   "records": {},
-  "country": "ID"
+  "country": "ID",
+  "subdomains": {
+    "_verify": {
+      "TXT": [
+        "wyzro-runs-on-verify-2027"
+      ]
+    }
+  }
 }
