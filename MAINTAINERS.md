@@ -15,6 +15,7 @@ Each level is earned by doing the one below it well.
 1. **Triager.** Answers `dns-stuck` issues, reviews open PRs in comments,
    nudges contributors on stalled PRs and points out duplicates. No GitHub
    role needed: anyone can comment, and the registrant labels and closes.
+   Claiming a name is not a requirement to start triaging.
 2. **Registry reviewer.** Approves and merges `domains/` pull requests using
    [docs/reviewing.md](./docs/reviewing.md). GitHub role: Write.
 3. **Code maintainer.** Also reviews changes to `app/`, `lib/` and
