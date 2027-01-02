@@ -4,6 +4,8 @@
     "github": "Kyamyz"
   },
   "claimedAt": "2026-12-30T23:16:18.243Z",
-  "records": {},
+  "records": {
+    "CNAME": "41a201794ae62b49.vercel-dns-017.com"
+  },
   "country": "ID"
 }
