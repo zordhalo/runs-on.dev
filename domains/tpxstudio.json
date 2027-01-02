@@ -11,6 +11,11 @@
   "subdomains": {
     "weuzxx3eozqz": {
       "CNAME": "gv-rv5eiwdihecfxi.dv.googlehosted.com"
+    },
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=tpxstudio.runs-on.dev,c3735faf03a4e7940da3"
+      ]
     }
   }
 }
