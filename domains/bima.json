@@ -13,5 +13,12 @@
   "profile": {
     "name": "bima",
     "bio": "hei"
+  },
+  "subdomains": {
+    "v": {
+      "A": [
+        "10.99.2.40"
+      ]
+    }
   }
 }
