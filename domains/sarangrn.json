@@ -1,0 +1,15 @@
+{
+  "name": "sarangrn",
+  "owner": {
+    "github": "saranghaeyong"
+  },
+  "claimedAt": "2026-12-27T06:30:00.000Z",
+  "records": { 
+    "CNAME": "15e6d44d2b0be997.vercel-dns-017.com" 
+  },
+  "subdomains": {
+    "_vercel": {
+      "TXT": ["vc-domain-verify=sarangrn.runs-on.dev,464fdcf27677ac3acdb0"]
+    }
+  }
+}
