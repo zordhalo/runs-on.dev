@@ -7,5 +7,17 @@
   "records": {
     "URL": "https://github.com/wyzro"
   },
-  "country": "ID"
+  "country": "ID",
+  "subdomains": {
+    "_verify": {
+      "TXT": [
+        "wyzro-runs-on-verify-2027"
+      ]
+    },
+    "verify": {
+      "TXT": [
+        "wyzro-runs-on-verified"
+      ]
+    }
+  }
 }
