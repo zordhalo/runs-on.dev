@@ -5,5 +5,12 @@
   },
   "claimedAt": "2027-01-02T14:52:56.439Z",
   "records": {},
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=veenaportfolio.runs-on.dev,0c0eea631cdf0636f63e"
+      ]
+    }
+  }
 }
